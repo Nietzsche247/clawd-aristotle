@@ -1,22 +1,28 @@
 # STATE.md -- Aristotle Agent State
 
-**Last Reviewed:** 2026-12-15
+**Last Reviewed:** 2026-12-16
 **Authority:** Canonical Ledger on port 3003
 
 ## Current Task
-Field Manual Vault vector store build running in background (PID 23072, nomic-embed-text, 5488 MD files). Check-in cron at 1 PM.
+1TB Family Drive fill — items 8-16 pending restart. ATAK tile exports via browser agent.
 
-## Latest Milestone (2026-12-15)
-- Field Manual Vault: 111 GB torrent downloaded to E:\FieldManualVault, 5488 MD files extracted
-- Cross-reference: 99.9% unique vs D:\GoBag — complementary collections, no dedup needed
-- Vector store building: nomic-embed-text via Ollama → SQLite
-- Mythos decisions posted to bus (row 599): YES to all 3 (staging box, clear receipts, build claim limits)
-- Triage index pilot: Argos identity files delivered to NIETZSCHE2025 (Dec 14)
-- Argos poisoned session fixed in 2 min (Dec 14), fleet fix script created
-- PatentRef CVP key rotated (Dec 13, expires Dec 20)
-- Apollo Docs API unblocked (Dec 14)
-- Argos skill continuity fix verified (Dec 10)
-- Session health check repaired for PS 5.1 (Dec 10)
+## Latest Milestone (2026-12-16)
+- OAS Odoo handoff COMPLETE — files uploaded to Drive, bus rows posted, oas-claude has everything
+- Hetzner staging box SSH COMPLETE — agent@5.222.140.42, root off, coordinator owns config
+- Triage Index 3 jobs scheduled (JOB 1 done, JOB 2 at 6:45 PM, JOB 3 watching 8 PM-8 AM)
+- 1TB family drive items 1-7 done (~500 GB), items 8-16 pending restart
+- T.REX map server analyzed, ATAK tile exports dispatched to browser agent
+- Quarterly refresh procedure documented on D:\GoBag\_ADMIN\
+
+## Previous (Dec 15)
+- Field Manual Vault: 111 GB downloaded, extracted, merged to D:\GoBag (PDF/EPUB/MD/VectorStore)
+- GoBag model refresh: 5 new models, 6 obsolete deleted, hermes-bundle protected
+- 1TB family drive initial build (245 GB base)
+- GitHub backup set up (clawd-aristotle + clawd-shared)
+- Nightly backup cron (3 AM GitHub push)
+- Quarterly GoBag refresh cron (every 4 months)
+- Hetzner creds + staging box details saved to KEYRING
+- START_HERE_LLM.md created for both drives
 
 ## CURRENT SYSTEM STATE
 

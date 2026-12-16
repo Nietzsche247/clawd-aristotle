@@ -1,0 +1,103 @@
+{
+ "_comment": "FS02 rev C solver input, Omni standard build geometry v1: eq-to-pool 25 ft, no elevation difference (static 0), MD 38 ft dedicated (closed diverter), doctrine fitting ELs. U-3 2 in ports; vac hose C=120. Salt 3-valve bypass hardware in flow path.",
+ "pump": "IntelliFlo VSF 3HP",
+ "static_ft": 0.0,
+ "activation_psi": 0,
+ "rate_kwh": 0.14,
+ "segments": [
+  {
+   "name": "skimmer leg (U-3)",
+   "kind": "suction",
+   "d": 2.067,
+   "len_ft": 25,
+   "fittings": {
+    "sweep_90": 2
+   },
+   "parallel_set": "suction",
+   "path": "skimmer",
+   "gpm_high": 30,
+   "gpm_low": 20
+  },
+  {
+   "name": "vac hose",
+   "kind": "suction",
+   "d": 2.0,
+   "len_ft": 40,
+   "C": 120,
+   "parallel_set": "suction",
+   "path": "vac",
+   "gpm_high": 20,
+   "gpm_low": 0
+  },
+  {
+   "name": "suction trunk",
+   "kind": "suction",
+   "d": 3.068,
+   "len_ft": 5,
+   "fittings": {
+    "ball_valve": 2,
+    "check_valve": 1
+   },
+   "gpm_high": 50,
+   "gpm_low": 20
+  },
+  {
+   "name": "return run + wall loop",
+   "kind": "return",
+   "d": 2.469,
+   "len_ft": 40,
+   "fittings": {
+    "sweep_90": 6,
+    "45_elbow": 1,
+    "ball_valve": 3,
+    "tee_branch": 2,
+    "tee_straight": 2
+   },
+   "gpm_high": 50,
+   "gpm_low": 20,
+   "_note": "25 ft to pool + pad + loop share; 2 pad sweeps + 4 corner sweeps; salt bypass hardware"
+  },
+  {
+   "name": "eyeball branches",
+   "kind": "return",
+   "d": 1.61,
+   "len_ft": 8,
+   "fittings": {
+    "hard_90": 1
+   },
+   "gpm_high": 12.5,
+   "gpm_low": 5
+  }
+ ],
+ "components": [
+  {
+   "type": "powerlaw",
+   "base_gpm": 60,
+   "base": 5.313,
+   "exp": 1.39,
+   "_what": "CCP 420 clean curve (workbook)"
+  },
+  {
+   "type": "powerlaw",
+   "base_gpm": 60,
+   "base": 3.465,
+   "exp": 2.0,
+   "_what": "eyeball restriction, total-flow ref (workbook)"
+  },
+  {
+   "type": "salt_cell"
+  }
+ ],
+ "modes": [
+  {
+   "name": "high",
+   "gpm": 50,
+   "hours_per_day": 4
+  },
+  {
+   "name": "low",
+   "gpm": 20,
+   "hours_per_day": 6
+  }
+ ]
+}

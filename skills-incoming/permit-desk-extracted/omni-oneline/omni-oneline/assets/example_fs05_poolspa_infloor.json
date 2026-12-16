@@ -1,0 +1,593 @@
+{
+ "sheet_id": "Field Sheet 05 \u00b7 rev A",
+ "title": "Pool + Spa, Both Infloor",
+ "subtitle": "16 pool heads + 5 spa heads (3/8\" orifice, 12 GPM sourced), QuikSkim venturi 7 GPM, pool wall loop on port 6, spa walls behind a check valve.",
+ "verified": "standard",
+ "W": 2500,
+ "trunk_gap": 155,
+ "sources": [
+  {
+   "name": "Pool main drain",
+   "icon": "drain",
+   "note2": "38 ft dedicated \u00b7 2 sweep 90 \u00b7 VGB dual drain",
+   "edge": {
+    "kind": "suction",
+    "nominal": "3\"",
+    "d": 3.068,
+    "gpm": 58
+   }
+  },
+  {
+   "name": "Spa main drain",
+   "icon": "drain",
+   "note2": "30 ft \u00b7 2 sweep 90 \u00b7 VGB dual drain",
+   "edge": {
+    "kind": "suction",
+    "nominal": "3\"",
+    "d": 3.068,
+    "gpm": 36
+   }
+  }
+ ],
+ "trunk": [
+  {
+   "id": "way_s",
+   "kind": "threeway",
+   "name": "Suction 3-way",
+   "note": "pool / spa / both",
+   "edge": {
+    "kind": "suction",
+    "nominal": "3\"",
+    "d": 3.068,
+    "gpm": 58,
+    "len_ft": 8,
+    "fit": "pad at waterline \u00b7 static 0"
+   }
+  },
+  {
+   "id": "pump",
+   "kind": "pump",
+   "name": "Pump",
+   "note": "IntelliFlo VSF 3HP",
+   "note2": "program: 55 pool \u00b7 46 spa \u00b7 20 cruise (GPM setpoints)",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 4,
+    "fit": "1 union"
+   }
+  },
+  {
+   "id": "filter",
+   "kind": "filter",
+   "name": "Filter",
+   "note": "design on dirty",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 4,
+    "fit": "1 union"
+   }
+  },
+  {
+   "id": "heater",
+   "kind": "heater",
+   "name": "Heater",
+   "note": "heats pool OR spa",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 4,
+    "fit": "1 ball"
+   },
+   "note2": "the two 3-ways decide which body",
+   "bypass": true
+  },
+  {
+   "id": "salt",
+   "kind": "saltcell",
+   "name": "Salt cell",
+   "note": "window 25-80",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 2,
+    "fit": "1 check"
+   },
+   "bypass": true
+  },
+  {
+   "id": "flovis",
+   "kind": "flovis",
+   "name": "FloVis meter",
+   "note": "55 pool clean \u00b7 46 spa",
+   "note2": "20 on cruise",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 2
+   }
+  },
+  {
+   "id": "way_r",
+   "kind": "threeway",
+   "name": "Return 3-way",
+   "note": "pool leg / spa valve",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 6,
+    "fit": "pool leg shown \u00b7 spa leg drops below"
+   }
+  },
+  {
+   "id": "tee",
+   "kind": "valve",
+   "name": "Split tee",
+   "note": "skimmer line up",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 48,
+    "len_ft": 4
+   }
+  },
+  {
+   "id": "flovis2",
+   "kind": "flovis",
+   "name": "FloVis meter",
+   "note": "calibration: must read 48 GPM",
+   "note2": "48 pool clean \u00b7 20 wall \u00b7 0 spa",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 48,
+    "len_ft": 4
+   }
+  },
+  {
+   "id": "sixport",
+   "kind": "gearbox",
+   "name": "",
+   "note": ""
+  }
+ ],
+ "skimmer_branch": {
+  "attach": "tee",
+  "name": "QuikSkim venturi return line",
+  "note": "always open on pool modes \u00b7 return-powered",
+  "note2": "FloVis: 7 cleaning \u00b7 20 cruise \u00b7 0 spa mode",
+  "edge": {
+   "kind": "return",
+   "nominal": "1.5\"",
+   "d": 1.61,
+   "len_ft": 25,
+   "gpm": 7,
+   "fit": "2 sweep 90"
+  }
+ },
+ "fan": {
+  "name": "6-port infloor valve (pool)",
+  "note": "one port at a time \u00b7 port 6 = pool wall loop",
+  "ports": [
+   {
+    "name": "Port 1 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 2 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 3 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 4 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 5 \u00b7 4 floor heads (design)",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 48
+    }
+   },
+   {
+    "name": "Port 6 \u00b7 pool wall loop: 4 venturi",
+    "icon": "wallreturn",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 20
+    }
+   }
+  ]
+ },
+ "fan2": {
+  "attach": "way_r",
+  "icon": "threeway",
+  "name": "Spa 3-port valve",
+  "note": "spa walls tee in BEFORE valve \u00b7 check valve",
+  "ports": [
+   {
+    "name": "Spa zone A \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Spa zone B \u00b7 2 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 24
+    }
+   },
+   {
+    "name": "Spa walls x 2 \u00b7 teed before valve",
+    "icon": "wallreturn",
+    "note": "check valve: idle spa never trickles, no calcium"
+   }
+  ]
+ },
+ "whats_open": {
+  "rows": [
+   [
+    "Pool clean: 4 heads x 12 + QuikSkim 7",
+    "55 GPM"
+   ],
+   [
+    "Spa clean: 3 heads x 12 + 2 walls x 5",
+    "46 GPM"
+   ],
+   [
+    "Wall sweep: 4 venturi x 5 + QuikSkim 7",
+    "27 GPM"
+   ],
+   [
+    "Everything else (closed)",
+    "0"
+   ]
+  ],
+  "total_label": "One mode at a time",
+  "total": "3-ways + valves decide"
+ },
+ "callout": {
+  "lines": [
+   "Pool clean: 55 GPM setpoint \u00b7 TDH 41.0 ft \u00b7 2,606 RPM \u00b7 1,502 W",
+   "Spa clean: 46 GPM \u00b7 35.7 ft \u00b7 2,405 RPM \u00b7 1,215 W",
+   "Wall sweep (port 6): 27 GPM \u00b7 5.1 ft \u00b7 1,006 RPM \u00b7 198 W",
+   "Cruise: 20 GPM \u00b7 3.1 ft \u00b7 781 RPM \u00b7 110 W"
+  ]
+ },
+ "elevations": "Omni standard build geometry v1: equipment 25 ft from the pool, no elevation difference anywhere (static 0), pool depth 5 ft, dedicated pool MD run 38 ft (25 + 5 down + 8 over, 2 sweeps), 4 pool corners = 4 sweeps on the wall loop, 2+ sweeps at the equipment. Zone feeds 40 ft, wall loop 100 ft + 4 corner sweeps, skimmer line 25 ft, spa MD 30 ft. Spa walls tee off the spa leg behind a check valve: no idle trickle, no calcium.",
+ "legend": [
+  [
+   "pump",
+   "Pump"
+  ],
+  [
+   "drain",
+   "Main drain"
+  ],
+  [
+   "threeway",
+   "3-way valve"
+  ],
+  [
+   "skimmer",
+   "Venturi skimmer"
+  ],
+  [
+   "flovis",
+   "FloVis meter"
+  ],
+  [
+   "gearbox",
+   "6-port valve"
+  ],
+  [
+   "head",
+   "Floor head"
+  ],
+  [
+   "wallreturn",
+   "Venturi wall return"
+  ],
+  [
+   "filter",
+   "Filter"
+  ],
+  [
+   "heater",
+   "Heater"
+  ]
+ ],
+ "math_h": 500,
+ "math_h_homeowner": 440,
+ "math": [
+  {
+   "title": "NEED, in GPM",
+   "lines": [
+    [
+     "p",
+     "The 3-ways pick pool or spa; the valves\npick the zone. Spa walls ride the spa leg\nbehind a check valve: no idle trickle."
+    ],
+    [
+     "eq",
+     "pool worst zone: 4 x 12 + QuikSkim 7",
+     "55"
+    ],
+    [
+     "eq",
+     "spa: zone 3 x 12 + walls 2 x 5",
+     "46"
+    ],
+    [
+     "eq",
+     "pool wall loop: 4 x 5 + QuikSkim 7",
+     "27"
+    ],
+    [
+     "hero",
+     "Design flow",
+     "55 GPM"
+    ],
+    [
+     "eq",
+     "cruise (skimmer line only)",
+     "20 GPM"
+    ]
+   ]
+  },
+  {
+   "title": "SETPOINT, then SPEED",
+   "lines": [
+    [
+     "p",
+     "VSF pumps are programmed in GPM; the\ndrive finds the speed. The FloVis at the\nvalve proves every head can pop."
+    ],
+    [
+     "eq",
+     "program pool: 55 GPM @ 41.0 ft",
+     "2,606 RPM"
+    ],
+    [
+     "eq",
+     "program spa: 46 GPM @ 35.7 ft",
+     "2,405 RPM"
+    ],
+    [
+     "eq",
+     "wall sweep: 27 GPM @ 5.1 ft",
+     "1,006 RPM"
+    ],
+    [
+     "hero",
+     "All inside limits",
+     "600-3,450"
+    ],
+    [
+     "eq",
+     "program cruise: 20 GPM @ 3.1 ft",
+     "781 RPM"
+    ]
+   ]
+  },
+  {
+   "title": "POWER and COST",
+   "lines": [
+    [
+     "p",
+     "Cube law: the schedule does the saving.\n1/4\" low-flow orifices (6 GPM) would\ncut the two big numbers."
+    ],
+    [
+     "eq",
+     "pool clean 1,502 W x 4 hr",
+     "2,193 kWh/yr"
+    ],
+    [
+     "eq",
+     "spa clean 1,215 W x 1 hr",
+     "443 kWh/yr"
+    ],
+    [
+     "eq",
+     "cruise 110 W x 8 hr",
+     "321 kWh/yr"
+    ],
+    [
+     "hero",
+     "Total at $0.14/kWh",
+     "$414 / yr"
+    ]
+   ]
+  }
+ ],
+ "tdh": {
+  "cols": [
+   [
+    "Suction (per 3-way path)",
+    "0.5 ft"
+   ],
+   [
+    "Pad + bypasses + governing path",
+    "3.2 ft"
+   ],
+   [
+    "Equipment + valve losses",
+    "14.2 ft"
+   ],
+   [
+    "Head activation 10 PSI",
+    "23.1 ft"
+   ],
+   [
+    "TDH pool / spa / cruise",
+    "41.0 / 35.7 / 3.1"
+   ]
+  ],
+  "note": "Standard build geometry per the basis note. Orifice PINNED: 3/8\" = 12 GPM per head (A&A Cleaning Heads doc, confirmed by direct read); QuikSkim 7 GPM (A&A Heavy Debris doc). Valve restrictions charged at the 2 PSI at 85 GPM placeholder, square-law on branch flow (pool 1.5 ft, spa 0.8, wall 0.3). Design basis: activation 10 PSI, inside the field range 10-16 with test kits targeting 10-11 (no manufacturer document exists), and venturi wall drive 5 GPM (Omni standard practice). Both confirmed at startup per FS-CAL-01 or via Pentair engineering data. Spa walls tee off the spa leg behind a check valve. IntelliFlo VSF drives are programmed by GPM setpoint; RPM shown is the solved speed at computed TDH. Bypass hardware is included in the friction totals. Calibration: the FloVis at the valve must read 48 GPM with the worst pool zone up."
+ },
+ "tagline": "Two bodies of water, one pump. The valves do the walking, the cube law does the saving.",
+ "footnote": "Heating either body on different days is valve position, not plumbing: both 3-ways to spa = the one heater warms the spa; flip to pool = it warms the pool. Spa check valve is the calcium defense: no idle trickle over the spillway. Heater min 25 GPM. Confirm head model and spa zoning before build.",
+ "footnote_homeowner": "Your pool and spa share one smart pump. Floors clean themselves zone by zone, and the spa gets its own turn.",
+ "math_homeowner": [
+  {
+   "title": "WATER NEEDED",
+   "lines": [
+    [
+     "p",
+     "Valves give every zone its turn:\npool floor, spa floor, then the walls\nof both."
+    ],
+    [
+     "eq",
+     "pool cleaning",
+     "58 GPM"
+    ],
+    [
+     "eq",
+     "spa cleaning",
+     "36 GPM"
+    ],
+    [
+     "hero",
+     "One pump covers",
+     "everything"
+    ]
+   ]
+  },
+  {
+   "title": "THE SCHEDULE",
+   "lines": [
+    [
+     "p",
+     "Set once. The pump changes speed\nby itself for each job."
+    ],
+    [
+     "eq",
+     "pool deep clean",
+     "4 hr/day"
+    ],
+    [
+     "eq",
+     "spa clean",
+     "1 hr/day"
+    ],
+    [
+     "eq",
+     "gentle circulate",
+     "8 hr/day"
+    ],
+    [
+     "hero",
+     "Runs",
+     "itself"
+    ]
+   ]
+  },
+  {
+   "title": "WHAT IT COSTS",
+   "lines": [
+    [
+     "p",
+     "Circulating all day costs about a\nlight bulb. Cleaning is the workout."
+    ],
+    [
+     "eq",
+     "whole system at $0.14/kWh",
+     "2,958 kWh/yr"
+    ],
+    [
+     "hero",
+     "About",
+     "$414 / yr"
+    ]
+   ]
+  }
+ ],
+ "aux_circuit": {
+  "label": "Spa jet circuit \u00b7 AUX PUMP \u00b7 separate from the main loop",
+  "note": "Spa Jets button fires the aux pump \u00b7 raw spa water, never through filter or heater",
+  "items": [
+   [
+    "drain",
+    "Spa jet suction",
+    "dedicated 2.5\" from spa"
+   ],
+   [
+    "pump",
+    "Aux jet pump",
+    "sized for jet count \u00b7 runs only while soaking"
+   ],
+   [
+    "jet",
+    "Therapy jets",
+    "15 GPM each \u00b7 air venturi at each jet"
+   ]
+  ]
+ },
+ "doc_kind": "One-Line Hydraulic Field Sheet",
+ "qualification": "Computed by the Omni one-line hydraulic engine: Hazen-Williams friction (C=150 rigid PVC, C=120 corrugated hose), fitting equivalent lengths including bypass and valve hardware, component head curves, and operating points solved on the digitized IntelliFlo VSF 3HP manufacturer curve at the computed TDH; wattage read from the curve's digitized power points, never nameplate. IntelliFlo VSF drives are programmed by GPM setpoint at startup; RPM shown is the resulting operating speed, tuned and verified against the FloVis meters. Design-basis anchors (head activation 10 PSI, venturi wall drive 5 GPM) are declared in the engineer's note with their supporting field evidence and are confirmed at startup per FS-CAL-01. Qualified under omnipoolsaz.com engineering, Omni Pool Builders & Design.",
+ "open_items": [
+  "design basis: head activation 10 PSI \u00b7 inside the field range 10-16, test kit target 10-11",
+  "design basis: venturi wall drive 5 GPM (Omni standard) \u00b7 confirm at startup or via Pentair data"
+ ]
+}

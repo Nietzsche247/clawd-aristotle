@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+temp_message.json
+thales_briefing.b64
+thales_briefing.json
+identity/
+
+*.jsonl
+eccc973f-*
+
+# Secrets protection
+*.sqlite
+*.jsonl
+2026-02-18.md
+daily-backup.ps1
+
+*.bak-*
+
+2026-05-29.md

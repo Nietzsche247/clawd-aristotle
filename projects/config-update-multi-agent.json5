@@ -1,0 +1,52 @@
+// PROPOSED CONFIG UPDATE: Add Daedalus and Thales agents
+// Review and apply with: clawdbot --profile aristotle gateway call config.patch
+//
+// This adds two new agents to the gateway:
+// - Daedalus (Engineer) - Uses Sonnet for faster coding
+// - Thales (Ops) - Uses Haiku for efficiency
+
+{
+  "agents": {
+    "list": [
+      {
+        "id": "main",
+        "name": "Aristotle",
+        "workspace": "C:\\Users\\aaron\\clawd-aristotle",
+        "identity": {
+          "name": "Aristotle",
+          "emoji": "🏛️"
+        }
+      },
+      {
+        "id": "daedalus", 
+        "name": "Daedalus",
+        "workspace": "C:\\Users\\aaron\\clawd-daedalus",
+        "identity": {
+          "name": "Daedalus",
+          "emoji": "🔧"
+        },
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        }
+      },
+      {
+        "id": "thales",
+        "name": "Thales", 
+        "workspace": "C:\\Users\\aaron\\clawd-thales",
+        "identity": {
+          "name": "Thales",
+          "emoji": "⚙️"
+        },
+        "model": {
+          "primary": "anthropic/claude-sonnet-4-5-20250929"
+        }
+      }
+    ]
+  },
+  "tools": {
+    "agentToAgent": {
+      "enabled": true,
+      "allow": ["main", "daedalus", "thales"]
+    }
+  }
+}

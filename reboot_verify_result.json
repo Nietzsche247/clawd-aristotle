@@ -1,0 +1,79 @@
+﻿{
+    "pilot_event":  "01KJY2V5GKEZNZ84E27YNPKAY0",
+    "verdict":  "PASS",
+    "known_good_snapshot":  {
+                                "comms_hub_commit":  "48b0d61",
+                                "gate_anchors":  {
+                                                     "gate_2":  "01KJXZJN6YPN6FJEH15EC149D7",
+                                                     "gate_d":  "01KJX8DFVJS7PJ4JJ2P0GX3C17",
+                                                     "gate_3":  "01KJY0MAQWXKE3P3TQ8KD0C1VH",
+                                                     "gate_1":  "01KJXW22DXKA8J0JA3BZ9QP665"
+                                                 },
+                                "goal_id":  "01KJY0HEVYX2Q065BZQ7PYR2C7",
+                                "ledger_commit":  "f3f89e9"
+                            },
+    "snapshot_event":  "01KJZ6PMXQT4734XHTSPX3JPSD",
+    "timestamp_utc":  "2026-03-06T05:02:42.802Z",
+    "checks":  {
+                   "ollama_process":  {
+                                          "detail":  "PID 13236 28080, path C:\\Ollama\\bin\\ollama.exe C:\\Ollama\\bin\\ollama.exe",
+                                          "status":  "PASS",
+                                          "pid":  [
+                                                      13236,
+                                                      28080
+                                                  ]
+                                      },
+                   "pm2_startup_configured":  {
+                                                  "detail":  "Task \u0027PM2-Resurrect-OnBoot\u0027 configured to run pm2 resurrect on boot/logon",
+                                                  "status":  "PASS",
+                                                  "task_name":  "PM2-Resurrect-OnBoot",
+                                                  "found_tasks":  [
+                                                                      {
+                                                                          "TaskName":  "PM2-Resurrect-OnBoot",
+                                                                          "Actions":  {
+                                                                                          "Execute":  "cmd",
+                                                                                          "Arguments":  "/c pm2 resurrect"
+                                                                                      },
+                                                                          "LastRunTime":  "11/30/1999 12:00:00 AM",
+                                                                          "State":  "Ready"
+                                                                      }
+                                                                  ]
+                                              },
+                   "hub_system_status":  {
+                                             "detail":  "mode=normal schema=1.1 embeddings=True cb=closed",
+                                             "status":  "PASS",
+                                             "embeddings_enabled":  true,
+                                             "circuit_breaker":  "closed"
+                                         },
+                   "ledger_system_status":  {
+                                                "detail":  "mode=normal schema=1.1 ledger=healthy drift=aligned",
+                                                "status":  "PASS",
+                                                "drift_state":  "aligned",
+                                                "mode":  "normal",
+                                                "goal_pointer":  "01KJY0HEVYX2Q065BZQ7PYR2C7"
+                                            },
+                   "ollama_endpoint":  {
+                                           "detail":  "v0.16.3 on 127.0.0.1:11434",
+                                           "status":  "PASS",
+                                           "version":  "0.16.3"
+                                       },
+                   "recovery_bootstrap":  {
+                                              "detail":  "integrity=OK hash=c325c7bf0099869b... violations=0",
+                                              "status":  "PASS",
+                                              "recovery_hash":  "c325c7bf0099869b9e047621c93ebd6e43afc35602bd1beeb4517a83742da897",
+                                              "violation_count":  0,
+                                              "integrity":  "OK"
+                                          },
+                   "gate_d_related_context":  {
+                                                  "detail":  "results=10 embeddings=True ranking=embedding_cosine",
+                                                  "status":  "PASS",
+                                                  "ranking_method":  "embedding_cosine",
+                                                  "result_count":  10,
+                                                  "embeddings_enabled":  true
+                                              },
+                   "pm2_connectivity":  {
+                                            "detail":  "PM2 responsive, services visible",
+                                            "status":  "PASS"
+                                        }
+               }
+}

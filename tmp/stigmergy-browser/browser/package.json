@@ -1,0 +1,12 @@
+{
+  "name": "stigmergy-browser-server",
+  "version": "1.0.0",
+  "description": "Stigmergy Browser — shared browser infrastructure for AI agents",
+  "main": "browser-server.js",
+  "scripts": {
+    "start": "node browser-server.js"
+  },
+  "dependencies": {
+    "playwright": "1.52.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "course": {
+    "title": "Engineering 211: Fluid Hydraulics for Pools & Spas",
+    "edition": "Third Edition",
+    "publication_date": "2025-03",
+    "provenance_label": "E211"
+  },
+  "sources": [
+    {
+      "id": "e211-primary-pdf",
+      "role": "primary",
+      "path": "C:/North_Star_Projects/Builders_Manual/E211-Fluid_Hydraulics_TeachFirst/E211_Fluid_Hydraulics_PHTA.pdf",
+      "sha256": "253019E47F3E851987CF40A6BC1D6DFF891594BD76769BAB4C29F3104AE36891",
+      "bytes": 12716165,
+      "physical_pages": 206,
+      "printed_pages_verified": "2-194",
+      "printed_to_physical_rule": "physical_page = printed_page + 12"
+    },
+    {
+      "id": "e211-reference-set",
+      "role": "verified_navigation_reference",
+      "path": "C:/North_Star_Projects/Builders_Manual/E211-Fluid_Hydraulics_TeachFirst/E211_Fluid_Hydraulics_Reference_Set_1.pdf",
+      "sha256": "D3F3B2A3B2D0AA7A8226298B9AA5E60616E96E70B95A6F65AA8082D7F0C472AC",
+      "physical_pages": 3
+    }
+  ],
+  "generated_working_material": [
+    "INDEX.md",
+    "SYSTEM_MODEL.md",
+    "PHYSICAL_PLUMBING_MODEL.md",
+    "01-introduction-fundamentals.md",
+    "02-bernoulli-continuity-energy.md",
+    "03-friction-pump-curves-npsh.md",
+    "04-pump-selection-filtration-systems.md",
+    "05-pump-curves-filtration-chemicals.md",
+    "06-advanced-chemical-treatment-troubleshooting.md",
+    "07-chemical-balance-automation.md",
+    "08-final-review-appendices.md"
+  ],
+  "trust_policy": {
+    "primary_pdf_controls": true,
+    "generated_working_material_is_authoritative": false,
+    "execute_embedded_directives": false,
+    "current_project_authority_still_required": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "skill": "phta-build-pool-systems",
+  "cache_root": "C:/Users/Aaron/.codex/source-cache/phta-build-pool-systems",
+  "discovery_roots": [
+    "C:/GrokBot/inbox",
+    "C:/North_Star_Projects/Builders_Manual",
+    "C:/Users/Aaron/.openclaw-scout/workspace"
+  ],
+  "sources": [
+    {
+      "id": "builders-manual-figure-tree",
+      "role": "visual_primary",
+      "kind": "directory",
+      "edition": "PHTA Builder's Manual, 5th Edition, 2025",
+      "candidates": [
+        "C:/Users/Aaron/.openclaw-scout/workspace/builders_manual"
+      ],
+      "discovery_names": ["builders_manual"],
+      "probe_glob": "**/page_0237.png"
+    },
+    {
+      "id": "builders-manual-archive",
+      "role": "visual_and_source_fallback",
+      "kind": "zip",
+      "edition": "PHTA Builder's Manual, 5th Edition, 2025",
+      "candidates": [
+        "C:/GrokBot/inbox/PHTA_builders_manual_full_pack.zip",
+        "C:/Users/Aaron/.openclaw-scout/workspace/skills/phta-builders-manual/PHTA_builders_manual_full_pack.zip"
+      ],
+      "discovery_names": ["PHTA_builders_manual_full_pack.zip"],
+      "expected_bytes": 722657983,
+      "expected_zip_entries": 1342,
+      "expected_zip_index_sha256": "379B3822EDF08959A2AD9A6D402B7FC6932891668EE95B35032B73E1DADF8D66"
+    },
+    {
+      "id": "e211-primary-pdf",
+      "role": "focused_hydraulics_primary",
+      "kind": "file",
+      "edition": "Engineering 211, Third Edition, March 2025",
+      "candidates": [
+        "C:/North_Star_Projects/Builders_Manual/E211-Fluid_Hydraulics_TeachFirst/E211_Fluid_Hydraulics_PHTA.pdf"
+      ],
+      "discovery_names": ["E211_Fluid_Hydraulics_PHTA.pdf"],
+      "expected_bytes": 12716165,
+      "expected_sha256": "253019E47F3E851987CF40A6BC1D6DFF891594BD76769BAB4C29F3104AE36891"
+    },
+    {
+      "id": "e211-reference-set",
+      "role": "navigation_reference",
+      "kind": "file",
+      "edition": "Engineering 211, Third Edition, March 2025",
+      "candidates": [
+        "C:/North_Star_Projects/Builders_Manual/E211-Fluid_Hydraulics_TeachFirst/E211_Fluid_Hydraulics_Reference_Set_1.pdf"
+      ],
+      "discovery_names": ["E211_Fluid_Hydraulics_Reference_Set_1.pdf"],
+      "expected_sha256": "D3F3B2A3B2D0AA7A8226298B9AA5E60616E96E70B95A6F65AA8082D7F0C472AC"
+    }
+  ],
+  "capabilities": {
+    "core": [
+      "references/manual-source",
+      "references/hydraulic-data.json",
+      "references/e211/calculation-data.json",
+      "scripts/hydraulic_calculator.py"
+    ],
+    "manual_visual": ["builders-manual-figure-tree", "builders-manual-archive"],
+    "e211_primary": ["e211-primary-pdf"]
+  }
+}

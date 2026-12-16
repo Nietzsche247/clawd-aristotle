@@ -1,0 +1,46 @@
+{
+  "agent_name": "empiricus",
+  "machine_name": "NIETZSCHE-I9",
+  "node_role": "client",
+  "os": "Windows_NT (x64)",
+  "hardware_summary": "Intel i9 Desktop",
+  "network_identity": {
+    "tailscale_ip": "100.65.240.87",
+    "lan_ip": "10.0.0.48",
+    "hostname": "nietzsche-i9",
+    "reachable_endpoints": [
+      { "name": "core-ledger-staging", "url": "http://100.108.47.36:3003", "status": "reachable" },
+      { "name": "core-comms-hub", "url": "http://100.108.47.36:3001", "status": "reachable" },
+      { "name": "core-ledger-prod", "url": "http://100.108.47.36:3002", "status": "reachable" }
+    ]
+  },
+  "installed_runtimes": {
+    "node": "v24.13.0",
+    "npm": null,
+    "git": null,
+    "pm2": null,
+    "ollama": null,
+    "python": null
+  },
+  "service_access": [
+    { "name": "core-ledger-staging", "port": 3003, "url": "http://100.108.47.36:3003", "reachable": true },
+    { "name": "core-comms-hub", "port": 3001, "url": "http://100.108.47.36:3001", "reachable": true }
+  ],
+  "filesystem_access": {
+    "writable_paths": ["C:\\North_Star_Contracts\\"],
+    "readable_paths": ["C:\\North_Star_Contracts\\"],
+    "config_paths": []
+  },
+  "permissions": {
+    "is_admin": true,
+    "can_control_services": false,
+    "can_write_ledger": true,
+    "can_create_users": false,
+    "notes": "Client node. UAC blocks user creation from agent exec. Writes to Core via HTTP over Tailscale."
+  },
+  "available_tools": ["exec", "read", "write", "edit", "web_search", "message"],
+  "missing_dependencies": ["npm", "git", "pm2", "ollama"],
+  "last_discovered_at": "2026-03-06T21:40:00.000Z",
+  "discovery_method": "manual",
+  "notes": "Client node. Proven via client-node-proof.js 10/10 PASS over Tailscale. Fresh-user proof blocked by UAC (deferred)."
+}

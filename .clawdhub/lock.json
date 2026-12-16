@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "self-improving-agent": {
+      "version": "1.0.5",
+      "installedAt": 1771466247691
+    },
+    "gog": {
+      "version": "1.0.0",
+      "installedAt": 1771466271158
+    },
+    "tavily-search": {
+      "version": "1.0.0",
+      "installedAt": 1771466342070
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1771466380167
+    },
+    "exa-web-search-free": {
+      "version": "1.0.1",
+      "installedAt": 1771466641263
+    },
+    "qmd": {
+      "version": "1.0.0",
+      "installedAt": 1771468174184
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PHTA Systemic Pool Builder"
+  short_description: "Design and audit pools as connected systems"
+  default_prompt: "Use $phta-build-pool-systems to design or audit this pool/spa project as one coordinated system and return an Omni technical-basis handoff when it feeds estimating or Simple Sets."

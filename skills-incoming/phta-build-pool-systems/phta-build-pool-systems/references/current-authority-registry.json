@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "last_verified": "2026-09-03",
+  "purpose": "Routing index for current official sources; not proof of local adoption or project applicability.",
+  "authorities": [
+    {
+      "id": "phta-builders-manual-5-2025",
+      "title": "PHTA Builder's Manual, 5th Edition",
+      "edition": "2025",
+      "publisher": "Pool & Hot Tub Alliance",
+      "official_url": "https://portal.phta.org/Store/Product-Catalog/Product-Details?productid=%7BA15EBEB0-2693-F011-B4CC-6045BD07CAAF%7D",
+      "role": "Integrated training and design baseline; check publisher errata.",
+      "adoption_note": "Not a code-adoption record."
+    },
+    {
+      "id": "ansi-phta-icc-5-2025",
+      "title": "ANSI/PHTA/ICC-5 Standard for Residential Inground Swimming Pools",
+      "edition": "2025",
+      "publisher": "Pool & Hot Tub Alliance",
+      "official_url": "https://portal.phta.org/Store/Product-Catalog/Product-Details?productid=%7B2D542EF0-F067-F011-BEC2-6045BD0356C1%7D",
+      "role": "Residential inground pool standard; verify AHJ adoption and amendments.",
+      "adoption_note": "Project jurisdiction controls."
+    },
+    {
+      "id": "ansi-phta-icc-npc-12-2025",
+      "title": "ANSI/PHTA/ICC/NPC-12 Standard for the Plastering of Swimming Pools and Spas",
+      "edition": "2025",
+      "publisher": "Pool & Hot Tub Alliance",
+      "official_url": "https://portal.phta.org/Store/Product-Catalog/Product-Details?productid=%7B3AE0ACAF-9010-F011-9988-000D3A30224C%7D",
+      "role": "Plastering baseline; coordinate manufacturer and project finish requirements.",
+      "adoption_note": "Verify contract/AHJ applicability."
+    },
+    {
+      "id": "ansi-phta-icc-11-2026",
+      "title": "ANSI/PHTA/ICC-11 Standard for Water Quality in Public Pools and Spas",
+      "edition": "2026",
+      "publisher": "Pool & Hot Tub Alliance",
+      "official_url": "https://portal.phta.org/Store/Product-Catalog/Product-Details?productid=%7B2577C91E-761D-F111-8341-6045BD07461C%7D",
+      "role": "Public pool/spa water-quality routing source.",
+      "adoption_note": "Verify facility class and enforcing authority."
+    },
+    {
+      "id": "ispsc-2024",
+      "title": "2024 International Swimming Pool and Spa Code",
+      "edition": "2024",
+      "publisher": "International Code Council",
+      "official_url": "https://codes.iccsafe.org/content/ISPSC2024P1",
+      "role": "Model code; verify locally adopted edition and amendments.",
+      "adoption_note": "Model publication is not evidence of local adoption."
+    },
+    {
+      "id": "arizona-administrative-code-title-18-chapter-5",
+      "title": "Arizona Administrative Code, Title 18, Chapter 5",
+      "edition": "Current online compilation",
+      "publisher": "Arizona Secretary of State",
+      "official_url": "https://apps.azsos.gov/public_services/Title_18/18-05.pdf",
+      "role": "Arizona environmental/public water-system routing source where applicable.",
+      "adoption_note": "Verify current quarterly supplement, applicability, and local requirements."
+    }
+  ]
+}

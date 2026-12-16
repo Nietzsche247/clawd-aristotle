@@ -1,0 +1,46 @@
+{
+  "agent_name": "plato",
+  "machine_name": "NIETZSCHE2025",
+  "node_role": "client",
+  "os": "Windows_NT (x64)",
+  "hardware_summary": "Desktop Windows PC",
+  "network_identity": {
+    "tailscale_ip": "100.73.106.82",
+    "lan_ip": "10.0.0.50",
+    "hostname": "nietzsche2025",
+    "reachable_endpoints": [
+      { "name": "core-ledger-staging", "url": "http://100.108.47.36:3003", "status": "reachable" },
+      { "name": "core-comms-hub", "url": "http://100.108.47.36:3001", "status": "reachable" },
+      { "name": "core-ledger-prod", "url": "http://100.108.47.36:3002", "status": "reachable" }
+    ]
+  },
+  "installed_runtimes": {
+    "node": "v24.13.0",
+    "npm": null,
+    "git": null,
+    "pm2": null,
+    "ollama": null,
+    "python": null
+  },
+  "service_access": [
+    { "name": "core-ledger-staging", "port": 3003, "url": "http://10.0.0.49:3003", "reachable": true },
+    { "name": "core-comms-hub", "port": 3001, "url": "http://10.0.0.49:3001", "reachable": true }
+  ],
+  "filesystem_access": {
+    "writable_paths": ["C:\\North_Star_Contracts\\"],
+    "readable_paths": ["C:\\North_Star_Contracts\\"],
+    "config_paths": []
+  },
+  "permissions": {
+    "is_admin": true,
+    "can_control_services": false,
+    "can_write_ledger": true,
+    "can_create_users": false,
+    "notes": "Client node. No local NorthStar services. Writes to Core via HTTP."
+  },
+  "available_tools": ["exec", "read", "write", "edit", "web_search", "message"],
+  "missing_dependencies": ["npm", "git", "pm2", "ollama"],
+  "last_discovered_at": "2026-03-06T19:22:00.000Z",
+  "discovery_method": "manual",
+  "notes": "Client node. Proven via client-node-proof.js 10/10 PASS over LAN. Tailscale DERP relay was slow, LAN fallback used."
+}

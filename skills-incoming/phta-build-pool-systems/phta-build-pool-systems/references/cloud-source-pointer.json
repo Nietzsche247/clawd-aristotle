@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "provider": "google_drive",
+  "status": "uploaded_private_unshared",
+  "folder_name": "PHTA Pool Systems Source Vault",
+  "folder_id": "1ARXOrVPDLOJyqIKoP9K5BPTWcqBHc2kz",
+  "folder_url": "https://drive.google.com/drive/folders/1ARXOrVPDLOJyqIKoP9K5BPTWcqBHc2kz",
+  "subfolders": {
+    "skill_package": {"id": "1Qi1LDxfliQdExQgLI65haHXqpui9HBRr", "url": "https://drive.google.com/drive/folders/1Qi1LDxfliQdExQgLI65haHXqpui9HBRr"},
+    "verified_sources": {"id": "1iYtCfuB0dU6HEb8E2KYAHuzt6aqNzczh", "url": "https://drive.google.com/drive/folders/1iYtCfuB0dU6HEb8E2KYAHuzt6aqNzczh"},
+    "pointer_and_health": {"id": "12bYKD9iQhj1wgffVWC9J1Ho64YC4XST4", "url": "https://drive.google.com/drive/folders/12bYKD9iQhj1wgffVWC9J1Ho64YC4XST4"}
+  },
+  "sharing": {
+    "configured": false,
+    "scope": null,
+    "permission": null
+  },
+  "artifacts": [
+    {"name": "E211_Fluid_Hydraulics_PHTA.pdf", "id": "1XvQQZEdXjzly_SYbpg4hMyOqsq_i67Fv", "url": "https://drive.google.com/file/d/1XvQQZEdXjzly_SYbpg4hMyOqsq_i67Fv/view?usp=drivesdk", "bytes": 12716165, "sha256": "253019E47F3E851987CF40A6BC1D6DFF891594BD76769BAB4C29F3104AE36891"},
+    {"name": "E211_Fluid_Hydraulics_Reference_Set_1.pdf", "id": "1LQ-jp4hUCNeTcGihbRlxN9RZ2ii7csjc", "url": "https://drive.google.com/file/d/1LQ-jp4hUCNeTcGihbRlxN9RZ2ii7csjc/view?usp=drivesdk", "bytes": 275298, "sha256": "D3F3B2A3B2D0AA7A8226298B9AA5E60616E96E70B95A6F65AA8082D7F0C472AC"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part001", "id": "1Vc2tlg6dMBdRtjN7UTaOqT9Ez5MpAbA_", "bytes": 94371840, "sha256": "CF929434E5F02911F4F19D59B8D027228ACCB2D41CAFD3731CE20AC0B30FC04E"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part002", "id": "1QEYaUxPzViAF0ocCqqpsYQCfXchWcglW", "bytes": 94371840, "sha256": "F57CEACD5C57A01616FB4563B2C23F39BC4313C2E45946E87EAEB0796989D7E0"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part003", "id": "1mIvlBmuouQa-CUnOTW9E3JpXApweEJAv", "bytes": 94371840, "sha256": "DA8F2229606E54915595C6E0E0D226AB017031480E6CACE1992210A83930243D"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part004", "id": "1d_ymYexxIAG8kKdlCjQVdztk5zTSq_LE", "bytes": 94371840, "sha256": "4A8E149FAEC8266CD1717DF77C615FAD298CAD8D88F92613FDE425273D4BA5C7"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part005", "id": "1lyhVT8RFJ8NnPuweiO6DMbFwXaNQgCIx", "bytes": 94371840, "sha256": "CAB2D238FE68F2C03852E2669D1BA1BC463AEBFF7C6DE555AED629B45EFDCC1E"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part006", "id": "11PlBtbyICZtPLiYcsI0QzvgUJADKcVpn", "bytes": 94371840, "sha256": "99422F8A111D32AA7CCA5C71C7286D34C4C5AE1499D7F69190B9C710BD2A4E52"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part007", "id": "1uLdPyirFR6a43zRmKda5UYe4ocx1KgY0", "bytes": 94371840, "sha256": "B5CE0801F433AC8528F751D138D8B1CBD76A048A1070BAF19BE4C77DE5ECA467"},
+    {"name": "PHTA_builders_manual_full_pack.zip.part008", "id": "1c-ktdEOio9CJ6ZlXJJ4kOJlnLGXcdJ5X", "bytes": 62055103, "sha256": "93FD94250DDCA78FC7079BA5874279E436CD6D17B5B19654B3F23694DC061CD4"},
+    {"name": "PHTA_source_vault_manifest.json", "id": "1RvoSaTXpL7xSJXMa_Ij-bMbARJQyZIFH", "url": "https://drive.google.com/file/d/1RvoSaTXpL7xSJXMa_Ij-bMbARJQyZIFH/view?usp=drivesdk"},
+    {"name": "Restore-PHTASourceArchive.ps1", "id": "1pwfFWKm_bV9asEdhs7483DPxVfQ1slzJ", "url": "https://drive.google.com/file/d/1pwfFWKm_bV9asEdhs7483DPxVfQ1slzJ/view?usp=drivesdk"}
+  ],
+  "runtime_rule": "Cloud storage is the recovery and distribution layer. Download or sync verified source files locally before figure/PDF extraction; bundled text and calculators remain available without cloud access."
+}

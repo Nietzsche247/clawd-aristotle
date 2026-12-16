@@ -1,0 +1,536 @@
+{
+ "sheet_id": "Field Sheet 04 \u00b7 rev A",
+ "title": "Pool + Spa, Suction-Side Vac",
+ "subtitle": "U-3 twin-port skimmer with the drain diverter closed, vac line, spa on 3-ways. Spa jets on a dedicated aux pump. Solved on the digitized VSF curve.",
+ "verified": "standard",
+ "W": 2400,
+ "trunk_gap": 185,
+ "sources": [
+  {
+   "name": "Skimmer",
+   "icon": "skimmer",
+   "note2": "U-3 body \u00b7 2\" ports \u00b7 25 ft \u00b7 2 sweep 90",
+   "edge": {
+    "kind": "suction",
+    "nominal": "2\"",
+    "d": 2.067,
+    "gpm": 30
+   }
+  },
+  {
+   "name": "Main drain",
+   "icon": "drain",
+   "to_source": 0,
+   "valve": true,
+   "closed": true,
+   "valve_note": "diverter valve in skimmer body\nnormally CLOSED \u00b7 0 GPM\nopen MD steals the vac's pull",
+   "valve_note_home": "valve inside the skimmer\nkept CLOSED so the floor\nvacuum keeps its suction",
+   "note": "2\" line to U-3 second port",
+   "edge": {
+    "kind": "suction",
+    "d": 2.067
+   }
+  },
+  {
+   "name": "Vac line",
+   "icon": "vacport",
+   "note2": "40 ft corrugated hose \u00b7 C=120",
+   "edge": {
+    "kind": "vac",
+    "nominal": "2\"",
+    "d": 2.0,
+    "gpm": 20
+   }
+  },
+  {
+   "name": "Spa main drain",
+   "icon": "drain",
+   "note2": "30 ft \u00b7 2 sweep 90 \u00b7 VGB dual drain",
+   "edge": {
+    "kind": "suction",
+    "nominal": "3\"",
+    "d": 3.068,
+    "gpm": 25
+   }
+  }
+ ],
+ "trunk": [
+  {
+   "id": "way_s",
+   "kind": "threeway",
+   "name": "Suction 3-way",
+   "note": "pool (skim + vac) / spa",
+   "edge": {
+    "kind": "suction",
+    "nominal": "3\"",
+    "d": 3.068,
+    "gpm": 50,
+    "len_ft": 8,
+    "fit": "2 ball \u00b7 1 check \u00b7 pad at waterline"
+   }
+  },
+  {
+   "id": "pump",
+   "kind": "pump",
+   "name": "Pump",
+   "note": "IntelliFlo VSF 3HP",
+   "note2": "program: 50 high \u00b7 20 cruise \u00b7 25 spa (GPM setpoints)",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 50,
+    "len_ft": 4,
+    "fit": "1 union"
+   }
+  },
+  {
+   "id": "filter",
+   "kind": "filter",
+   "name": "Filter",
+   "note": "design on dirty",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 50,
+    "len_ft": 4,
+    "fit": "1 union"
+   }
+  },
+  {
+   "id": "heater",
+   "kind": "heater",
+   "name": "Heater",
+   "note": "heats pool OR spa",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 50,
+    "len_ft": 4,
+    "fit": "1 ball"
+   },
+   "note2": "the two 3-ways decide which body",
+   "bypass": true
+  },
+  {
+   "id": "salt",
+   "kind": "saltcell",
+   "name": "Salt cell",
+   "note": "window 25-80 GPM",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 50,
+    "len_ft": 2,
+    "fit": "1 check"
+   },
+   "bypass": true
+  },
+  {
+   "id": "flovis",
+   "kind": "flovis",
+   "name": "FloVis meter",
+   "note": "50 high \u00b7 20 cruise \u00b7 25 spa",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 50,
+    "len_ft": 4,
+    "fit": "3-way splits pool / spa below"
+   }
+  },
+  {
+   "id": "way_r",
+   "kind": "threeway",
+   "name": "Return 3-way",
+   "note": "pool returns / spa returns",
+   "gap": 300,
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 50,
+    "len_ft": 25,
+    "fit": "25 ft to pool \u00b7 4 corner sweeps \u00b7 2 tee branch"
+   }
+  },
+  {
+   "id": "tee",
+   "kind": "valve",
+   "name": "Pool return tee",
+   "note": "100% to wall returns"
+  }
+ ],
+ "fan": {
+  "name": "Pool wall returns",
+  "note": "2.5\" trunk \u00b7 1.5\" branches",
+  "ports": [
+   {
+    "name": "Eyeball return 1",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   },
+   {
+    "name": "Eyeball return 2",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   },
+   {
+    "name": "Eyeball return 3",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   },
+   {
+    "name": "Eyeball return 4",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   }
+  ]
+ },
+ "fan2": {
+  "attach": "way_r",
+  "icon": "threeway",
+  "name": "Spa side",
+  "note": "spa leg check valve \u00b7 no idle trickle",
+  "ports": [
+   {
+    "name": "Spa eyeball returns x 2",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   },
+   {
+    "name": "Spillway (spa to pool)",
+    "icon": "spillway",
+    "note": "trickle in pool modes"
+   }
+  ]
+ },
+ "whats_open": {
+  "rows": [
+   [
+    "High: skimmer 30 + vac 20",
+    "50 GPM"
+   ],
+   [
+    "Main drain (diverter closed)",
+    "0 GPM"
+   ],
+   [
+    "Spa circulate: spa MD to 2 eyeballs",
+    "25 GPM"
+   ],
+   [
+    "Spa jets (aux pump, separate)",
+    "90 GPM"
+   ]
+  ],
+  "total_label": "Main pump design flow",
+  "total": "50 GPM high speed"
+ },
+ "callout": {
+  "lines": [
+   "High (vac + skim): 50 GPM setpoint \u00b7 TDH 14.8 ft \u00b7 1,721 RPM \u00b7 571 W",
+   "Cruise: 20 GPM \u00b7 3.0 ft \u00b7 766 RPM \u00b7 105 W",
+   "Spa circulate: 25 GPM \u00b7 5.0 ft \u00b7 982 RPM \u00b7 187 W",
+   "Spa jets: aux pump, 90 GPM, switched at spa controls"
+  ]
+ },
+ "elevations": "Omni standard build geometry v1: equipment 25 ft from the pool, no elevation difference anywhere (static 0), pool depth 5 ft, dedicated pool MD run 38 ft (25 + 5 down + 8 over, 2 sweeps), 4 pool corners = 4 sweeps on the wall loop, 2+ sweeps at the equipment. Spa MD 30 ft, spa mode only. Suction: skimmer leg vs vac hose parallel, MAX governs.",
+ "legend": [
+  [
+   "pump",
+   "Pump"
+  ],
+  [
+   "drain",
+   "Main drain"
+  ],
+  [
+   "skimmer",
+   "Skimmer (U-3)"
+  ],
+  [
+   "vacport",
+   "Vac port"
+  ],
+  [
+   "threeway",
+   "3-way valve"
+  ],
+  [
+   "valve",
+   "Diverter valve"
+  ],
+  [
+   "flovis",
+   "FloVis meter"
+  ],
+  [
+   "eyeball",
+   "Eyeball return"
+  ],
+  [
+   "spillway",
+   "Spillway"
+  ],
+  [
+   "jet",
+   "Therapy jet"
+  ]
+ ],
+ "math_h": 500,
+ "math_h_homeowner": 440,
+ "math": [
+  {
+   "title": "NEED, in GPM",
+   "lines": [
+    [
+     "p",
+     "Suction lines compete: the drain diverter\nstays CLOSED so the vac keeps its pull.\nThe 3-ways pick pool or spa."
+    ],
+    [
+     "eq",
+     "skimmer demand",
+     "30"
+    ],
+    [
+     "eq",
+     "vac cleaner demand",
+     "+ 20"
+    ],
+    [
+     "hero",
+     "High speed sends",
+     "50 GPM"
+    ],
+    [
+     "eq",
+     "spa circulate: 2 eyeballs x 12.5",
+     "25 GPM"
+    ],
+    [
+     "eq",
+     "spa jets: 6 x 15 on the AUX pump",
+     "90 GPM"
+    ]
+   ]
+  },
+  {
+   "title": "SETPOINT, then SPEED",
+   "lines": [
+    [
+     "p",
+     "VSF pumps are programmed in GPM; the\ndrive finds the speed. The 2\" skimmer\nleg and vac hose tie for governing path."
+    ],
+    [
+     "eq",
+     "program high: 50 GPM @ 14.8 ft",
+     "1,721 RPM"
+    ],
+    [
+     "eq",
+     "program cruise: 20 GPM @ 3.0 ft",
+     "766 RPM"
+    ],
+    [
+     "eq",
+     "program spa: 25 GPM @ 5.0 ft",
+     "982 RPM"
+    ],
+    [
+     "hero",
+     "All inside limits",
+     "600-3,450"
+    ]
+   ]
+  },
+  {
+   "title": "POWER and COST",
+   "lines": [
+    [
+     "p",
+     "Watts from the same digitized curve.\nJets burn on the aux pump only while\nyou soak."
+    ],
+    [
+     "eq",
+     "high 571 W x 4 hr",
+     "834 kWh/yr"
+    ],
+    [
+     "eq",
+     "cruise 105 W x 6 hr",
+     "230 kWh/yr"
+    ],
+    [
+     "eq",
+     "spa circ 187 W x 1 hr",
+     "68 kWh/yr"
+    ],
+    [
+     "hero",
+     "Main pump at $0.14/kWh",
+     "$159 / yr"
+    ]
+   ]
+  }
+ ],
+ "tdh": {
+  "cols": [
+   [
+    "Suction: MAX path + trunk",
+    "0.7 ft"
+   ],
+   [
+    "Return + loop + bypass hardware",
+    "2.6 ft"
+   ],
+   [
+    "Filter + heater + salt + check + eyeballs",
+    "11.5 ft"
+   ],
+   [
+    "Static (no elevation, standard)",
+    "0.0 ft"
+   ],
+   [
+    "TDH high / cruise / spa",
+    "14.8 / 3.0 / 5.0"
+   ]
+  ],
+  "note": "Standard build geometry per the engineer's basis note; U-3 2\" ports per Pentair spec; filter designed on dirty. Spa counts assumed: 2 eyeballs on the main pump, 6 jets on the aux (over the 4-jet shared limit). Heater and salt service bypasses are in the friction totals. IntelliFlo VSF drives are programmed by GPM setpoint; RPM shown is the solved speed at computed TDH. Bypass hardware is included in the friction totals. Verify at startup: FloVis 50 GPM on high, 25 in spa mode, filter PSI, heater min-flow interlock."
+ },
+ "tagline": "Vac and skim on high, spa on its own turn, jets on their own pump.",
+ "footnote": "Heating either body on different days is valve position, not plumbing: both 3-ways to spa = the one heater warms the spa; flip to pool = it warms the pool. Never both at once. Spa check valve stops idle spillway trickle (calcium defense). Drain diverter opens only to drain or lower the pool. Heater min 25 GPM while firing.",
+ "footnote_homeowner": "Your pool cleans itself on high speed, the spa gets its own turn, and the big jet pump only runs while you soak.",
+ "math_homeowner": [
+  {
+   "title": "WATER NEEDED",
+   "lines": [
+    [
+     "p",
+     "Cleaning and skimming run together.\nThe drain valve stays closed so the\nvacuum keeps its suction."
+    ],
+    [
+     "eq",
+     "skimmer",
+     "30"
+    ],
+    [
+     "eq",
+     "vacuum cleaner",
+     "+ 20"
+    ],
+    [
+     "hero",
+     "High speed moves",
+     "50 GPM"
+    ]
+   ]
+  },
+  {
+   "title": "POOL AND SPA",
+   "lines": [
+    [
+     "p",
+     "Two valves swing the water to the\nspa for its daily turn. Jets have\ntheir own pump."
+    ],
+    [
+     "eq",
+     "pool: clean + skim",
+     "4 hr/day"
+    ],
+    [
+     "eq",
+     "pool: gentle circulate",
+     "6 hr/day"
+    ],
+    [
+     "eq",
+     "spa: freshen up",
+     "1 hr/day"
+    ],
+    [
+     "hero",
+     "Set once",
+     "runs itself"
+    ]
+   ]
+  },
+  {
+   "title": "WHAT IT COSTS",
+   "lines": [
+    [
+     "p",
+     "Slow water is cheap water. The jet\npump costs only while you soak."
+    ],
+    [
+     "eq",
+     "main pump, whole year",
+     "1,132 kWh/yr"
+    ],
+    [
+     "hero",
+     "About",
+     "$159 / yr"
+    ]
+   ]
+  }
+ ],
+ "aux_circuit": {
+  "label": "Spa jet circuit \u00b7 AUX PUMP \u00b7 separate from the main loop",
+  "note": "Spa Jets button on the automation fires the aux pump \u00b7 raw spa water, never through filter or heater",
+  "items": [
+   [
+    "drain",
+    "Spa jet suction",
+    "dedicated 2.5\" from spa"
+   ],
+   [
+    "pump",
+    "Aux jet pump",
+    "sized for 90 GPM \u00b7 runs only while soaking"
+   ],
+   [
+    "jet",
+    "6 therapy jets",
+    "6 x 15 = 90 GPM \u00b7 air venturi at each jet"
+   ]
+  ]
+ },
+ "doc_kind": "One-Line Hydraulic Field Sheet",
+ "qualification": "Computed by the Omni one-line hydraulic engine: Hazen-Williams friction (C=150 rigid PVC, C=120 corrugated hose), fitting equivalent lengths including bypass and valve hardware, component head curves, and operating points solved on the digitized IntelliFlo VSF 3HP manufacturer curve at the computed TDH; wattage read from the curve's digitized power points, never nameplate. IntelliFlo VSF drives are programmed by GPM setpoint at startup; RPM shown is the resulting operating speed, tuned and verified against the FloVis meters. Qualified under omnipoolsaz.com engineering, Omni Pool Builders & Design. Screening-level design sheet for planning and field verification; DRAFT anchors listed in the engineer's note remain open until confirmed by spec sheet or field measurement."
+}

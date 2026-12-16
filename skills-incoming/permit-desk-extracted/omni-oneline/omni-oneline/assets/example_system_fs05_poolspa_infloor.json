@@ -1,0 +1,234 @@
+{
+ "_comment": "FS05: pool + spa, both infloor. Pool: 16 standard heads on 6-port valve ports 1-5 (3/3/3/3/4), port 6 = venturi wall loop around the POOL (4 x 5 GPM). Spa: 5 heads on A&A 3-port valve (zones 3 + 2); the 2 spa venturi wall returns tee off the spa return line JUST PRIOR to the spa valve, with a check valve, so the idle spa never trickles over the spillway (calcium prevention). They flow with every spa zone. Venturi skimmer own return line, pool leg only. Suction and return 3-ways select pool or spa. DRAFT anchors: 12 GPM/head, 10 PSI activation, 5 GPM venturi drive. Omni standard build geometry v1: eq-to-pool 25 ft, static 0, pool MD 38 ft, spa MD 30 ft, zone feeds 40 ft, wall loop 100 ft + 4 corner sweeps, skimmer line 25 ft. QuikSkim venturi drive corrected to 7 GPM (A&A sourced): pool cleaning 55 GPM, wall sweep 27. Eco Valve restriction added: 2 PSI at 85 GPM placeholder, square-law on branch flow (pool 48, spa valve 36, wall 20).",
+ "pump": "IntelliFlo VSF 3HP",
+ "static_ft": 0.0,
+ "activation_psi": 0,
+ "rate_kwh": 0.14,
+ "segments": [
+  {
+   "name": "pool MD suction",
+   "kind": "suction",
+   "d": 3.068,
+   "len_ft": 38,
+   "fittings": {
+    "sweep_90": 2,
+    "tee_branch": 1,
+    "three_way_valve": 1
+   },
+   "gpm_pool_clean": 55,
+   "gpm_wall_sweep": 27,
+   "gpm_cruise": 20,
+   "gpm_spa_clean": 0
+  },
+  {
+   "name": "spa MD suction",
+   "kind": "suction",
+   "d": 3.068,
+   "len_ft": 30,
+   "fittings": {
+    "sweep_90": 2,
+    "tee_branch": 1,
+    "three_way_valve": 1
+   },
+   "gpm_pool_clean": 0,
+   "gpm_wall_sweep": 0,
+   "gpm_cruise": 0,
+   "gpm_spa_clean": 36
+  },
+  {
+   "name": "equipment pad run",
+   "kind": "return",
+   "d": 2.469,
+   "len_ft": 14,
+   "fittings": {
+    "union": 2,
+    "ball_valve": 4,
+    "three_way_valve": 2,
+    "tee_straight": 3,
+    "check_valve": 1,
+    "sweep_90": 2
+   },
+   "gpm_pool_clean": 55,
+   "gpm_wall_sweep": 27,
+   "gpm_cruise": 20,
+   "gpm_spa_clean": 36,
+   "_bypass": "heater bypass (3-way + tee + check) and salt 3-valve bypass hardware in flow path"
+  },
+  {
+   "name": "pool valve leg",
+   "kind": "return",
+   "d": 2.469,
+   "len_ft": 8,
+   "parallel_set": "return_split",
+   "path": "valve",
+   "gpm_pool_clean": 48,
+   "gpm_wall_sweep": 20,
+   "gpm_cruise": 0,
+   "gpm_spa_clean": 0
+  },
+  {
+   "name": "pool zone feed (worst: 4-head)",
+   "kind": "return",
+   "d": 2.067,
+   "len_ft": 40,
+   "fittings": {
+    "sweep_90": 2
+   },
+   "parallel_set": "return_split",
+   "path": "valve",
+   "gpm_pool_clean": 48,
+   "gpm_wall_sweep": 0,
+   "gpm_cruise": 0,
+   "gpm_spa_clean": 0
+  },
+  {
+   "name": "wall loop feed (pool perimeter)",
+   "kind": "return",
+   "d": 2.067,
+   "len_ft": 100,
+   "parallel_set": "return_split",
+   "path": "valve",
+   "gpm_pool_clean": 0,
+   "gpm_wall_sweep": 20,
+   "gpm_cruise": 0,
+   "gpm_spa_clean": 0,
+   "fittings": {
+    "sweep_90": 4
+   }
+  },
+  {
+   "name": "venturi skimmer return line",
+   "kind": "return",
+   "d": 1.61,
+   "len_ft": 25,
+   "fittings": {
+    "sweep_90": 2
+   },
+   "parallel_set": "return_split",
+   "path": "skimmer",
+   "gpm_pool_clean": 7,
+   "gpm_wall_sweep": 7,
+   "gpm_cruise": 20,
+   "gpm_spa_clean": 0
+  },
+  {
+   "name": "spa valve leg + zone feed",
+   "kind": "return",
+   "d": 2.067,
+   "len_ft": 30,
+   "fittings": {
+    "sweep_90": 2,
+    "check_valve": 1
+   },
+   "gpm_pool_clean": 0,
+   "gpm_wall_sweep": 0,
+   "gpm_cruise": 0,
+   "gpm_spa_clean": 46
+  }
+ ],
+ "components": [
+  {
+   "type": "filter_cart_dirty"
+  },
+  {
+   "type": "heater_gas"
+  },
+  {
+   "type": "salt_cell"
+  },
+  {
+   "type": "check_valve_flat"
+  },
+  {
+   "type": "infloor_zone",
+   "count": 4,
+   "gpm_total": 48,
+   "modes": [
+    "pool_clean"
+   ],
+   "_what": "pool worst zone 4 heads x 12"
+  },
+  {
+   "type": "infloor_zone",
+   "count": 3,
+   "gpm_total": 36,
+   "modes": [
+    "spa_clean"
+   ],
+   "_what": "spa worst zone 3 heads x 12"
+  },
+  {
+   "type": "custom",
+   "head_ft": 23.1,
+   "modes": [
+    "pool_clean",
+    "spa_clean"
+   ],
+   "_what": "head activation 10 PSI x 2.31 (UNVERIFIED)"
+  },
+  {
+   "type": "wall_return_venturi",
+   "count": 4,
+   "gpm_total": 20,
+   "modes": [
+    "wall_sweep"
+   ],
+   "_what": "pool wall loop: 4 venturi returns"
+  },
+  {
+   "type": "wall_return_venturi",
+   "count": 2,
+   "gpm_total": 10,
+   "modes": [
+    "spa_clean"
+   ],
+   "_what": "2 spa venturi walls, teed before spa valve, flow with every spa zone"
+  },
+  {
+   "type": "custom",
+   "head_ft": 1.47,
+   "modes": [
+    "pool_clean"
+   ],
+   "_what": "pool valve loss at 48 GPM"
+  },
+  {
+   "type": "custom",
+   "head_ft": 0.83,
+   "modes": [
+    "spa_clean"
+   ],
+   "_what": "spa 3-port valve loss at 36 GPM"
+  },
+  {
+   "type": "custom",
+   "head_ft": 0.26,
+   "modes": [
+    "wall_sweep"
+   ],
+   "_what": "pool valve loss at 20 GPM (port 6)"
+  }
+ ],
+ "modes": [
+  {
+   "name": "pool_clean",
+   "gpm": 55,
+   "hours_per_day": 4
+  },
+  {
+   "name": "spa_clean",
+   "gpm": 46,
+   "hours_per_day": 1
+  },
+  {
+   "name": "wall_sweep",
+   "gpm": 27,
+   "hours_per_day": 0
+  },
+  {
+   "name": "cruise",
+   "gpm": 20,
+   "hours_per_day": 8
+  }
+ ]
+}

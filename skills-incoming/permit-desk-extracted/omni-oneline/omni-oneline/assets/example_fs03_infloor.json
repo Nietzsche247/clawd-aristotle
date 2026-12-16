@@ -1,0 +1,476 @@
+{
+ "sheet_id": "Field Sheet 03 \u00b7 rev A",
+ "title": "Pool with Infloor Cleaning",
+ "subtitle": "16 floor heads (3/8\" orifice, 12 GPM sourced) on a 6-port valve, wall loop on port 6, QuikSkim venturi (7 GPM sourced) on its own return line.",
+ "verified": "standard",
+ "trunk_gap": 175,
+ "trunk": [
+  {
+   "id": "drain",
+   "kind": "drain",
+   "name": "Main drain",
+   "note": "100% of suction",
+   "note2": "38 ft dedicated \u00b7 VGB dual drain",
+   "edge": {
+    "kind": "suction",
+    "nominal": "3\"",
+    "d": 3.068,
+    "gpm": 58,
+    "len_ft": 38,
+    "fit": "2 sweep 90 (down + over) \u00b7 VGB tee \u00b7 flooded"
+   }
+  },
+  {
+   "id": "pump",
+   "kind": "pump",
+   "name": "Pump",
+   "note": "IntelliFlo VSF 3HP",
+   "note2": "program: 55 GPM clean \u00b7 20 cruise (VSF holds flow)",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 4,
+    "fit": "1 union"
+   }
+  },
+  {
+   "id": "filter",
+   "kind": "filter",
+   "name": "Filter",
+   "note": "cartridge \u00b7 design on dirty",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 4,
+    "fit": "1 union"
+   }
+  },
+  {
+   "id": "heater",
+   "kind": "heater",
+   "name": "Heater",
+   "note": "min 25 GPM when firing",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 4,
+    "fit": "1 ball"
+   },
+   "bypass": true
+  },
+  {
+   "id": "salt",
+   "kind": "saltcell",
+   "name": "Salt cell",
+   "note": "window 25-80 GPM",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 2,
+    "fit": "1 check"
+   },
+   "bypass": true
+  },
+  {
+   "id": "flovis",
+   "kind": "flovis",
+   "name": "FloVis meter",
+   "note": "reads 55 GPM cleaning",
+   "note2": "20 GPM on cruise",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 58,
+    "len_ft": 2
+   }
+  },
+  {
+   "id": "tee",
+   "kind": "valve",
+   "name": "Split tee",
+   "note": "skimmer line up \u00b7 valve ahead",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 48,
+    "len_ft": 4
+   }
+  },
+  {
+   "id": "flovis2",
+   "kind": "flovis",
+   "name": "FloVis meter",
+   "note": "calibration: must read 48 GPM",
+   "note2": "low = a head not popping \u00b7 primary tune point",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.469,
+    "gpm": 48,
+    "len_ft": 4
+   }
+  },
+  {
+   "id": "sixport",
+   "kind": "gearbox",
+   "name": "",
+   "note": ""
+  }
+ ],
+ "skimmer_branch": {
+  "attach": "tee",
+  "name": "QuikSkim venturi return line",
+  "note": "always open \u00b7 return-powered skimming, zero suction split",
+  "note2": "FloVis: reads 7 GPM cleaning \u00b7 20 on cruise",
+  "meter": false,
+  "edge": {
+   "kind": "return",
+   "nominal": "1.5\"",
+   "d": 1.61,
+   "len_ft": 25,
+   "gpm": 7,
+   "fit": "2 sweep 90"
+  }
+ },
+ "fan": {
+  "name": "6-port infloor valve",
+  "note": "water-driven \u00b7 one port at a time \u00b7 port 6 = wall loop",
+  "ports": [
+   {
+    "name": "Port 1 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 2 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 3 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 4 \u00b7 3 floor heads",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 36
+    }
+   },
+   {
+    "name": "Port 5 \u00b7 4 floor heads (design)",
+    "icon": "head",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 48
+    }
+   },
+   {
+    "name": "Port 6 \u00b7 wall loop, 4 venturi",
+    "icon": "wallreturn",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "2\"",
+     "d": 2.067,
+     "gpm": 20
+    }
+   }
+  ]
+ },
+ "whats_open": {
+  "rows": [
+   [
+    "Active zone: 4 heads x 12",
+    "48 GPM"
+   ],
+   [
+    "QuikSkim venturi (always open)",
+    "7 GPM"
+   ],
+   [
+    "Other 5 ports (closed by valve)",
+    "0"
+   ]
+  ],
+  "total_label": "Pump must send",
+  "total": "55 GPM cleaning"
+ },
+ "callout": {
+  "lines": [
+   "Worst zone: 55 GPM setpoint \u00b7 TDH 40.8 ft \u00b7 2,600 RPM \u00b7 1,495 W",
+   "Typical zone: 43 GPM \u00b7 34.3 ft \u00b7 2,344 RPM \u00b7 1,130 W",
+   "Wall-sweep port: 27 GPM \u00b7 5.7 ft \u00b7 1,046 RPM \u00b7 214 W",
+   "Cruise: 20 GPM \u00b7 3.1 ft \u00b7 777 RPM \u00b7 109 W"
+  ]
+ },
+ "elevations": "Omni standard build geometry v1: equipment 25 ft from the pool, no elevation difference anywhere (static 0), pool depth 5 ft, dedicated pool MD run 38 ft (25 + 5 down + 8 over, 2 sweeps), 4 pool corners = 4 sweeps on the wall loop, 2+ sweeps at the equipment. Zone feeds 40 ft, wall loop 100 ft with the 4 corner sweeps, skimmer line 25 ft. Activation 10 PSI = 23.1 ft is 57% of cleaning TDH.",
+ "legend": [
+  [
+   "pump",
+   "Pump"
+  ],
+  [
+   "drain",
+   "Main drain"
+  ],
+  [
+   "skimmer",
+   "Venturi skimmer"
+  ],
+  [
+   "flovis",
+   "FloVis meter"
+  ],
+  [
+   "valve",
+   "Split tee"
+  ],
+  [
+   "gearbox",
+   "6-port valve"
+  ],
+  [
+   "head",
+   "Floor head"
+  ],
+  [
+   "wallreturn",
+   "Venturi wall return"
+  ],
+  [
+   "filter",
+   "Filter"
+  ]
+ ],
+ "math_h": 500,
+ "math_h_homeowner": 440,
+ "math": [
+  {
+   "title": "NEED, in GPM",
+   "lines": [
+    [
+     "p",
+     "Only the active zone and the skimmer line\ncount. Closed ports need zero. The valve\ngives each zone its turn."
+    ],
+    [
+     "eq",
+     "worst zone: 4 heads x 12 GPM",
+     "48"
+    ],
+    [
+     "eq",
+     "QuikSkim venturi, always open",
+     "+ 7"
+    ],
+    [
+     "hero",
+     "Pump must send",
+     "55 GPM"
+    ],
+    [
+     "eq",
+     "typical zone: 3 x 12 + 7",
+     "43 GPM"
+    ],
+    [
+     "eq",
+     "wall port: 4 venturi x 5 + 7",
+     "27 GPM"
+    ]
+   ]
+  },
+  {
+   "title": "SETPOINT, then SPEED",
+   "lines": [
+    [
+     "p",
+     "VSF pumps are programmed in GPM; the\ndrive finds the speed. The FloVis at the\nvalve proves every head can pop."
+    ],
+    [
+     "eq",
+     "program clean: 55 GPM @ 40.8 ft",
+     "2,600 RPM"
+    ],
+    [
+     "eq",
+     "program cruise: 20 GPM @ 3.1 ft",
+     "777 RPM"
+    ],
+    [
+     "hero",
+     "Both inside limits",
+     "600-3,450"
+    ],
+    [
+     "eq",
+     "wall-sweep port solves to",
+     "1,046 RPM"
+    ]
+   ]
+  },
+  {
+   "title": "POWER and COST",
+   "lines": [
+    [
+     "p",
+     "The cube law is why cruise is near free\nand cleaning is not. 1/4\" low-flow\norifices (6 GPM) would cut it further."
+    ],
+    [
+     "eq",
+     "clean 1,495 W x 4 hr/day",
+     "2,183 kWh/yr"
+    ],
+    [
+     "eq",
+     "cruise 109 W x 8 hr/day",
+     "318 kWh/yr"
+    ],
+    [
+     "hero",
+     "Total at $0.14/kWh",
+     "$350 / yr"
+    ]
+   ]
+  }
+ ],
+ "tdh": {
+  "cols": [
+   [
+    "Suction (MD 38 ft, VGB tee)",
+    "0.45 ft"
+   ],
+   [
+    "Pad + bypasses + valve path",
+    "3.1 ft"
+   ],
+   [
+    "Equipment + Eco Valve",
+    "14.2 ft"
+   ],
+   [
+    "Head activation 10 PSI",
+    "23.1 ft"
+   ],
+   [
+    "TDH clean / cruise",
+    "40.8 / 3.1 ft"
+   ]
+  ],
+  "note": "Standard build geometry per the basis note. Orifice PINNED: 3/8\" = 12 GPM per head (A&A Cleaning Heads doc, confirmed by direct read 2026-08-26); QuikSkim 7 GPM (A&A Heavy Debris doc). Eco Valve restriction charged at its 2 PSI at 85 GPM placeholder, square-law on branch flow (1.5 ft at 48 GPM). Design basis: activation 10 PSI, inside the field range 10-16 with test kits targeting 10-11 (no manufacturer document exists), and venturi wall drive 5 GPM (Omni standard practice). Both confirmed at startup per FS-CAL-01 or via Pentair engineering data. IntelliFlo VSF drives are programmed by GPM setpoint; RPM shown is the solved speed at computed TDH. Bypass hardware is included in the friction totals. Calibration: the FloVis at the valve must read 48 GPM with the worst zone up."
+ },
+ "tagline": "One zone at a time, the valve does the walking. Cruise all day on 113 watts.",
+ "footnote": "Field trim: lower cleaning speed until the weakest zone's heads stop popping, one click back up. Heater interlock: never below 25 GPM while firing. Confirm head model (standard vs low-flow) before build: it changes every number here.",
+ "footnote_homeowner": "Your floor cleans itself in small zones, one at a time. The pump only works as hard as the zone that is up.",
+ "math_homeowner": [
+  {
+   "title": "WATER NEEDED",
+   "lines": [
+    [
+     "p",
+     "Floor heads pop up in small teams.\nOnly the team that is up needs water."
+    ],
+    [
+     "eq",
+     "one zone: 4 heads x 12",
+     "48"
+    ],
+    [
+     "eq",
+     "skimmer, always on",
+     "+ 7"
+    ],
+    [
+     "hero",
+     "Cleaning uses",
+     "55 GPM"
+    ]
+   ]
+  },
+  {
+   "title": "TWO JOBS",
+   "lines": [
+    [
+     "p",
+     "A water-driven valve gives every zone\nits turn. Nothing to remember."
+    ],
+    [
+     "eq",
+     "deep clean",
+     "4 hr/day"
+    ],
+    [
+     "eq",
+     "gentle circulate",
+     "8 hr/day"
+    ],
+    [
+     "hero",
+     "Set once",
+     "runs itself"
+    ]
+   ]
+  },
+  {
+   "title": "WHAT IT COSTS",
+   "lines": [
+    [
+     "p",
+     "Slow water is cheap water: circulating\nall day costs about a light bulb."
+    ],
+    [
+     "eq",
+     "whole system at $0.14/kWh",
+     "2,501 kWh/yr"
+    ],
+    [
+     "hero",
+     "About",
+     "$350 / yr"
+    ]
+   ]
+  }
+ ],
+ "doc_kind": "One-Line Hydraulic Field Sheet",
+ "qualification": "Computed by the Omni one-line hydraulic engine: Hazen-Williams friction (C=150 rigid PVC, C=120 corrugated hose), fitting equivalent lengths including bypass and valve hardware, component head curves, and operating points solved on the digitized IntelliFlo VSF 3HP manufacturer curve at the computed TDH; wattage read from the curve's digitized power points, never nameplate. IntelliFlo VSF drives are programmed by GPM setpoint at startup; RPM shown is the resulting operating speed, tuned and verified against the FloVis meters. Design-basis anchors (head activation 10 PSI, venturi wall drive 5 GPM) are declared in the engineer's note with their supporting field evidence and are confirmed at startup per FS-CAL-01. Qualified under omnipoolsaz.com engineering, Omni Pool Builders & Design.",
+ "open_items": [
+  "design basis: head activation 10 PSI \u00b7 inside the field range 10-16, test kit target 10-11",
+  "design basis: venturi wall drive 5 GPM (Omni standard) \u00b7 confirm at startup or via Pentair data"
+ ]
+}

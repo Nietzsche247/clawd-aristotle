@@ -1,0 +1,52 @@
+{
+  "chapter": "Ch10",
+  "title": "Coping, Tile & Interior Finishes",
+  "book": "PHTA Builder's Manual 5th Ed © 2025",
+  "format": "teach-first-v2",
+  "printed_range": "456-477",
+  "pdf_range": "458-479",
+  "pdf_offset": "printed + 2 = pdf index",
+  "sub_chapters": [
+    "10-1 Coping",
+    "10-2 Tile Selection and Installation",
+    "10-3 Interior Finishes for Concrete Pools"
+  ],
+  "taught_against": [
+    "Ch05_Circulation_Hydraulics/SYSTEM_MODEL.md",
+    "Ch05_Circulation_Hydraulics/PHYSICAL_PLUMBING_MODEL.md"
+  ],
+  "pages": [
+    {"printed": 456, "pdf": 458, "teach_file": "p456_learning_objectives.md", "figure": "figures/page_0458.png", "section": "front matter", "teach_depth": "lean"},
+    {"printed": 457, "pdf": 459, "teach_file": "p457_chapter_intro.md", "figure": "figures/page_0459.png", "section": "front matter", "teach_depth": "lean"},
+    {"printed": 458, "pdf": 460, "teach_file": "p458_table_of_contents.md", "figure": "figures/page_0460.png", "section": "front matter", "teach_depth": "lean"},
+    {"printed": 459, "pdf": 461, "teach_file": "p459_coping_intro_requirements_bond_beam.md", "figure": "figures/page_0461.png", "section": "10-1 Coping", "teach_depth": "full"},
+    {"printed": 460, "pdf": 462, "teach_file": "p460_coping_materials_measuring.md", "figure": "figures/page_0462.png", "section": "10-1 Coping", "teach_depth": "moderate"},
+    {"printed": 461, "pdf": 463, "teach_file": "p461_setting_coping_overview_prep.md", "figure": "figures/page_0463.png", "section": "10-1 Coping", "teach_depth": "moderate"},
+    {"printed": 462, "pdf": 464, "teach_file": "p462_coping_steps_mortar_bed_expansion_joint.md", "figure": "figures/page_0464.png", "section": "10-1 Coping", "teach_depth": "moderate"},
+    {"printed": 463, "pdf": 465, "teach_file": "p463_other_coping_cast_in_place.md", "figure": "figures/page_0465.png", "section": "10-1 Coping", "teach_depth": "lean"},
+    {"printed": 464, "pdf": 466, "teach_file": "p464_tile_intro_waterline_tile.md", "figure": "figures/page_0466.png", "section": "10-2 Tile", "teach_depth": "full"},
+    {"printed": 465, "pdf": 467, "teach_file": "p465_feature_strips_tile_trim.md", "figure": "figures/page_0467.png", "section": "10-2 Tile", "teach_depth": "lean"},
+    {"printed": 466, "pdf": 468, "teach_file": "p466_ordering_surface_prep_brown_coat_batting.md", "figure": "figures/page_0468.png", "section": "10-2 Tile", "teach_depth": "moderate"},
+    {"printed": 467, "pdf": 469, "teach_file": "p467_bridging_float_method_installation.md", "figure": "figures/page_0469.png", "section": "10-2 Tile", "teach_depth": "lean"},
+    {"printed": 468, "pdf": 470, "teach_file": "p468_beating_block_tolerance_setting_mortars.md", "figure": "figures/page_0470.png", "section": "10-2 Tile", "teach_depth": "moderate"},
+    {"printed": 469, "pdf": 471, "teach_file": "p469_grouting_materials_epoxy_grout_sealants.md", "figure": "figures/page_0471.png", "section": "10-2 Tile", "teach_depth": "moderate"},
+    {"printed": 470, "pdf": 472, "teach_file": "p470_sealants_glass_tile.md", "figure": "figures/page_0472.png", "section": "10-2 Tile", "teach_depth": "full"},
+    {"printed": 471, "pdf": 473, "teach_file": "p471_interior_finishes_plaster_quartz.md", "figure": "figures/page_0473.png", "section": "10-3 Interior Finishes", "teach_depth": "full"},
+    {"printed": 472, "pdf": 474, "teach_file": "p472_aggregate_finishes_exposure.md", "figure": "figures/page_0474.png", "section": "10-3 Interior Finishes", "teach_depth": "moderate"},
+    {"printed": 473, "pdf": 475, "teach_file": "p473_pebble_glassbead_admixtures_coats.md", "figure": "figures/page_0475.png", "section": "10-3 Interior Finishes", "teach_depth": "full"},
+    {"printed": 474, "pdf": 476, "teach_file": "p474_paint_prep_rubber_vinyl.md", "figure": "figures/page_0476.png", "section": "10-3 Interior Finishes", "teach_depth": "moderate"},
+    {"printed": 475, "pdf": 477, "teach_file": "p475_epoxy_latex_paint_fiberglass_filling.md", "figure": "figures/page_0477.png", "section": "10-3 Interior Finishes", "teach_depth": "full"},
+    {"printed": 476, "pdf": 478, "teach_file": "p476_water_filling_curing_chemistry.md", "figure": "figures/page_0478.png", "section": "10-3 Interior Finishes", "teach_depth": "full"},
+    {"printed": 477, "pdf": 479, "teach_file": "p477_notes_chapter_close.md", "figure": "figures/page_0479.png", "section": "chapter close", "teach_depth": "lean"}
+  ],
+  "page_count": 22,
+  "glossary": "GLOSSARY.md",
+  "errata": "ERRATA.md",
+  "index": "INDEX.md",
+  "errata_summary": [
+    {"page": 466, "type": "book_error", "severity": "minor", "note": "brown-coat band 10 in. printed as 245 mm; 10 in = 254 mm (254->245 transposition)"},
+    {"page": "462/464", "type": "unit_inconsistency", "severity": "minor", "note": "coping/deck 1/4-in. joint printed 6.5 mm (p.462) vs 6.4 mm (p.464); 1/4 in = 6.35 -> 6.4 mm is correct"}
+  ],
+  "learning_objectives_covered": 12,
+  "generated_by": "TEACH worker (subagent teach_ch10)"
+}

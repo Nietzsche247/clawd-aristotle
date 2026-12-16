@@ -1,0 +1,82 @@
+{
+  "chapter": "Ch09 Deckwork",
+  "chapter_number": 9,
+  "chapter_title": "Deckwork",
+  "book": "PHTA Builder's Manual 5th Ed © 2025",
+  "format": "teach-first-v2",
+  "printed_range": [428, 455],
+  "pdf_range": [430, 457],
+  "page_offset_note": "pdf_index = printed page + 2; figure crop = figures/page_0<pdf_index>.png",
+  "companion_files": ["GLOSSARY.md", "ERRATA.md", "INDEX.md", "../Ch05_Circulation_Hydraulics/SYSTEM_MODEL.md", "../Ch05_Circulation_Hydraulics/PHYSICAL_PLUMBING_MODEL.md"],
+  "scope_note": "Teaches printed pages p428-p455 (28 pages). Chapter opener + three sections: 9-1 Concrete Decks, 9-2 Surface Finishes, 9-3 Other Decking Materials.",
+  "sections": {
+    "opener": "p.428-p.430",
+    "9-1_concrete_decks": "p.431-p.442",
+    "9-2_surface_finishes": "p.443-p.447",
+    "9-3_other_decking_materials": "p.448-p.455"
+  },
+  "chapter_throughlines": [
+    "concrete (and every deck material) always moves -> planned joints",
+    "the deck must never load the sealed pool shell -> isolation joint / bond breaker",
+    "shed water AWAY from the pool -> slope + deck drains",
+    "unifying idea: rigidity (not material) decides whether a movement joint is needed"
+  ],
+  "learning_objectives": [
+    "list steps to install expansion, control, and construction joints",
+    "describe installing a concrete deck",
+    "explain how to avoid cracking in the bond beam",
+    "list three reasons for a cantilevered concrete deck",
+    "describe two methods of installing exposed aggregate decking",
+    "list three non-aggregate toppings for a concrete deck",
+    "list three decking types that do not require a concrete base",
+    "describe installing a flexible deck of interlocking pavers"
+  ],
+  "errata_count": 4,
+  "errata_summary": [
+    "p431 w/c '0.25 by volume' unrecoverable/likely misprint (density conversion ~1.42 or ~0.68, never 0.25)",
+    "p434 '100°F/37.8°C seasonal change' — temperature difference wrongly converted; correct ≈55.6°C",
+    "p445 'No. 4 (1.87 in.)' — No.4 sieve is 0.187 in / 4.75 mm (10x error, appears twice)",
+    "p449 '20°F/10°C temperature difference' — a 20°F difference = 11.1°C, not 10°C"
+  ],
+  "verified_conversions": [
+    "psi↔MPa strengths: 2500/17, 3000/20.7, 3500/24, 4500/31",
+    "slope 1/8 in/ft↔10 mm/m; 1/4 in/ft↔20 mm/m",
+    "cement 564 lb/yd³↔33.5 kg/100 L; 6 bags/yd³↔7.8 bags/m³",
+    "Vebè disc 9-3/8 in↔238 mm; hot-weather ½ bag/yd³↔2/3 bag/m³",
+    "load sizes 10 yd³↔7.6 m³, 6-8 yd³↔4.6-6.1 m³",
+    "paver base 4 in↔100 mm, 4-6 in↔100-152 mm; all inch↔mm dimensions"
+  ],
+  "pages": [
+    {"printed": 428, "pdf": 430, "title": "Chapter 9 opener & Learning Objectives", "file": "PAGES.md#p428", "figure": "figures/page_0430.png"},
+    {"printed": 429, "pdf": 431, "title": "Deckwork introduction / chapter scope", "file": "PAGES.md#p429", "figure": "figures/page_0431.png"},
+    {"printed": 430, "pdf": 432, "title": "Table of contents (three sections)", "file": "PAGES.md#p430", "figure": "figures/page_0432.png"},
+    {"printed": 431, "pdf": 433, "title": "9-1 Choosing concrete; air entrainment; freeze/thaw exposure", "file": "PAGES.md#p431", "figure": "figures/page_0433.png"},
+    {"printed": 432, "pdf": 434, "title": "9-1 Mild exposure, deicers & joint design (isolation joints)", "file": "PAGES.md#p432", "figure": "figures/page_0434.png"},
+    {"printed": 433, "pdf": 435, "title": "9-1 Installing the isolation (expansion) joint", "file": "PAGES.md#p433", "figure": "figures/page_0435.png"},
+    {"printed": 434, "pdf": 436, "title": "9-1 Coping isolation joint; control & construction joints (Objective #3)", "file": "PAGES.md#p434", "figure": "figures/page_0436.png"},
+    {"printed": 435, "pdf": 437, "title": "9-1 Construction-joint detail & coping isolation figures (9-2/9-3/9-4)", "file": "PAGES.md#p435", "figure": "figures/page_0437.png"},
+    {"printed": 436, "pdf": 438, "title": "9-1 Slab subgrade, deck drainage & sloping away from the pool", "file": "PAGES.md#p436", "figure": "figures/page_0438.png"},
+    {"printed": 437, "pdf": 439, "title": "9-1 Grade, pressure-test plumbing, reinforce & place concrete", "file": "PAGES.md#p437", "figure": "figures/page_0439.png"},
+    {"printed": 438, "pdf": 440, "title": "9-1 Edge, hand float, saw control joints, trowel & texture", "file": "PAGES.md#p438", "figure": "figures/page_0440.png"},
+    {"printed": 439, "pdf": 441, "title": "9-1 Curing the concrete", "file": "PAGES.md#p439", "figure": "figures/page_0441.png"},
+    {"printed": 440, "pdf": 442, "title": "9-1 Cantilevered deck: reasons (Objective #4) & bond breaker", "file": "PAGES.md#p440", "figure": "figures/page_0442.png"},
+    {"printed": 441, "pdf": 443, "title": "9-1 Cantilever install: correct vs improper; leveling-mortar bond", "file": "PAGES.md#p441", "figure": "figures/page_0443.png"},
+    {"printed": 442, "pdf": 444, "title": "9-1 No steel/contact into bond beam; fiberglass-pool deck options", "file": "PAGES.md#p442", "figure": "figures/page_0444.png"},
+    {"printed": 443, "pdf": 445, "title": "9-2 Surface finishes: swirl float & trowel (sweat) textures", "file": "PAGES.md#p443", "figure": "figures/page_0445.png"},
+    {"printed": 444, "pdf": 446, "title": "9-2 Broomed & stamped finishes; exposed aggregate (mixing & gap-grading)", "file": "PAGES.md#p444", "figure": "figures/page_0446.png"},
+    {"printed": 445, "pdf": 447, "title": "9-2 Exposed-aggregate mix design (gradation, fines, cement, slump)", "file": "PAGES.md#p445", "figure": "figures/page_0447.png"},
+    {"printed": 446, "pdf": 448, "title": "9-2 Vebè consistency; exposing aggregate; hot-weather adjustment; seeding", "file": "PAGES.md#p446", "figure": "figures/page_0448.png"},
+    {"printed": 447, "pdf": 449, "title": "9-2 Seeding mix, tamping, pressure/acid washing & deck toppings (Objective #6)", "file": "PAGES.md#p447", "figure": "figures/page_0449.png"},
+    {"printed": 448, "pdf": 450, "title": "9-3 Other decking materials intro; wood decking", "file": "PAGES.md#p448", "figure": "figures/page_0450.png"},
+    {"printed": 449, "pdf": 451, "title": "9-3 Wood footings, composite lumber & natural stone/brick/pavers", "file": "PAGES.md#p449", "figure": "figures/page_0451.png"},
+    {"printed": 450, "pdf": 452, "title": "9-3 Natural fieldstone deck (figure gallery)", "file": "PAGES.md#p450", "figure": "figures/page_0452.png"},
+    {"printed": 451, "pdf": 453, "title": "9-3 Interlocking pavers: manufacture, sub-base & setting (Objective #8)", "file": "PAGES.md#p451", "figure": "figures/page_0453.png"},
+    {"printed": 452, "pdf": 454, "title": "9-3 Slate deck (figure gallery)", "file": "PAGES.md#p452", "figure": "figures/page_0454.png"},
+    {"printed": 453, "pdf": 455, "title": "9-3 Limestone & paver deck examples (figure gallery)", "file": "PAGES.md#p453", "figure": "figures/page_0455.png"},
+    {"printed": 454, "pdf": 456, "title": "9-3 Concrete paver shapes & patterns (figure gallery)", "file": "PAGES.md#p454", "figure": "figures/page_0456.png"},
+    {"printed": 455, "pdf": 457, "title": "9-3 Paver setting near coping & chapter close (figure gallery)", "file": "PAGES.md#p455", "figure": "figures/page_0457.png"}
+  ],
+  "glossary": "GLOSSARY.md",
+  "errata": "ERRATA.md",
+  "index": "INDEX.md"
+}

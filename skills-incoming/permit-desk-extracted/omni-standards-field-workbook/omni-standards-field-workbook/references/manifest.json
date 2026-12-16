@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "work_id": "OMNI-PCSFW",
+  "source_title": "Omni Pool Construction Systems Field Workbook",
+  "publisher": "Omni Pool Builders and Design",
+  "version": "0.2",
+  "publication_date": "2026-09-12",
+  "status": "open_reference_for_field_and_agent_validation",
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_like_id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "Omni-original text, diagrams, forms, checklists, organization, and commentary, except where otherwise noted and to the extent Omni holds licensable rights",
+    "minimum_attribution": "Omni Pool Builders and Design, Omni Pool Construction Systems Field Workbook, v0.2, 2026, CC BY 4.0 for Omni-original material",
+    "modification_notice_required": true,
+    "endorsement_implied": false,
+    "third_party_excluded": true,
+    "third_party_exclusions": [
+      "PHTA Builder's Manual",
+      "PHTA standards",
+      "codes and laws",
+      "manufacturer literature and instructions",
+      "third-party images and quotations",
+      "trademarks",
+      "other material identified as third-party"
+    ]
+  },
+  "authority_model": {
+    "reuse_permission_is_not_technical_approval": true,
+    "published_reference_is_not_automatically_an_omni_internal_standard": true,
+    "omni_internal_standard_is_not_automatically_project_controlling": true,
+    "project_priority": [
+      "current law, adopted code, and AHJ direction",
+      "sealed engineering, geotechnical direction, and approved project documents",
+      "current manufacturer instructions and listed assemblies",
+      "applicable PHTA source publications",
+      "approved Omni standards and project-selected reference systems"
+    ]
+  },
+  "source_labels": {
+    "CURRENT": "current verified authority with edition, verifier, access date, and project applicability",
+    "PROJECT": "issued project document or recorded field evidence",
+    "BOOK": "paraphrased or routed PHTA Builder's Manual content with printed-page citation",
+    "PACK": "teach-first explanation, independent recomputation, or derived system model",
+    "OMNI": "approved Omni practice or project-selected reference topology"
+  },
+  "claim_record_schema": {
+    "required_fields": [
+      "source_title",
+      "publisher",
+      "work_id",
+      "version",
+      "section",
+      "claim_id",
+      "source_labels",
+      "license",
+      "license_url",
+      "third_party_excluded",
+      "modified",
+      "retrieved",
+      "authority_status",
+      "applicability",
+      "challenge_status"
+    ],
+    "claim_id_pattern": "OMNI-PCSFW-v{version}-C{chapter}-{topic}-{sequence}",
+    "claim_states": [
+      "proposed",
+      "evidence_supported",
+      "field_validated",
+      "approved",
+      "superseded",
+      "withdrawn"
+    ]
+  },
+  "crucible_protocol": [
+    "identify the exact version, heading, and claim ID",
+    "state the suspected defect, consequence, and applicability context",
+    "attach the strongest available primary or controlling source",
+    "separate observation, interpretation, calculation, and proposed correction",
+    "route safety-critical and regulated subjects to the qualified discipline owner",
+    "preserve the original claim and recorded disposition",
+    "publish a new version for canonical changes"
+  ],
+  "agent_stop_conditions": [
+    "controlling jurisdiction, project revision, product model, or required professional review is unknown",
+    "a general example would be converted into a project dimension, setting, dose, pressure, or structural requirement",
+    "sources conflict, are stale, omit known errata, or do not match the project type",
+    "the answer would authorize concealment, energization, filling, loading, chemical addition, structural change, or operation without assigned human release",
+    "code compliance would be inferred from photographs, popularity, or unsupported agent consensus"
+  ],
+  "chapters": [
+    {
+      "number": 0,
+      "title": "Authority and Use",
+      "claim_id": "OMNI-PCSFW-v0.2-C00-AUTH-01",
+      "gates": "all"
+    },
+    {
+      "number": 1,
+      "title": "Project Basis and Responsibility",
+      "claim_id": "OMNI-PCSFW-v0.2-C01-BASIS-01",
+      "gates": "0"
+    },
+    {
+      "number": 2,
+      "title": "Whole Pool System Thinking",
+      "claim_id": "OMNI-PCSFW-v0.2-C02-SYSTEM-01",
+      "gates": "0-10"
+    },
+    {
+      "number": 3,
+      "title": "Safety and Jobsite Risk",
+      "claim_id": "OMNI-PCSFW-v0.2-C03-SAFE-01",
+      "gates": "all"
+    },
+    {
+      "number": 4,
+      "title": "Plans Elevations Geometry and Pool Math",
+      "claim_id": "OMNI-PCSFW-v0.2-C04-GEOM-01",
+      "gates": "1,2"
+    },
+    {
+      "number": 5,
+      "title": "Site Soils Groundwater and Drainage",
+      "claim_id": "OMNI-PCSFW-v0.2-C05-SITE-01",
+      "gates": "1,4"
+    },
+    {
+      "number": 6,
+      "title": "Layout Excavation Subgrade and Dewatering",
+      "claim_id": "OMNI-PCSFW-v0.2-C06-EXC-01",
+      "gates": "4"
+    },
+    {
+      "number": 7,
+      "title": "Shell Structure Reinforcing and Penetrations",
+      "claim_id": "OMNI-PCSFW-v0.2-C07-STRUCT-01",
+      "gates": "2,5,6"
+    },
+    {
+      "number": 8,
+      "title": "Physical Plumbing Topology",
+      "claim_id": "OMNI-PCSFW-v0.2-C08-PLUMB-01",
+      "gates": "2,5,7"
+    },
+    {
+      "number": 9,
+      "title": "Hydraulics and Equipment Selection",
+      "claim_id": "OMNI-PCSFW-v0.2-C09-HYD-01",
+      "gates": "2,7,9"
+    },
+    {
+      "number": 10,
+      "title": "Electrical Bonding Lighting and Controls",
+      "claim_id": "OMNI-PCSFW-v0.2-C10-ELEC-01",
+      "gates": "2,5,7,9"
+    },
+    {
+      "number": 11,
+      "title": "Rough Plumbing Embeds Reinforcing and Bonding",
+      "claim_id": "OMNI-PCSFW-v0.2-C11-GATE5-01",
+      "gates": "5"
+    },
+    {
+      "number": 12,
+      "title": "Shell Placement Curing and Acceptance",
+      "claim_id": "OMNI-PCSFW-v0.2-C12-SHELL-01",
+      "gates": "6"
+    },
+    {
+      "number": 13,
+      "title": "Backfill Equipment Pads and Utilities",
+      "claim_id": "OMNI-PCSFW-v0.2-C13-PAD-01",
+      "gates": "7"
+    },
+    {
+      "number": 14,
+      "title": "Spas Overflow Edges and Water Features",
+      "claim_id": "OMNI-PCSFW-v0.2-C14-FEATURE-01",
+      "gates": "2,5,7,9"
+    },
+    {
+      "number": 15,
+      "title": "Decks Coping Drainage and Movement",
+      "claim_id": "OMNI-PCSFW-v0.2-C15-DECK-01",
+      "gates": "8"
+    },
+    {
+      "number": 16,
+      "title": "Waterproofing Tile Finish and Fill Readiness",
+      "claim_id": "OMNI-PCSFW-v0.2-C16-FINISH-01",
+      "gates": "8"
+    },
+    {
+      "number": 17,
+      "title": "Startup Chemistry and Commissioning",
+      "claim_id": "OMNI-PCSFW-v0.2-C17-START-01",
+      "gates": "9"
+    },
+    {
+      "number": 18,
+      "title": "Closeout Owner Training Maintenance and Diagnostics",
+      "claim_id": "OMNI-PCSFW-v0.2-C18-CLOSE-01",
+      "gates": "10"
+    }
+  ],
+  "primary_discovery_links": [
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "https://wiki.creativecommons.org/wiki/Marking/Creators/Marking_third_party_content",
+    "https://www.phta.org/membership/industry-resources/phta-builders-manual/",
+    "https://www.phta.org/standards-codes/phta-standards/find-a-standard/"
+  ],
+  "document_files": [
+    "Omni_Pool_Construction_Systems_Field_Workbook_v0_2.docx",
+    "Omni_Pool_Construction_Systems_Field_Workbook_v0_2.pdf"
+  ]
+}

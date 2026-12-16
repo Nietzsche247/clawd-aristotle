@@ -1,0 +1,63 @@
+{
+  "chapter_id": 12,
+  "chapter_title": "Start-up & Maintenance",
+  "book": "PHTA Builder's Manual 5th Ed © 2025",
+  "format": "TEACH-FIRST v2",
+  "printed_range": "p560–p591",
+  "pdf_range": "562–593",
+  "pdf_offset": "printed + 2",
+  "page_count": 32,
+  "sections": [
+    "12-1 Basic Water Chemistry",
+    "12-2 Start-up Protocol",
+    "12-3 Informing Your Customers about Safety",
+    "12-4 Delivery",
+    "12-5 Winterizing Pools, Spas, and Fountains"
+  ],
+  "companion_files": {
+    "index": "INDEX.md",
+    "glossary": "GLOSSARY.md",
+    "errata": "ERRATA.md",
+    "system_model": "../Ch05_Circulation_Hydraulics/SYSTEM_MODEL.md",
+    "physical_plumbing_model": "../Ch05_Circulation_Hydraulics/PHYSICAL_PLUMBING_MODEL.md"
+  },
+  "errata_summary": [
+    {"page": 567, "type": "book_error", "note": "pH lower bound printed '2'; correct = 7.2 (band 7.2–7.8)"},
+    {"page": 577, "type": "ocr_artifact", "note": "raw OCR '45–90 kg' → book prints '.45–.90 kg' (correct); step 8 'per 25 kg' should be 'per 25 kL'"},
+    {"page": 580, "type": "ocr_artifact", "note": "raw OCR fence '12-cm' → book prints '122-cm' (correct)"}
+  ],
+  "pages": [
+    {"printed": 560, "pdf": 562, "file": "PAGES.md#p560", "figure": "figures/page_0562.png", "title": "Chapter opener & Learning Objectives (1–8)", "section": "front matter", "depth": "lean"},
+    {"printed": 561, "pdf": 563, "file": "PAGES.md#p561", "figure": "figures/page_0563.png", "title": "Learning Objectives (9–13) & START-UP intro", "section": "front matter", "depth": "lean"},
+    {"printed": 562, "pdf": 564, "file": "PAGES.md#p562", "figure": "figures/page_0564.png", "title": "Chapter 12 Table of Contents", "section": "front matter", "depth": "lean"},
+    {"printed": 563, "pdf": 565, "file": "PAGES.md#p563", "figure": "figures/page_0565.png", "title": "Basic Water Chemistry: goals & sanitizer concept", "section": "12-1", "depth": "full"},
+    {"printed": 564, "pdf": 566, "file": "PAGES.md#p564", "figure": "figures/page_0566.png", "title": "Chlorine sanitizers & Free Available Chlorine (FAC)", "section": "12-1", "depth": "full"},
+    {"printed": 565, "pdf": 567, "file": "PAGES.md#p565", "figure": "figures/page_0567.png", "title": "Chloramines, bromine, alt sanitizers, clarity, balance", "section": "12-1", "depth": "full"},
+    {"printed": 566, "pdf": 568, "file": "PAGES.md#p566", "figure": "figures/page_0568.png", "title": "Water balance sources, Saturation Index, pH", "section": "12-1", "depth": "full"},
+    {"printed": 567, "pdf": 569, "file": "PAGES.md#p567", "figure": "figures/page_0569.png", "title": "pH control, acid safety, Total Alkalinity", "section": "12-1", "depth": "full", "book_error": true},
+    {"printed": 568, "pdf": 570, "file": "PAGES.md#p568", "figure": "figures/page_0570.png", "title": "Adjusting TA, calcium hardness, carbonate alkalinity, temperature", "section": "12-1", "depth": "full"},
+    {"printed": 569, "pdf": 571, "file": "PAGES.md#p569", "figure": "figures/page_0571.png", "title": "TDS & the Langelier Saturation Index formula", "section": "12-1", "depth": "full"},
+    {"printed": 570, "pdf": 572, "file": "PAGES.md#p570", "figure": "figures/page_0572.png", "title": "LSI factors table (Fig 12-9); corrosive vs scaling water", "section": "12-1", "depth": "full"},
+    {"printed": 571, "pdf": 573, "file": "PAGES.md#p571", "figure": "figures/page_0573.png", "title": "Calculating the SI; other methods; federal-law warning", "section": "12-1", "depth": "full"},
+    {"printed": 572, "pdf": 574, "file": "PAGES.md#p572", "figure": "figures/page_0574.png", "title": "Traditional plaster start-up & plaster dust", "section": "12-2", "depth": "full"},
+    {"printed": 573, "pdf": 575, "file": "PAGES.md#p573", "figure": "figures/page_0575.png", "title": "Plaster start-up: filling (Day 2) & First Day After", "section": "12-2", "depth": "lean"},
+    {"printed": 574, "pdf": 576, "file": "PAGES.md#p574", "figure": "figures/page_0576.png", "title": "Days 2–3 & 4–28; chemical adjustment table (Fig 12-11)", "section": "12-2", "depth": "lean"},
+    {"printed": 575, "pdf": 577, "file": "PAGES.md#p575", "figure": "figures/page_0577.png", "title": "Carbonate-alkalinity example; fiberglass/vinyl start-up", "section": "12-2", "depth": "lean"},
+    {"printed": 576, "pdf": 578, "file": "PAGES.md#p576", "figure": "figures/page_0578.png", "title": "Finish fiberglass/vinyl; acid & exposed-aggregate start-up", "section": "12-2", "depth": "lean"},
+    {"printed": 577, "pdf": 579, "file": "PAGES.md#p577", "figure": "figures/page_0579.png", "title": "Exposed-aggregate acid-wash start-up", "section": "12-2", "depth": "lean"},
+    {"printed": 578, "pdf": 580, "file": "PAGES.md#p578", "figure": "figures/page_0580.png", "title": "Drowning prevention & suction entrapment", "section": "12-3", "depth": "full"},
+    {"printed": 579, "pdf": 581, "file": "PAGES.md#p579", "figure": "figures/page_0581.png", "title": "Cover hazards, PHTA resources, barrier upkeep", "section": "12-3", "depth": "lean"},
+    {"printed": 580, "pdf": 582, "file": "PAGES.md#p580", "figure": "figures/page_0582.png", "title": "Spa bather safety & the 16 Layers of Protection", "section": "12-3", "depth": "lean"},
+    {"printed": 581, "pdf": 583, "file": "PAGES.md#p581", "figure": "figures/page_0583.png", "title": "Spa supervision; alarm & security types; signage", "section": "12-3", "depth": "lean"},
+    {"printed": 582, "pdf": 584, "file": "PAGES.md#p582", "figure": "figures/page_0584.png", "title": "Alarm disclaimer, covers, signage, recalls, RWI intro", "section": "12-3", "depth": "lean"},
+    {"printed": 583, "pdf": 585, "file": "PAGES.md#p583", "figure": "figures/page_0585.png", "title": "RWI stats, pathogen framework, skin rashes", "section": "12-3", "depth": "full"},
+    {"printed": 584, "pdf": 586, "file": "PAGES.md#p584", "figure": "figures/page_0586.png", "title": "Pseudomonas, Legionella, Hot Tub Lung", "section": "12-3", "depth": "lean"},
+    {"printed": 585, "pdf": 587, "file": "PAGES.md#p585", "figure": "figures/page_0587.png", "title": "Cryptosporidiosis & E. coli O157:H7", "section": "12-3", "depth": "lean"},
+    {"printed": 586, "pdf": 588, "file": "PAGES.md#p586", "figure": "figures/page_0588.png", "title": "Giardiasis, Hepatitis A, Norovirus, Shigellosis", "section": "12-3", "depth": "lean"},
+    {"printed": 587, "pdf": 589, "file": "PAGES.md#p587", "figure": "figures/page_0589.png", "title": "CT value disinfection times; inactivation table (Fig 12-15)", "section": "12-3", "depth": "full"},
+    {"printed": 588, "pdf": 590, "file": "PAGES.md#p588", "figure": "figures/page_0590.png", "title": "Delivery documentation checklist", "section": "12-4", "depth": "lean"},
+    {"printed": 589, "pdf": 591, "file": "PAGES.md#p589", "figure": "figures/page_0591.png", "title": "Completed pool/spa delivered (Fig 12-16)", "section": "12-4", "depth": "lean"},
+    {"printed": 590, "pdf": 592, "file": "PAGES.md#p590", "figure": "figures/page_0592.png", "title": "Winterizing: freeze protection & plumbing drainage", "section": "12-5", "depth": "full"},
+    {"printed": 591, "pdf": 593, "file": "PAGES.md#p591", "figure": "figures/page_0593.png", "title": "Chapter-end NOTES", "section": "chapter end", "depth": "lean"}
+  ]
+}

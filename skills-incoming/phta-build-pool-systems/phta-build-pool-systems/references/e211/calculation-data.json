@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "source": "Engineering 211: Fluid Hydraulics for Pools & Spas, Third Edition, March 2025",
+  "provenance_label": "E211",
+  "constants": {
+    "water_weight_lb_per_cuft": 62.4,
+    "water_weight_lb_per_gallon": 8.34,
+    "gallons_per_cuft": 7.48052,
+    "psi_per_ft_water": 0.433,
+    "ft_water_per_psi": 2.31,
+    "standard_gravity_ft_per_s2": 32.174,
+    "gpm_per_cfs": 448.831,
+    "sea_level_atmospheric_pressure_psi": 14.7,
+    "atmospheric_pressure_psi_at_5000_ft": 12.2,
+    "watts_per_hp": 745.7
+  },
+  "filter_max_loading_rates_gpm_per_sqft": {
+    "high_rate_sand": 20.0,
+    "cartridge": 0.375,
+    "diatomaceous_earth": 2.0
+  },
+  "filter_rate_source": {
+    "printed_page": 71,
+    "note": "E211 baseline. Current adopted code, listing, and manufacturer limits can be lower and control the project."
+  },
+  "equation_defaults": {
+    "francis_weir_coefficient_us": 3.33,
+    "manning_us_coefficient": 1.486
+  },
+  "verified_anchors": {
+    "schedule_40_2in_42gpm": {
+      "inside_diameter_in": 2.047,
+      "velocity_fps": 4.094545164692262,
+      "friction_head_ft_per_100ft": 3.055498539865561
+    },
+    "turnover_20000gal_42gpm": {
+      "hours": 7.936507936507937,
+      "theoretical_turnovers_per_day": 3.024
+    },
+    "filter_area_at_150gpm_sqft": {
+      "high_rate_sand": 7.5,
+      "cartridge": 400.0,
+      "diatomaceous_earth": 75.0
+    },
+    "affinity_power_3hp_3450_to_2450rpm_hp": 1.074390655963764,
+    "turnover_flow_25432gal_6hr_gpm": 70.64444444444445
+  }
+}

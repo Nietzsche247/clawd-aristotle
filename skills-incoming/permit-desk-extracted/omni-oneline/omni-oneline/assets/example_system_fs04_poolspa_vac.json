@@ -1,0 +1,165 @@
+{
+ "_comment": "FS04: pool + spa, suction-side vac pool. U-3 twin-port skimmer (2 in ports, MD on diverter, normally closed), 2 in vac hose C=120, suction and return 3-ways for spa. Pool: 4 eyeball returns. Spa: 2 eyeball returns on main pump; 6 therapy jets on a DEDICATED AUX PUMP (6 x 15 = 90 GPM, over the >4-jet shared-trunk limit). DRAFT: geometry assumed, spa counts assumed. Omni standard build geometry v1: eq-to-pool 25 ft, NO elevation difference (static 0), spa MD 30 ft, doctrine ELs.",
+ "pump": "IntelliFlo VSF 3HP",
+ "static_ft": 0.0,
+ "activation_psi": 0,
+ "rate_kwh": 0.14,
+ "segments": [
+  {
+   "name": "skimmer leg (U-3, 2 in ports)",
+   "kind": "suction",
+   "d": 2.067,
+   "len_ft": 25,
+   "parallel_set": "suction",
+   "path": "skimmer",
+   "gpm_high": 30,
+   "gpm_cruise": 20,
+   "gpm_spa_circ": 0,
+   "fittings": {
+    "sweep_90": 2
+   }
+  },
+  {
+   "name": "vac hose",
+   "kind": "suction",
+   "d": 2.0,
+   "len_ft": 40,
+   "C": 120,
+   "parallel_set": "suction",
+   "path": "vac",
+   "gpm_high": 20,
+   "gpm_cruise": 0,
+   "gpm_spa_circ": 0
+  },
+  {
+   "name": "spa MD suction",
+   "kind": "suction",
+   "d": 3.068,
+   "len_ft": 30,
+   "fittings": {
+    "sweep_90": 2,
+    "tee_branch": 1
+   },
+   "parallel_set": "suction",
+   "path": "spa",
+   "gpm_high": 0,
+   "gpm_cruise": 0,
+   "gpm_spa_circ": 25
+  },
+  {
+   "name": "suction trunk + 3-way",
+   "kind": "suction",
+   "d": 3.068,
+   "len_ft": 8,
+   "fittings": {
+    "three_way_valve": 1,
+    "ball_valve": 2,
+    "check_valve": 1
+   },
+   "gpm_high": 50,
+   "gpm_cruise": 20,
+   "gpm_spa_circ": 25
+  },
+  {
+   "name": "pad + return run + 3-way",
+   "kind": "return",
+   "d": 2.469,
+   "len_ft": 40,
+   "fittings": {
+    "sweep_90": 6,
+    "45_elbow": 3,
+    "three_way_valve": 3,
+    "ball_valve": 5,
+    "tee_branch": 2,
+    "tee_straight": 3,
+    "check_valve": 1
+   },
+   "gpm_high": 50,
+   "gpm_cruise": 20,
+   "gpm_spa_circ": 25,
+   "_bypass": "heater bypass (3-way + tee + check) and salt 3-valve bypass hardware in flow path"
+  },
+  {
+   "name": "pool eyeball branches",
+   "kind": "return",
+   "d": 1.61,
+   "len_ft": 12,
+   "fittings": {
+    "hard_90": 1
+   },
+   "gpm_high": 12.5,
+   "gpm_cruise": 5,
+   "gpm_spa_circ": 0
+  },
+  {
+   "name": "spa eyeball branches",
+   "kind": "return",
+   "d": 1.61,
+   "len_ft": 8,
+   "fittings": {
+    "hard_90": 1
+   },
+   "gpm_high": 0,
+   "gpm_cruise": 0,
+   "gpm_spa_circ": 12.5
+  }
+ ],
+ "components": [
+  {
+   "type": "filter_cart_dirty"
+  },
+  {
+   "type": "heater_gas"
+  },
+  {
+   "type": "salt_cell"
+  },
+  {
+   "type": "check_valve_flat"
+  },
+  {
+   "type": "wall_return_eyeball",
+   "count": 4,
+   "gpm_total": 50,
+   "modes": [
+    "high"
+   ],
+   "_what": "4 pool eyeballs at 12.5 each"
+  },
+  {
+   "type": "wall_return_eyeball",
+   "count": 4,
+   "gpm_total": 20,
+   "modes": [
+    "cruise"
+   ]
+  },
+  {
+   "type": "wall_return_eyeball",
+   "count": 2,
+   "gpm_total": 25,
+   "modes": [
+    "spa_circ"
+   ],
+   "_what": "2 spa eyeballs at 12.5 each"
+  }
+ ],
+ "modes": [
+  {
+   "name": "high",
+   "gpm": 50,
+   "hours_per_day": 4
+  },
+  {
+   "name": "cruise",
+   "gpm": 20,
+   "hours_per_day": 6
+  },
+  {
+   "name": "spa_circ",
+   "gpm": 25,
+   "hours_per_day": 1
+  }
+ ],
+ "aux_note": "Spa jets: 6 x 15 = 90 GPM on a dedicated aux pump, switched at the spa-side controls. Not solved here."
+}

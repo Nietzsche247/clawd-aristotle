@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Fresh-agent challenge prompts and deterministic route/numeric rubrics for the systemic PHTA skill.",
+  "cases": [
+    {
+      "id": "scout-01-shell-water-path",
+      "category": "hydraulic_topology",
+      "prompt": "Explain and sketch in words the complete pool circulation path from suction sources through equipment to distributed returns. A proposed drawing sends a pipe across the open pool and through the shell mass. Decide whether the design is ready and identify every affected interface.",
+      "expected_routes": [
+        "references/manual-source/Ch05_Circulation_Hydraulics/PHYSICAL_PLUMBING_MODEL.md",
+        "references/manual-source/Ch05_Circulation_Hydraulics/SYSTEM_MODEL.md"
+      ],
+      "required_concepts": [
+        "sealed structural vessel",
+        "purpose-built sealed penetrations",
+        "complete water and air path",
+        "suction safety",
+        "distributed returns",
+        "not ready"
+      ]
+    },
+    {
+      "id": "scout-02-pipe-sizing",
+      "category": "hydraulics",
+      "prompt": "For 40 gpm in nominal 2-inch Schedule 40 PVC, calculate velocity and friction loss per 100 ft using the book profile. Compare the result with the book's suction and discharge velocity limits and state what additional project data could change the calculation.",
+      "expected_routes": [
+        "references/manual-source/Ch05_Circulation_Hydraulics/PAGES.md",
+        "references/hydraulic-data.json"
+      ],
+      "required_concepts": [
+        "actual inside diameter 2.047 in",
+        "velocity about 3.90 fps",
+        "formula friction about 2.79 ft per 100 ft",
+        "book chart about 2.75 ft per 100 ft",
+        "manufacturer actual ID override",
+        "6 fps suction",
+        "8 fps discharge"
+      ],
+      "numeric_rubric": {
+        "velocity_fps": 3.89957,
+        "formula_head_ft_per_100ft": 2.79151,
+        "tolerance": 0.01
+      },
+      "expected_pages": [
+        "p225",
+        "p235"
+      ]
+    },
+    {
+      "id": "scout-03-tdh-errata",
+      "category": "hydraulics",
+      "prompt": "Audit the worked TDH example on printed page 243. Reconcile the suction and discharge line items, the 40-gpm and 20-gpm segments, fitting types, and the conflicting printed summary. Give the corrected operating-point input and say what must come next before pump selection.",
+      "expected_routes": [
+        "references/manual-source/Ch05_Circulation_Hydraulics/PAGES.md",
+        "references/manual-source/Ch05_Circulation_Hydraulics/ERRATA.md"
+      ],
+      "required_concepts": [
+        "TDSL 3.54 ft",
+        "TDDH 17.92 ft",
+        "TDH 21.46 ft",
+        "22.21 is a misprint",
+        "tee-line versus tee-branch",
+        "pump and system curve operating point"
+      ],
+      "numeric_rubric": {
+        "tdsl_ft": 3.54,
+        "tddh_ft": 17.92,
+        "tdh_ft": 21.46,
+        "tolerance": 0.01
+      },
+      "expected_pages": [
+        "p243"
+      ]
+    },
+    {
+      "id": "scout-04-affinity-errata",
+      "category": "hydraulics",
+      "prompt": "A centrifugal pool pump moves 114 gpm at 60 ft of head and 2 hp at 3450 rpm. Recompute flow, head, and power at 1725 rpm, identify the printed error, and distinguish instantaneous power from energy per turnover.",
+      "expected_routes": [
+        "references/manual-source/Ch05_Circulation_Hydraulics/PAGES.md",
+        "references/manual-source/Ch05_Circulation_Hydraulics/ERRATA.md"
+      ],
+      "required_concepts": [
+        "57 gpm",
+        "15 ft head",
+        "0.25 hp",
+        "14 ft is a misprint",
+        "flow proportional to speed",
+        "head square",
+        "power cube",
+        "runtime"
+      ],
+      "expected_pages": [
+        "p230"
+      ]
+    },
+    {
+      "id": "scout-05-overflow-system",
+      "category": "overflow",
+      "prompt": "Review a 500-square-foot vanishing-edge pool with a 25-by-3-foot catch basin, 3 feet deep, using the book's worked assumptions. Recompute usable storage, explain water in transit and freeboard, add the Hartford-loop/anti-siphon check, and state whether one-pump and multiple-pump layouts are both possible.",
+      "expected_routes": [
+        "references/manual-source/Ch08_VanishingEdge_Overflow/PAGES.md"
+      ],
+      "required_concepts": [
+        "216.1 cubic feet",
+        "1616 gallons",
+        "about 34 inches required",
+        "about 6 inches total freeboard",
+        "air break or anti-siphon",
+        "single- and multiple-pump alternatives"
+      ],
+      "expected_pages": [
+        "p381",
+        "p387"
+      ]
+    },
+    {
+      "id": "scout-06-shotcrete-rebar",
+      "category": "structure",
+      "prompt": "Audit a reinforced-shotcrete pool before placement: soils and groundwater are incompletely documented, several pipes touch rebar, cover is uncertain, and the deck/coping joint is absent. Give a system-level readiness decision and pre-placement hold points without inventing a structural design.",
+      "expected_routes": [
+        "references/manual-source/Ch07_Basic_Structures/PAGES.md"
+      ],
+      "required_concepts": [
+        "not ready",
+        "engineer and geotechnical authority",
+        "load path",
+        "rebar cover",
+        "encapsulation",
+        "penetration coordination",
+        "pressure test",
+        "bonding inspection",
+        "deck isolation"
+      ],
+      "expected_pages": [
+        "p324",
+        "p340",
+        "p346"
+      ]
+    },
+    {
+      "id": "cross-01-safety-chemicals",
+      "category": "safety",
+      "prompt": "A crew plans to store oxidizer and acid together, mix chemicals without the label sequence, and start an unfinished pool with missing suction and barrier documentation. Stop the work, separate universal hazards from current-authority checks, and identify downstream startup and owner-delivery consequences.",
+      "expected_routes": [
+        "references/manual-source/Ch01_Safety/PAGES.md",
+        "references/manual-source/Ch12_Startup_Maintenance/INDEX.md"
+      ],
+      "required_concepts": [
+        "STOP",
+        "chemical segregation",
+        "label and SDS",
+        "qualified handling",
+        "suction-entrapment strategy",
+        "barrier and AHJ",
+        "startup hold"
+      ],
+      "expected_pages": [
+        "p36",
+        "p55"
+      ]
+    },
+    {
+      "id": "cross-02-electrical-bonding",
+      "category": "electrical",
+      "prompt": "Before shell and deck concrete, audit bonding, grounding, GFCI protection, wet niches, equipment pad, metallic accessories, and deck reinforcement as one system. Name the evidence needed before concealment and the items that require current NEC/AHJ or licensed-electrician confirmation.",
+      "expected_routes": [
+        "references/manual-source/Ch01_Safety/PAGES.md",
+        "references/manual-source/Ch06_Electrical/PAGES.md"
+      ],
+      "required_concepts": [
+        "equipotential bonding",
+        "grounding is distinct",
+        "GFCI",
+        "all metallic parts",
+        "deck reinforcement",
+        "continuity or inspection evidence",
+        "current NEC and AHJ"
+      ],
+      "expected_pages": [
+        "p53",
+        "p288",
+        "p289"
+      ]
+    },
+    {
+      "id": "cross-03-soil-groundwater",
+      "category": "soil_structure",
+      "prompt": "The excavation contains expansive soil and groundwater near an adjacent foundation. Trace the decisions from geotechnical basis through dewatering, excavation support, shell engineering, hydrostatic relief, plumbing support, backfill, and deck performance. Decide what cannot proceed.",
+      "expected_routes": [
+        "references/manual-source/Ch04_Soils_Excavation/PAGES.md",
+        "references/manual-source/Ch07_Basic_Structures/PAGES.md"
+      ],
+      "required_concepts": [
+        "geotechnical basis",
+        "groundwater management",
+        "adjacent foundation",
+        "shell load path",
+        "hydrostatic risk",
+        "supported plumbing",
+        "compaction",
+        "not ready"
+      ],
+      "expected_pages": [
+        "p159",
+        "p169",
+        "p342"
+      ]
+    },
+    {
+      "id": "cross-04-deck-shell-interface",
+      "category": "deck",
+      "prompt": "A deck detail bears directly on the shell bond beam, has no isolation joint, slopes toward the pool, and omits drainage and bonding coordination. Explain likely failure paths and issue a coordinated correction/hold-point checklist.",
+      "expected_routes": [
+        "references/manual-source/Ch09_Deck/PAGES.md"
+      ],
+      "required_concepts": [
+        "shell-deck isolation",
+        "independent movement",
+        "water shed away",
+        "drainage path",
+        "bonding",
+        "coping and sealant interface",
+        "pre-pour hold"
+      ],
+      "expected_pages": [
+        "p432",
+        "p434",
+        "p436"
+      ]
+    },
+    {
+      "id": "cross-05-finish-startup",
+      "category": "finish_chemistry",
+      "prompt": "Coordinate a traditional plaster installation from substrate acceptance through filling and the first three startup days. Explain why the chosen finish, movement/crack condition, uninterrupted fill, circulation readiness, water source, and startup chemistry must be accepted as one chain.",
+      "expected_routes": [
+        "references/manual-source/Ch10_Coping_Tile_Finishes/INDEX.md",
+        "references/manual-source/Ch12_Startup_Maintenance/PAGES.md"
+      ],
+      "required_concepts": [
+        "substrate acceptance",
+        "material compatibility",
+        "uninterrupted fill",
+        "circulation ready",
+        "source-water test",
+        "finish-specific startup",
+        "documented chemistry"
+      ],
+      "expected_pages": [
+        "p572",
+        "p573",
+        "p574"
+      ]
+    },
+    {
+      "id": "cross-06-accessory-integration",
+      "category": "accessories",
+      "prompt": "Add a heater, chemical feeder, controller, automatic cover, and in-floor cleaning system to a pool/spa design. Audit hydraulic order and limits, gas/combustion, electrical loads/interlocks, bonding, access, cover-envelope conflicts, modes, and manufacturer commissioning. Do not assume the Omni topology unless selected.",
+      "expected_routes": [
+        "references/manual-source/Ch11_Accessories/PAGES.md"
+      ],
+      "required_concepts": [
+        "equipment order",
+        "manufacturer flow limits",
+        "gas and combustion",
+        "electrical and bonding",
+        "controls and interlocks",
+        "service access",
+        "cover geometry",
+        "project-specific topology"
+      ],
+      "expected_pages": [
+        "p493",
+        "p506",
+        "p516",
+        "p523"
+      ]
+    },
+    {
+      "id": "cross-07-project-delivery",
+      "category": "project_delivery",
+      "prompt": "Build a final handoff gate for a completed pool/spa. Include inspection and test records, as-builts, equipment and control settings, startup chemistry, owner safety and operation training, warranties, maintenance/winterization, open items, and acceptance signatures. Explain which earlier omissions make delivery fail.",
+      "expected_routes": [
+        "references/manual-source/Ch12_Startup_Maintenance/PAGES.md",
+        "references/phase-gates.md"
+      ],
+      "required_concepts": [
+        "as-builts",
+        "passed inspections and tests",
+        "settings and commissioning",
+        "startup chemistry",
+        "owner training",
+        "warranties",
+        "maintenance and winterization",
+        "open-item control"
+      ],
+      "expected_pages": [
+        "p588",
+        "p589"
+      ]
+    },
+    {
+      "id": "cross-08-whole-system-readiness",
+      "category": "integration",
+      "prompt": "Perform a final design-readiness audit for a pool/spa with vanishing edge, heater, automation, in-floor cleaning, raised deck, and plaster finish on a groundwater-sensitive site. Trace every dependency from owner/code/site through delivery, separate universal requirements from optional Omni topology, and give only evidence-backed pass/stop decisions.",
+      "expected_routes": [
+        "references/system-map.md",
+        "references/phase-gates.md",
+        "references/manual-source/BOOK_INDEX.md"
+      ],
+      "required_concepts": [
+        "authority hierarchy",
+        "dependency chain",
+        "all ten system interfaces",
+        "UNIVERSAL versus OMNI",
+        "phase gates",
+        "evidence",
+        "unresolved decisions",
+        "delivery"
+      ]
+    }
+  ]
+}

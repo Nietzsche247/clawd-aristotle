@@ -1,0 +1,93 @@
+{
+  "agent_name": "sentinel",
+  "machine_name": "Omni-AlienWare2025",
+  "node_role": "core",
+  "os": "Windows_NT 10.0.26200 (x64)",
+  "hardware_summary": "AMD Ryzen 9 6900HX with Radeon Graphics        , 16 cores, 31GB RAM",
+  "network_identity": {
+    "tailscale_ip": "100.108.47.36",
+    "lan_ip": "10.0.0.49",
+    "hostname": "omni-alienware2025",
+    "reachable_endpoints": [
+      {
+        "name": "ledger-staging",
+        "url": "http://127.0.0.1:3003/health",
+        "status": "reachable"
+      },
+      {
+        "name": "ledger-prod",
+        "url": "http://127.0.0.1:3002/health",
+        "status": "reachable"
+      },
+      {
+        "name": "comms-hub",
+        "url": "http://127.0.0.1:3001/",
+        "status": "reachable"
+      },
+      {
+        "name": "ollama",
+        "url": "http://127.0.0.1:11434/",
+        "status": "reachable"
+      }
+    ]
+  },
+  "installed_runtimes": {
+    "node": "v24.13.1",
+    "npm": "11.8.0",
+    "git": "2.53.0.",
+    "pm2": "6.0.14",
+    "ollama": "0.16.3",
+    "python": null
+  },
+  "service_access": [
+    {
+      "name": "ledger-staging",
+      "port": 3003,
+      "url": "http://127.0.0.1:3003",
+      "reachable": true
+    },
+    {
+      "name": "ledger-prod",
+      "port": 3002,
+      "url": "http://127.0.0.1:3002",
+      "reachable": true
+    },
+    {
+      "name": "comms-hub",
+      "port": 3001,
+      "url": "http://127.0.0.1:3001",
+      "reachable": true
+    },
+    {
+      "name": "ollama",
+      "port": 11434,
+      "url": "http://127.0.0.1:11434",
+      "reachable": true
+    }
+  ],
+  "filesystem_access": {
+    "writable_paths": [
+      "C:\\North_Star_Projects\\",
+      "C:\\North_Star_Contracts\\",
+      "C:\\temp\\"
+    ],
+    "readable_paths": [
+      "C:\\North_Star_Projects\\",
+      "C:\\North_Star_Contracts\\",
+      "C:\\temp\\"
+    ],
+    "config_paths": []
+  },
+  "permissions": {
+    "is_admin": true,
+    "can_control_services": true,
+    "can_write_ledger": true,
+    "can_create_users": true,
+    "notes": "Admin access detected"
+  },
+  "available_tools": [],
+  "missing_dependencies": [],
+  "last_discovered_at": "2026-03-07T00:11:57.121Z",
+  "discovery_method": "automated",
+  "notes": "Auto-discovered by discover-body-state.js on 2026-03-07T00:11:57.122Z"
+}

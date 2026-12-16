@@ -1,0 +1,223 @@
+        <!-- ============================================================ -->
+        <!-- INFRANODUS VIEW — GraphRAG + Knowledge Graph Engine          -->
+        <!-- ============================================================ -->
+        <div class="view-container" id="view-infranodus">
+            <div class="infranodus-page">
+
+                <!-- ── Stats Bar ── -->
+                <div class="infra-graph-stats" id="infra-stats-bar">
+                    <div class="infra-stat">🕸️ <span class="infra-stat-val" id="istat-context">—</span></div>
+                    <div class="infra-stat">Nodes: <span class="infra-stat-val green" id="istat-nodes">0</span></div>
+                    <div class="infra-stat">Edges: <span class="infra-stat-val green" id="istat-edges">0</span></div>
+                    <div class="infra-stat">Clusters: <span class="infra-stat-val" id="istat-clusters">0</span></div>
+                    <div class="infra-stat">Gaps: <span class="infra-stat-val gap" id="istat-gaps">0</span></div>
+                    <div class="infra-stat">Modularity: <span class="infra-stat-val" id="istat-mod">—</span></div>
+                    <div class="infra-stat" style="margin-left:auto;">
+                        <span id="infra-mode-badge" class="infra-mode-badge analysis">ANALYSIS</span>
+                    </div>
+                </div>
+
+                <!-- ── Mode Tabs ── -->
+                <div class="infra-mode-tabs">
+                    <button class="infra-mode-tab active" id="itab-analyze" onclick="infraSwitchMode('analyze')">⚡ Analyze</button>
+                    <button class="infra-mode-tab" id="itab-query" onclick="infraSwitchMode('query')">🔍 GraphRAG Query</button>
+                    <button class="infra-mode-tab" id="itab-compare" onclick="infraSwitchMode('compare')">⚖️ Compare</button>
+                    <button class="infra-mode-tab" id="itab-vault" onclick="infraSwitchMode('vault')">🗂️ Vault</button>
+                </div>
+
+                <!-- ── Main Layout ── -->
+                <div class="infra-layout">
+
+                    <!-- ══ LEFT: Input Panel ══ -->
+                    <div class="infra-input-panel">
+
+                        <!-- ANALYZE MODE -->
+                        <div id="infra-panel-analyze" class="infra-mode-panel">
+                            <div class="infra-panel-header purple">✏️ Text Analysis</div>
+                            <div class="infra-input-body">
+                                <div>
+                                    <div class="infra-label">Context Name</div>
+                                    <input id="infra-context-name" class="infra-context-input" type="text" placeholder="e.g. pool-engineering" value="analysis" />
+                                </div>
+                                <div style="flex:1;display:flex;flex-direction:column;min-height:0;">
+                                    <div class="infra-label">Text to Analyze</div>
+                                    <textarea id="infra-text-input" class="infra-textarea" placeholder="Paste any text — articles, notes, project briefs, vault content...&#10;&#10;InfraNodus extracts the knowledge graph, finds concept clusters, and reveals structural GAPS — concepts discussed but not connected." style="flex:1;min-height:150px;"></textarea>
+                                </div>
+                                <div>
+                                    <div class="infra-label" style="margin-bottom:0.2rem;">Options</div>
+                                    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                                        <label class="infra-checkbox-label"><input type="checkbox" id="infra-opt-aiTopics" checked> AI topic names</label>
+                                        <label class="infra-checkbox-label"><input type="checkbox" id="infra-opt-graphSummary"> Include summary</label>
+                                        <label class="infra-checkbox-label"><input type="checkbox" id="infra-opt-entities"> Entity mode</label>
+                                    </div>
+                                </div>
+                                <div class="infra-actions">
+                                    <button class="infra-analyze-btn" id="infra-analyze-btn" onclick="infraAnalyze()">⚡ Analyze Text</button>
+                                </div>
+                                <div>
+                                    <div class="infra-label" style="margin-bottom:0.3rem;">Quick Project Contexts</div>
+                                    <div class="infra-projects" id="infra-projects-list"></div>
+                                </div>
+                                <div>
+                                    <div class="infra-label" style="margin-bottom:0.3rem;">Saved Analyses</div>
+                                    <div id="infra-contexts-list"><div class="infra-empty" style="padding:0.4rem;font-size:0.6rem;">No analyses yet</div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QUERY MODE (GraphRAG) -->
+                        <div id="infra-panel-query" class="infra-mode-panel" style="display:none;">
+                            <div class="infra-panel-header cyan">🔍 GraphRAG Query</div>
+                            <div class="infra-input-body">
+                                <div class="infra-graphrag-info">
+                                    <div class="infra-info-icon">💡</div>
+                                    <div class="infra-info-text">GraphRAG augments your query using the knowledge graph structure — connects concepts across clusters to generate more precise, context-aware answers.</div>
+                                </div>
+                                <div>
+                                    <div class="infra-label">Query Context (select a saved analysis)</div>
+                                    <select id="infra-query-context" class="infra-context-input">
+                                        <option value="">— select context —</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <div class="infra-label">Or paste text directly</div>
+                                    <textarea id="infra-query-text" class="infra-textarea" placeholder="Paste text to query against (optional if context selected)" style="min-height:80px;"></textarea>
+                                </div>
+                                <div>
+                                    <div class="infra-label">Your Query / Question</div>
+                                    <textarea id="infra-query-input" class="infra-textarea" placeholder="What question do you want the graph to answer?&#10;&#10;e.g. How do we leverage our competitive advantage as a family team?" style="min-height:80px;"></textarea>
+                                </div>
+                                <div>
+                                    <div class="infra-label" style="margin-bottom:0.2rem;">Query Mode</div>
+                                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.25rem;">
+                                        <label class="infra-radio-label"><input type="radio" name="infraQueryMode" value="reprompt" checked> Reprompt (GraphRAG)</label>
+                                        <label class="infra-radio-label"><input type="radio" name="infraQueryMode" value="question"> Generate Question</label>
+                                        <label class="infra-radio-label"><input type="radio" name="infraQueryMode" value="idea"> Generate Idea</label>
+                                        <label class="infra-radio-label"><input type="radio" name="infraQueryMode" value="summary"> Summarize</label>
+                                        <label class="infra-radio-label"><input type="radio" name="infraQueryMode" value="challenge"> Challenge</label>
+                                        <label class="infra-radio-label"><input type="radio" name="infraQueryMode" value="graph summary"> Cluster Summary</label>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="infra-label" style="margin-bottom:0.2rem;">Optimize For</div>
+                                    <select id="infra-query-optimize" class="infra-context-input">
+                                        <option value="gaps">Gaps (bridge disconnected clusters)</option>
+                                        <option value="develop">Develop (grow the discourse)</option>
+                                        <option value="reinforce">Reinforce (strengthen main topics)</option>
+                                        <option value="latent">Latent (find hidden connections)</option>
+                                    </select>
+                                </div>
+                                <button class="infra-analyze-btn" id="infra-query-btn" onclick="infraQuery()" style="background:var(--cyan-dim);border-color:var(--cyan);color:var(--cyan);">🔍 Run GraphRAG Query</button>
+                            </div>
+                        </div>
+
+                        <!-- COMPARE MODE -->
+                        <div id="infra-panel-compare" class="infra-mode-panel" style="display:none;">
+                            <div class="infra-panel-header" style="color:#f0883e;background:linear-gradient(135deg,rgba(240,136,62,0.12) 0%,transparent 100%);">⚖️ Compare Texts</div>
+                            <div class="infra-input-body">
+                                <div class="infra-graphrag-info" style="border-color:rgba(240,136,62,0.3);">
+                                    <div class="infra-info-icon">⚖️</div>
+                                    <div class="infra-info-text">Compare two or more texts to find what's shared, overlapping, or different in their concept networks.</div>
+                                </div>
+                                <div>
+                                    <div class="infra-label">Text A</div>
+                                    <textarea id="infra-compare-a" class="infra-textarea" placeholder="First text to compare..." style="min-height:80px;"></textarea>
+                                </div>
+                                <div>
+                                    <div class="infra-label">Text B</div>
+                                    <textarea id="infra-compare-b" class="infra-textarea" placeholder="Second text to compare..." style="min-height:80px;"></textarea>
+                                </div>
+                                <div>
+                                    <div class="infra-label" style="margin-bottom:0.2rem;">Compare Mode</div>
+                                    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                                        <label class="infra-radio-label"><input type="radio" name="infraCompareMode" value="difference" checked> Difference (what A has that B doesn't)</label>
+                                        <label class="infra-radio-label"><input type="radio" name="infraCompareMode" value="merge"> Merge (combined graph)</label>
+                                        <label class="infra-radio-label"><input type="radio" name="infraCompareMode" value="overlap"> Overlap (shared concepts)</label>
+                                    </div>
+                                </div>
+                                <button class="infra-analyze-btn" onclick="infraCompare()" style="background:rgba(240,136,62,0.12);border-color:#f0883e;color:#f0883e;">⚖️ Compare</button>
+                            </div>
+                        </div>
+
+                        <!-- VAULT MODE -->
+                        <div id="infra-panel-vault" class="infra-mode-panel" style="display:none;">
+                            <div class="infra-panel-header" style="color:var(--green);background:linear-gradient(135deg,var(--green-dim) 0%,transparent 100%);">🗂️ Obsidian Vault</div>
+                            <div class="infra-input-body">
+                                <div class="infra-graphrag-info" style="border-color:rgba(63,185,80,0.3);">
+                                    <div class="infra-info-icon">🗂️</div>
+                                    <div class="infra-info-text">Analyze the entire family Obsidian vault — all .md files — to map the knowledge graph of shared knowledge and find gaps.</div>
+                                </div>
+                                <div>
+                                    <div class="infra-label">Vault Path</div>
+                                    <input id="infra-vault-path" class="infra-context-input" type="text" value="C:\bravo-team\shared" />
+                                </div>
+                                <div>
+                                    <div class="infra-label">Context Name</div>
+                                    <input id="infra-vault-context" class="infra-context-input" type="text" value="obsidian-vault" />
+                                </div>
+                                <div id="infra-vault-file-list" style="font-size:0.6rem;color:var(--text-muted);display:none;"></div>
+                                <button class="infra-analyze-btn" onclick="infraAnalyzeVault()" style="background:var(--green-dim);border-color:var(--green);color:var(--green);">🗂️ Analyze Vault</button>
+                                <div style="margin-top:0.5rem;">
+                                    <div class="infra-label" style="margin-bottom:0.3rem;">After Analysis — Get AI Advice on Vault</div>
+                                    <button class="infra-btn-secondary" onclick="infraVaultAdvice()" style="width:100%;">💡 Generate Research Questions from Vault</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- ══ CENTER: Graph Canvas ══ -->
+                    <div class="infra-graph-panel">
+                        <div class="infra-panel-header cyan" style="justify-content:space-between;">
+                            <span>📊 Knowledge Graph — <span id="infra-graph-title" style="color:var(--text-muted);font-weight:400;text-transform:none;letter-spacing:0;">Submit text to see the network</span></span>
+                        </div>
+                        <canvas id="infra-canvas"></canvas>
+                        <div class="infra-graph-overlay" id="infra-empty-overlay">
+                            <div class="overlay-icon">🕸️</div>
+                            <p>Knowledge graph renders here</p>
+                            <p style="font-size:0.55rem;margin-top:0.3rem;opacity:0.6;">Nodes = concepts · Edges = co-occurrence · Clusters = topics · Red dashes = gaps</p>
+                        </div>
+                        <div class="infra-loading-ring" id="infra-loading">
+                            <div class="ring-spinner"></div>
+                            <span id="infra-loading-msg">Analyzing...</span>
+                        </div>
+                        <div id="infra-tooltip" class="infra-tooltip" style="display:none;"></div>
+                        <div class="infra-graph-toolbar">
+                            <button class="infra-zoom-btn" onclick="infraZoom(1.2)" title="Zoom In">+</button>
+                            <button class="infra-zoom-btn" onclick="infraZoom(0.8)" title="Zoom Out">−</button>
+                            <button class="infra-zoom-btn" onclick="infraResetView()" title="Reset View">⊙</button>
+                            <button class="infra-zoom-btn" onclick="infraToggleGapLines()" title="Toggle Gap Lines" id="infra-gap-toggle" style="font-size:0.55rem;width:auto;padding:0 0.4rem;">⚡ Gaps</button>
+                            <div class="infra-context-label">Context: <span id="infra-active-context">—</span></div>
+                        </div>
+                    </div>
+
+                    <!-- ══ RIGHT: Analysis Results Panel ══ -->
+                    <div class="infra-results-panel">
+                        <div class="infra-panel-header gap" style="justify-content:space-between;">
+                            <span>🔍 Structural Analysis</span>
+                            <button class="infra-btn-secondary" style="font-size:0.5rem;padding:0.1rem 0.4rem;" onclick="infraCopyContext()">📋 Copy for LLM</button>
+                        </div>
+                        <div class="infra-results-body" id="infra-results-body">
+                            <div class="infra-empty">Run an analysis to see results</div>
+                        </div>
+                        <div class="infra-status-bar">
+                            <span id="infra-status-text">Ready</span>
+                            <span id="infra-status-time">—</span>
+                        </div>
+                    </div>
+
+                </div><!-- end infra-layout -->
+
+                <!-- ── GraphRAG Answer Panel (shown after query) ── -->
+                <div class="infra-answer-panel" id="infra-answer-panel" style="display:none;">
+                    <div class="infra-answer-header">
+                        <span id="infra-answer-mode-label">GraphRAG Reprompt</span>
+                        <span id="infra-answer-context-label" style="color:var(--text-muted);font-size:0.55rem;margin-left:0.5rem;"></span>
+                        <button class="infra-btn-secondary" style="margin-left:auto;font-size:0.5rem;padding:0.1rem 0.4rem;" onclick="infraCopyAnswer()">📋 Copy</button>
+                        <button class="infra-btn-secondary" style="font-size:0.5rem;padding:0.1rem 0.4rem;margin-left:0.3rem;" onclick="document.getElementById('infra-answer-panel').style.display='none'">✕</button>
+                    </div>
+                    <div class="infra-answer-body" id="infra-answer-body"></div>
+                </div>
+
+            </div><!-- end infranodus-page -->
+        </div>

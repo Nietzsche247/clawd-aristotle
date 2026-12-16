@@ -1,0 +1,11 @@
+Title,Category,Destination,Estimated_Size_GB,Need,Value,Rarity,Offline_Executability,Size_Efficiency,Score,Status,Notes
+AnythingLLM offline RAG stack,Enablement,D:\GoBag\09_SOFTWARE\RAG\AnythingLLM,5,5,5,3,5,5,4.60,QUEUED,"Must include installer/docs/import recipe/embedding model. First enablement download."
+OCR pipeline Tesseract OCRmyPDF Android workflow,Enablement,D:\GoBag\09_SOFTWARE\OCR,5,5,5,3,5,5,4.60,QUEUED,"Tesseract, OCRmyPDF, language packs, scanner workflow. Converts new physical docs into searchable PDFs."
+Kolibri core plus selected channels,Education,D:\GoBag\12_EDUCATION\Kolibri,250,5,5,4,5,3,4.75,QUEUED,"Download selectively: math/science/health/engineering first. Do not pull everything blindly."
+Medical field surgery bundle,Medical,D:\GoBag\03_SURVIVAL_MILITARY\Medical_Field_Surgery,10,5,5,4,4,5,4.55,VERIFY_FIRST,"Part 2 may already downloaded some. Verify before downloading duplicates."
+Seed saving and food systems,Food,D:\GoBag\04_SELF_SUSTAINING\Seed_Saving_Food_Systems,5,5,5,3,5,5,4.50,QUEUED,"Seed to Seed + FAO seed systems/local crop plans."
+CBRN biodefense medical doctrine,Medical,D:\GoBag\03_SURVIVAL_MILITARY\CBRN_Biodefense,10,5,5,4,4,4,4.50,VERIFY_FIRST,"Part 1 may already downloaded some. Verify USAMRIID/WHO/ATP/AFRRI."
+SDR digital decode toolchain,Comms,D:\GoBag\06_COMMUNICATIONS\SDR_Digital_Decode,5,4,5,3,5,5,4.35,QUEUED,"DSD+, SDR++, Unitrunker, rtl_433, dump1090, AIS/APRS docs."
+Offline maps operational overlays,Maps,D:\GoBag\08_MAPS\Operational_Packs,100,4,5,3,5,3,4.20,QUEUED,"QGIS projects, MBTiles/KMZ, topo/water/mines/repeaters. Software alone is not enough."
+Governance legal civic restart library,Society,D:\GoBag\12_EDUCATION\Civic_Governance_Law,10,4,5,4,5,5,4.20,QUEUED,"Black's Law, Robert's Rules, municipal/co-op templates, dispute resolution."
+Mental health trauma community support,Society,D:\GoBag\12_EDUCATION\Mental_Health_Trauma,5,5,4,3,5,5,4.20,QUEUED,"WHO PFA, Skills for Psychological Recovery, child/grief/addiction support."

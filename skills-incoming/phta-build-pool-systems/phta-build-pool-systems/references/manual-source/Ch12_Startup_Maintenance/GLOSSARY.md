@@ -1,0 +1,150 @@
+<!-- source: derived from PHTA Builder's Manual 5th Ed © 2025, Ch.12 | INTERNAL USE -->
+<!-- role: zero-assumed-knowledge glossary of every term introduced across Ch12 teach pages (p560–p591). -->
+<!-- Teach a learner who knows NOTHING; cross-links use [[page/file]] where helpful. -->
+
+# Ch12 — GLOSSARY (Start-up & Maintenance)
+
+> Every term a zero-knowledge reader meets in this chapter, defined plainly. Grouped by theme; page where it's introduced in (parentheses).
+
+## Water treatment: the big picture
+- **Water treatment system** — the combination of chemistry + circulation + filtration + physical maintenance that keeps water safe and balanced. None of the four works alone. (p563)
+- **Sanitation** — reducing disease-causing organisms to safe levels. (p563)
+- **Sanitizer** — a chemical added to water to protect bathers from disease (chlorine, bromine, etc.). (p563)
+- **Sanitizer residual** — the measurable leftover active sanitizer kept in the water at all times and *in all parts* of the pool. (p564)
+- **Pathogenic microorganism / pathogen** — a disease-causing microbe: bacterium, virus, protozoan (parasite), or fungus. (p563, p583)
+- **Corrosive water** — under-saturated ("hungry") water that dissolves plaster, grout, and metal (etching, pitting). (p563, p570)
+- **Scale-forming (scaling) water** — over-saturated ("full") water that deposits calcium-carbonate crust on surfaces and heaters. (p563, p570)
+- **ppm (parts per million)** — a concentration unit; 1 ppm = 1 mg per litre (mg/L). All pool dosing is in ppm. (p563)
+- **ANSI/APSP/ICC-11** — the American National Standard for Water Quality in Public Pools and Spas; source of the min/max operational parameters. (p563)
+- **Chemical Operational Parameters** — the published minimum/maximum acceptable ranges for each water-quality factor. (p563)
+
+## Chlorine & sanitizers
+- **Free Available Chlorine (FAC)** — the active sanitizing chlorine in water; the sum of HOCl + OCl⁻; does the actual germ-killing. (p564)
+- **Hypochlorous acid (HOCl)** — the strong, fast-acting form of free chlorine. (p564)
+- **Hypochlorite ion (OCl⁻)** — the weak, slow-acting form of free chlorine. The HOCl : OCl⁻ ratio is set by pH. (p564)
+- **Calcium hypochlorite (cal hypo)** — a dry, unstabilized, high-pH chlorine product. (p564)
+- **Sodium hypochlorite** — liquid chlorine/bleach (commercial 10–15%, household 5.5–6.25%); unstabilized, high-pH. (p564)
+- **Lithium hypochlorite** — an unstabilized, high-pH chlorine product. (p564)
+- **Dichlor / trichlor (chlorinated isocyanurates)** — *stabilized* chlorine products that release both HOCl and cyanuric acid; low-pH. (p564)
+- **Cyanuric acid (CYA) / stabilizer** — a "sunscreen" that protects FAC from UV breakdown; recommended outdoors, NOT indoors. Also inflates the alkalinity test. (p561, p564, p568)
+- **FIFRA / EPA registration** — federal registration (Federal Insecticide, Fungicide, and Rodenticide Act) that legally backs a sanitizer's label claims. (p564)
+- **Chloramines / combined chlorine** — compounds of chlorine + nitrogen waste; cause the "chlorine smell," eye/skin irritation; the *used-up* chlorine. Cap ≤ 0.4 ppm. (p565)
+- **Total available chlorine** — free chlorine + combined chlorine (so combined = total − free). (p565)
+- **Bromine / hypobromous acid** — the alternative halogen sanitizer and its active form; popular in spas; EPA removed outdoor-pool approval in 2021. (p565)
+- **Biguanide (PHMB)** — a non-chlorine sanitizer maintained at 30–50 ppm. (p565)
+- **Ozone / UV / metal ionization** — supplemental disinfection/oxidation techniques (often need a residual sanitizer too). (p565)
+- **Secondary disinfection system** — an added UV or ozone kill-stage for chlorine-resistant pathogens (e.g., Crypto). (p585, p587)
+
+## Water balance & the five factors
+- **Water balance** — the degree of saturation of dissolved solids (especially calcium carbonate) at a given temperature; water that is neither corrosive nor scaling. (p565)
+- **Water clarity / turbidity** — how transparent (vs cloudy) water is; a diagnostic of overall system health. Standard: see the main drain/brush at the deepest point from the deck, water non-turbulent. (p565)
+- **Calcium carbonate (CaCO₃)** — the compound at the center of water balance; what plaster and scale are made of. (p565, p566)
+- **pH** — a 0–14 measure of acidity (hydrogen-ion concentration); 7 = neutral, <7 acidic, >7 basic/alkaline; logarithmic. Pool target 7.2–7.8, ideal 7.4–7.6. (p566, p567)
+- **Acidic / basic (alkaline) / neutral** — below 7 / above 7 / exactly 7 on the pH scale. (p566)
+- **Total Alkalinity (TA)** — the water's buffering capacity (resistance to pH change); ideal 80–120 ppm as CaCO₃. (p566, p567)
+- **Buffering capacity** — a solution's resistance to a change in pH (= TA). (p567)
+- **Bicarbonate ion (HCO₃⁻)** — the main contributor to alkalinity and the calcium partner that forms scale. (p567)
+- **pH bounce** — wild pH swings caused by too-little alkalinity. (p567)
+- **Calcium Hardness (CH)** — the dissolved-calcium concentration, expressed as CaCO₃; pools ideal 200–400 ppm (150–1000 acceptable), spas 100–800 ppm. (p566, p568)
+- **Soft water / hard water** — low-calcium (corrosive) / high-calcium (scaling) water. (p568)
+- **Supersaturated** — holding more dissolved calcium than it can retain → deposits scale. (p568)
+- **Total Dissolved Solids (TDS)** — the total of all dissolved matter; lowered only by draining/refilling; ceiling ≤ 1,500 ppm above start-up. (p566, p569)
+- **Start-up TDS** — the TDS baseline at commissioning (source water + any added start-up salts). (p569)
+- **Carbonate alkalinity** — total alkalinity minus the cyanuric-acid contribution (~⅓ of the CYA reading); the value used in the Saturation Index. (p567, p568, p575)
+- **Make-up (source) water** — the fill water whose mineral content sets the starting chemistry. (p568)
+
+## Balancing chemicals
+- **Soda ash (sodium carbonate)** — raises pH. (p567)
+- **Muriatic acid (hydrochloric acid)** — lowers pH and TA (also used in exposed-aggregate acid wash). (p567)
+- **Dry acid (sodium bisulfate)** — a dry alternative acid that lowers pH. (p567)
+- **Sodium bicarbonate (baking soda)** — raises Total Alkalinity with only a small pH change. (p568)
+- **Calcium chloride** — raises calcium hardness. (p568)
+- **pH increaser** — a base (e.g., soda ash) added to raise pH (used in exposed-aggregate neutralization). (p577)
+- **Sequestering (chelating) agent / stain preventer** — locks up dissolved metals so they can't stain surfaces. (p560, p573)
+
+## Tests
+- **Acid demand test** — tells you how much acid to add to reach a target pH. (p567, p573)
+- **Base demand test** — tells you how much base to add to raise pH to target. (p574, p577)
+
+## The Saturation Index
+- **Saturation Index (SI) / Langelier Saturation Index (LSI)** — one number scoring water as corrosive/balanced/scaling: **SI = pH + T(F) + TA(F) + CH(F) − TDS(F)**; acceptable −0.3…+0.5, ideal 0.0…+0.5. (p566, p569)
+- **Factor (T(F), TA(F), CH(F), TDS(F))** — table-derived values (Fig 12-9) converting each raw reading into the index. (p569, p570)
+- **LSI factors table** — the lookup (Fig 12-9) mapping temperature/alkalinity/calcium/TDS readings to their factors. (p570)
+- **Etching** — the dull/rough texture left when corrosive water dissolves plaster. (p570)
+- **Pitting** — localized corrosion holes in metal (handrails, fittings). (p570)
+- **Precipitate** — solid that drops out of solution (here, calcium-carbonate scale/cloudiness). (p570)
+- **Sliding scale / manufacturer balance chart** — proprietary tools implementing Langelier-style logic. (p571)
+- **FIFRA label compliance** — the federal legal requirement to apply chemicals exactly as the EPA-registered label directs. (p571)
+
+## Start-up
+- **Start-up** — the controlled first fill-and-balance of a newly finished pool (or seasonal re-opening). (p560, p572)
+- **Start-up protocol** — the ordered, dated checklist of chemical + mechanical start-up steps. (p562)
+- **Plaster dust** — fine CaCO₃ precipitate from water alkalinity reacting with plaster's calcium hydroxide; too fine for most filters; scales if left in water. (p561, p572)
+- **Calcium hydroxide (Ca(OH)₂)** — a reactive component of fresh plaster that feeds plaster-dust formation. (p572)
+- **Hydration / curing** — the chemical hardening of plaster, mostly complete in ~28 days. (p572)
+- **Green plaster** — freshly applied, not-yet-cured plaster (vulnerable to salt/chemical attack). (p574)
+- **Bowl ring** — a permanent stain/etch line left where the fill level pauses on curing plaster. (p561, p573)
+- **Water cushion** — a starting layer of water (e.g., 24 in) protecting the finish from a tanker's incoming flow. (p573)
+- **Directional eyeball / floor return head** — the aimed return fittings that push water into the pool. (p573)
+- **Backwash** — reversing flow through a sand/DE filter to flush trapped dirt to waste. (p561)
+- **Filtration schedule (8/10/12 h)** — normal daily run time delivering the pool's required turnover. (p574)
+- **Base demand test** — see *Tests*. (p574)
+- **Shock (chlorination)** — a large one-time chlorine dose; **avoided** on fiberglass/vinyl and during aggregate start-up. (p575)
+- **Continuous chlorination** — building/holding a residual via small regular doses (vs one big shock). (p576)
+- **Gel coat (fiberglass) / liner (vinyl)** — the inert finish surfaces that don't shed plaster dust. (p575)
+- **Acid start-up** — a legacy plaster method (now uncommon) using acid to condition a new finish. (p576)
+- **Exposed-aggregate finish** — a plaster finish with exposed natural stone/aggregate needing a special start-up. (p576)
+- **Acid wash (exposed aggregate)** — a deliberate strong-acid surface treatment (4 gal/10,000 gal), pump OFF, TA held at 0, to reveal the aggregate. (p577)
+- **Three-lock swim gate** — no bathing until: (1) balanced, (2) sanitizer residual achieved, (3) filter run ≥48 h. (p576)
+- **National Plasterers Council (NPC)** — industry body that tested/endorsed the traditional plaster start-up. (p572)
+
+## Customer safety
+- **Suction entrapment** — a bather trapped by suction/turbulence at a drain or suction fitting; driven by excessive flow velocity. (p578)
+- **Maximum velocity (circulation)** — the flow-speed ceiling (~6–8 fps) limiting both pipe erosion and entrapment risk. (p578)
+- **Main drain cover / sump** — the fastened grate over the main-drain suction point; must be intact and secured. (p578)
+- **ANSI/PHTA/ICC-7** — the American National Standard for Suction Entrapment Avoidance. (p578)
+- **Suction vacuum release system (SVRS)** — a device that senses a drain blockage and shuts the pump / releases vacuum to prevent entrapment. (p581)
+- **Layers of protection** — the redundant-barriers safety philosophy (fence, alarms, covers, supervision); never a substitute for constant adult supervision. (p578, p580)
+- **Safety cover** — a load-rated cover that blocks access (sheds water when new/taut). (p579)
+- **CPSC temperature limits** — max spa water 104 °F/40 °C (adults), 100 °F/38 °C (children). (p580)
+- **Suction outlet fitting** — a spa's suction-side drain/cover; must be tool-secured. (p580)
+- **poolsafely.gov / CPSC** — U.S. Consumer Product Safety Commission drain/entrapment safety resources. (p579)
+- **recalls.gov** — federal multi-agency product-recall clearinghouse. (p582)
+- **Authority having jurisdiction (AHJ)** — the local code/health authority whose rules govern. (p582)
+
+## Recreational Water Illness (RWI) & diseases
+- **Recreational Water Illness (RWI)** — illness spread through recreational water (pools/spas), from pathogens or chemical byproducts. (p582)
+- **Enteric (fecal-related)** — pathogens spread by swallowing fecally contaminated water. (p583)
+- **Non-enteric (non-fecal)** — pathogens spread by skin contact or inhaling micro-droplets (common in spas). (p583)
+- **Sanitizer resistance** — how well a pathogen survives chlorine/bromine/PHMB/ozone. (p583)
+- **Outbreak triad** — an outbreak needs pathogen numbers + a susceptible host + a point of entry. (p583)
+- **Pseudomonas aeruginosa** — bacterium behind most pool/spa skin rashes ("hot tub rash") and swimmer's ear. (p583)
+- **Legionella pneumophila** — bacterium causing Pontiac Fever / Legionnaires' Disease via inhaled droplets; grows 77–104 °F. (p584)
+- **Pontiac Fever / Legionnaire's Disease** — the mild (flu-like) vs severe (pneumonia, possibly fatal) forms of Legionella infection. (p584)
+- **Biofilm** — a protective microbial coating on surfaces/plumbing that shields bacteria from sanitizer. (p584)
+- **Hot Tub Lung (hypersensitivity pneumonitis)** — allergic lung inflammation from inhaled nontuberculous-mycobacteria droplets. (p584)
+- **Incubation period** — time from exposure to symptom onset. (p584)
+- **Cryptosporidium / Cryptosporidiosis** — chlorine-resistant, filter-passing diarrheal parasite; needs hyperchlorination. (p585)
+- **Hyperchlorination** — raising free chlorine to ≥ 20 ppm for ≥ 12 h to kill Crypto after a diarrheal fecal incident. (p585)
+- **Fecal incident** — a release of feces into the water requiring a defined response. (p585)
+- **E. coli O157:H7** — a bacterium causing bloody diarrhea and possible fatal kidney failure. (p585)
+- **Giardiasis / Giardia** — a common diarrheal parasite spread fecal-orally. (p586)
+- **Hepatitis A** — a fecal-orally spread liver virus; vaccine-preventable; under-3 children may be asymptomatic carriers. (p586)
+- **Norovirus (Norwalk virus)** — a highly contagious virus resistant to freezing, high heat, and high chlorine. (p586)
+- **Shigellosis / Shigella** — a diarrheal bacterium with possible asymptomatic carriers; some antibiotic-resistant strains. (p586)
+- **CT value** — Concentration (ppm free chlorine) × Time (minutes) needed for 99.9% pathogen inactivation; **T = CT ÷ C**. (p587)
+- **Inactivation (99.9% / 3-log)** — reducing viable pathogens to 1/1000 of the starting count. (p587)
+- **Contact time (T)** — minutes a pathogen is exposed to a given chlorine concentration. (p587)
+
+## Delivery & winterizing
+- **Delivery** — the formal completion-of-construction hand-off of documentation, tools, and instructions. (p588)
+- **Owner's maintenance log** — the running record the owner keeps of tests and adjustments. (p588)
+- **As-built plans** — the final drawings including all field modifications. (p588)
+- **Winterizing** — draining/protecting a pool's plumbing and equipment before freezing weather. (p562, p590)
+- **Freeze damage** — cracked pipe/equipment caused by water expanding ~9% as it freezes. (p590)
+- **Evacuate (piping)** — blow out / drain all water from the pipe runs (above-ground, in-ground, fresh-water). (p590)
+- **Air-lock / plugging (a pipe)** — sealing an emptied line (air cushion or plug) so water can't re-enter and freeze. (p590)
+- **Drain plug** — the removable plug on pumps/filters/heaters that lets their body drain. (p590)
+
+---
+Related: [[INDEX]] · [[ERRATA]] · Ch05 [[SYSTEM_MODEL]] · Ch05 [[PHYSICAL_PLUMBING_MODEL]]

@@ -1,0 +1,224 @@
+<!-- Ch11 Accessories — consolidated glossary of terms introduced across the teach pages (p478–p559). -->
+# Chapter 11 — Accessories: GLOSSARY
+
+Terms are grouped by section. Each entry: **term** — definition (first page introduced).
+
+## 11-1 Heating Systems
+- **Interlock** — control connection forcing an accessory to operate only while the circulation pump/timer is on (p479).
+- **Passive vs. active accessory** — passive needs no flow (solar blanket); active needs pump flow (heater/feeder) (p479, p482).
+- **Direct-fired heater** — combustion heats a finned copper heat exchanger the water passes through (p481).
+- **Heat exchanger (component)** — finned tube/coil transferring heat into flowing water (p481).
+- **Millivolt system** — self-generates control power from a pilot thermopile (no line power) (p481).
+- **Spark ignition / intermittent pilot** — electrically-lit fuel-saving pilot; often mandated 24-V (p481).
+- **Electric immersion element** — resistive element heating water in a vessel (p481).
+- **Heat pump** — moves ambient air (or water) heat into pool water via a refrigeration cycle (p481).
+- **Flow switch** — permits operation only with adequate water flow (p481).
+- **Wet-bulb controller** — widens a heat pump's operating temperature range (p482).
+- **Active vs. passive solar** — pumped mechanical system vs. no-moving-parts (solar blanket) (p482).
+- **Radiant heating** — antifreeze in sub-floor tubing radiating heat through the shell (p482).
+- **BTU / joule / megajoule** — energy units (1 BTU = 1,055 J; 1 MJ = 947 BTU) (p482).
+- **Water column (WC)** — pressure as inches of water lifted (1 psi ≈ 27 in WC) (p482).
+- **Static / dynamic pressure, pressure loss** — no-flow / flowing / friction-drop gas pressures (p482).
+- **Regulator** — delivers constant gas pressure over a range of flow (p483).
+- **Burner** — stainless ring/bar distributing gas flames; UL/CSA rated (p483).
+- **Heating value** — energy per cubic foot of fuel (NG 1000, propane 2500 BTU/ft³) (p483).
+- **Temperature rise** — desired water temp minus average cold-month air temp (p483).
+- **High-altitude heater** — re-jetted heater for reduced oxygen above ~2000 ft (p483).
+- **Heat rise per hour** — °F a heater raises spa water each hour (p484).
+- **Heater efficiency** — fraction of fuel energy delivered to water (~80% gas, ~100% electric) (p484).
+- **POOL mode / SPA mode** — controller states diverting all circulation/heat to one body (p485).
+- **Manometer** — U-tube/gauge measuring gas pressure (in WC) (p486).
+- **Over-firing / under-firing** — burning too much/little gas from wrong supply pressure/volume (p486).
+- **Drain pan** — pan under a heater in leak-prone spots; must not restrict combustion air (p486).
+- **Check valve (heater)** — prevents hot water backing into the filter on pump stop (p486).
+- **Complete vs incomplete combustion** — NG burns clean; propane produces soot (p487).
+- **Relative vapor weight (air = 1.0)** — NG 0.60 (rises), propane 1.50 (sinks/puddles) (p487).
+- **Flue products** — combustion exhaust gases (contain CO) (p488).
+- **Gravity inlet** — passive building air opening (p488).
+- **Stackless top / stack adapter / wind-resistant vent cap** — outdoor heater top options (p488).
+- **Combustion air / ventilation air** — oxygen for the flame / air removing appliance heat (p489).
+- **Net free area** — actual open area of a vent after louver/screen blockage (p489).
+- **Draft hood** — dilutes flue gas and stabilizes draft on an indoor heater (p489).
+- **Type B double-wall vent** — insulated metal vent pipe (p490).
+- **Nominal iron pipe size (NPS)** — pipe's nominal diameter designation (p491).
+- **Maximum pipe capacity** — most fuel a pipe delivers at a stated pressure drop (p491).
+- **Sediment trap (drip leg)** — down-leg catching debris before the gas valve (p492).
+- **Manual shutoff valve** — service isolation valve outside the heater jacket (p492).
+- **Second-stage regulator** — reduces large-propane-tank pressure 14→11 in WC (p492).
+- **Orifice change** — required converting a heater between NG and propane (p492).
+- **Minimum / maximum flow rate** — the GPM window a heater must run within (p493).
+- **Auxiliary bypass valve** — diverts excess flow around the heater to stay under max (p493).
+- **Auxiliary (booster) heater** — small heater downstream of a heat pump for extra/fast heat (p493).
+- **Evaporator coil / compressor / condenser / expansion valve** — vapor-compression cycle parts (p494).
+- **Air-source / water-source** — the two heat origins for a heat pump (p494).
+- **Solar collector / array** — panels pool water flows through to gather sun heat (p495).
+- **Collector tilt / roof orientation** — panel angle ≈ latitude; face the equator (p495).
+- **Flush mounting** — laying panels on the roof when within 10° of ideal (p495).
+- **Back pressure** — downstream resistance forcing flow through all collectors (p496).
+- **Three-way (diverter) valve / two-way (isolation) valve** — solar routing valves (p497).
+- **Automatic drain-down** — collectors self-empty on pump stop (freeze protection) (p497).
+- **Boiler heat exchanger (loop)** — separate boiler circulator heating the pool indirectly (p497).
+- **PEX (cross-linked polyethylene)** — flexible radiant-heat tubing (p498).
+- **Modulating boiler / expansion tank** — variable-output boiler + thermal buffer (p498).
+- **Serpentine layout** — back-and-forth tubing pattern under the floor (p498).
+- **Vapor barrier (Visqueen)** — polyethylene sheet blocking ground moisture (p498).
+- **Manifold / zone / loop** — header + length-capped radiant circuits (p499).
+- **Flat-plate heat exchanger** — compact plate exchanger to temper a spillover spa (p499).
+
+## 11-2 Indoor Pools (Humidity/Air)
+- **Vapor pressure** — water's escaping tendency; drives evaporation (p500).
+- **Latent heat (of evaporation)** — heat carried away by evaporating water (p500).
+- **Make-up air** — code-required outdoor air; can add moisture in humid seasons (p500).
+- **Natatorium** — an indoor pool room (p500).
+- **Absolute humidity** — actual mass of water vapor per volume of air (p501).
+- **Relative humidity (RH)** — moisture present ÷ max the air can hold at that temp (p501).
+- **Constant dew point temperature** — temperature at which moisture condenses out (p501).
+- **Single-pane / double-pane** — glass types; double stays warmer inside (tolerates higher RH) (p501).
+- **Moisture load** — mass of water the dehumidification system must remove per hour (p502).
+- **Make-up air exhaust method** — exhaust moist air, bring in + heat outdoor air (p502).
+- **Sensible heat** — heat that changes air temperature (recoverable) (p502).
+- **Refrigerant dehumidification** — coil-condensing method recovering latent + sensible heat (p502).
+- **Dehumidifier coil / reheat coil** — condense moisture out / return heat to the air (p503).
+- **Vapor barrier (envelope)** — inside-face membrane blocking moisture into walls (the key component) (p503).
+- **Thermal break / thermal bridging** — insulating frame separation / cold conducting through framing (p503).
+- **Air stratification** — vertical layering of warm/cool air (p504).
+- **Air changes per hour (ACH)** — room-volume air turnovers per hour (6–8 target) (p504).
+- **Static pressure (duct)** — resistance the fan works against (p504).
+- **Turning vanes** — airfoils in elbows reducing loss/noise (p504).
+- **Ventilation rate** — required fresh-air cfm (per area + per person) (p504).
+- **Chlorine breakpoint** — oxidation threshold needing adequate O₂ (Ch.12) (p504).
+- **ANSI/ASHRAE Standard 55** — thermal environmental conditions reference (p505).
+
+## 11-3 Controllers
+- **Controller / control system** — automation brain running pool/spa (and home) equipment (p505).
+- **Off-peak scheduling** — running equipment when utility rates are low (p505).
+- **Automatic freeze protection** — auto-runs circulation to prevent pipe freeze (p506).
+- **Heater cool-down** — post-firing flow carrying away residual heat-exchanger heat (p506).
+- **System lockout mode / self-diagnostics** — fault-condition disable / internal fault detection (p506).
+
+## 11-4 Chemical Feeders & Alternative Sanitizers
+- **Erosion (canister) feeder** — dry chlorine/bromine slowly dissolved by water (p507).
+- **Chlorine (salt) generator** — converts dissolved salt to chlorine electrolytically (p507).
+- **Ozone / UV / ion systems** — alternative/supplemental sanitizers (p507).
+- **Positive displacement pump** — mechanized feeder (solution feeder / liquid chlorinator) (p507).
+- **Diaphragm pump / peristaltic pump** — the two positive-displacement feeder mechanisms (p508).
+- **In-line / differential-pressure / suction feeder** — the three feeder install modes (p508).
+- **Regulating valves** — feeder isolation valves, closed during backwash (p508).
+- **Halogen generator / salt cell** — electrolytic sanitizer producer (p509).
+- **Electrolysis of salts** — DC current splitting NaCl/NaBr to free halogen (p509).
+- **In-line / brine-tank generator** — salt in pool water vs a separate brine reservoir (p509).
+- **Free halogen** — the active chlorine/bromine that sanitizes and oxidizes (p509).
+- **Anode / cathode** — positive/negative electrodes (halogen+O₂ / H₂+NaOH) (p510).
+- **Sodium hydroxide (caustic soda)** — base formed at the cathode; neutralizes anode acid (p510).
+- **Chlorine stabilizer (cyanuric acid)** — protects free chlorine from UV outdoors (p510).
+- **Sequestrant** — ties up dissolved metals so they don't react/stain (p511).
+- **28-day plaster rule** — wait ≥28 days of operation before salting new plaster (p511).
+- **Flow sensor (cell)** — shuts the generator off on low flow to prevent gas build-up (p511).
+- **In-pool (immersion) generator** — submerged cell; runs pump-independent (p512).
+- **Venturi injection** — draws generated halogen gas into the return flow (p512).
+- **Semi-permeable membrane** — separates anode/cathode chambers in a brine cell (p512).
+- **UV-A / UV-B / UV-C** — UV bands; UV-C (100–280 nm) is germicidal (p513).
+- **Monochloramine** — irritating combined-chlorine byproduct; degraded by UV (p513).
+- **Residual sanitizer** — sanitizer that persists in the water (UV/ozone lack this) (p513).
+- **Ozone (O₃) / ozonator** — onsite-generated super-oxidizer + its generator (p513).
+- **Corona discharge / UV ozone generation** — the two ozone-production methods (p513).
+
+## 11-5 Pool Cleaners
+- **Suction vacuum (through circulation)** — head/hose on the suction side; debris → strainer/filter (p514).
+- **Venturi / jet venturi vacuum** — hose-powered, independent of the pump; debris → own bag (p514).
+- **Hair-lint strainer** — pre-pump basket catching debris (p514).
+- **Robotic cleaner** — self-contained, cord-powered, onboard-filter cleaner (off-loop) (p515).
+- **Booster pump** — extra pump powering pressure cleaners (p515).
+- **GFCI outlet** — ground-fault-protected outlet required for robots (p515).
+- **Pressure-type cleaner** — driven by return-line water pressure (p516).
+- **In-floor system (agitator) / pop-up jet** — sequenced floor jets pushing debris to the drain (p516).
+- **Debris canister** — large leaf/debris trap ahead of the pump on in-floor systems (p517).
+- **Telescoping extension pole** — adjustable pole (3–24 ft) for heads/skimmers/brushes (p517).
+- **Vacuum hose** — flexible suction hose (1¼–2 in), usually self-floating (p518).
+
+## 11-6 Pool & Spa Covers
+- **Solid fabric / mesh / solar / safety cover** — the four cover types (p519).
+- **Safety cover** — track-mounted, weight-bearing, ASTM F-1346-91 cover (all benefits) (p519).
+- **Cover pump** — pump removing standing water from a solid cover (p520).
+- **Webbing reinforcement** — straps stiffening mesh covers (every 3–5 ft) (p520).
+- **A-to-B line method** — baseline + numbered offsets to custom-fit a cover (p521).
+- **Corner anchor / spring / strap** — cover tensioning hardware (~60% spring compression) (p522).
+- **Snow-load water level** — keep water ≤18 in below top so it supports the cover (p522).
+- **Automatic cover types 1/2/3** — under-deck, surface, and deck-mounted track systems (p523).
+- **Cover housing / overdig** — reel/mechanism box / extra excavation for it (p523).
+- **True rectangle (diagonal check)** — equal diagonals prove square (p523).
+- **Housing ID** — reel box cross-section (11½ or 12½ in square) (p524).
+- **Bond beam (cover end)** — top perimeter beam shot 2 in lower at the housing end (p526).
+- **Undertrack coping overhang** — 2½-in deck overhang hiding the side track (p526).
+- **Cantilever/overhang (3-side)** — deck lip over both long walls + far end (p527).
+- **Expansion (wedge) screw anchor** — track fastener biting the coping underside (p527).
+- **True rectangular track area** — the straight-track envelope required even on freeform pools (p528).
+- **Ladder hinge / figure-four handrail** — foldaway ladder options for cover clearance (p529).
+- **Type-3 deck-mounted cover** — retrofit mechanism on the deck (existing pools) (p530).
+- **Keyed cam switch / NEMA 4 box** — weather-tight cover control / watertight enclosure (p531).
+- **5-ft switch setback** — key switch ≥5 ft from water, in full view (p531).
+- **Auto-limit sensor / overrun** — magnetic switch stopping the cover at end / driving past it (p532).
+- **Actuator / coast-to-position** — magnet tripping the sensor / early trip letting the cover glide (p533).
+- **Hydraulic motor (cover)** — fluid-driven drive for no-poolside-electric or high-water-table sites (p533).
+- **Submersible cover pump** — auto on/off pump removing standing water (p533).
+- **Consolidation (of cover water)** — puddles migrating to the pump's depression (p534).
+- **Cover slack / fabric shrinkage** — designed looseness for snow load / ~1–2% contraction (p534).
+- **Swim range** — balanced water safe to close the cover over (p535).
+- **Flexible-bottomed-boat model** — cover carries load only with water support beneath (p535).
+- **Expansive rubber plug / skimmer plug + antifreeze bag** — winter pipe/skimmer freeze protection (p536).
+- **Spa-cover types** — bubble, foam insulator, solid/rigid, inflatable (p536).
+- **Waterlogging (foam)** — hot moist air saturating a foam cover over time (p536).
+- **Plasticizer / vinyl conditioner** — softening agent keeping vinyl supple / replenisher (≤ every 6 mo) (p537).
+- **Foam density** — sets load support + insulation of a vinyl-covered-foam cover (p537).
+- **Runoff slope** — cover sloped to edges so water sheds (p537).
+- **Shell fit vs cabinet fit** — lip-to-lip vs cabinet-edge measurement for a spa cover (p538).
+- **Sewing holes/thread** — the cover's weakest, cut-prone area (p538).
+- **Equilateral / midline symmetry** — spa-shape classes setting how few measurements suffice (p539).
+- **Cut corner (elongated octagon) / true-circle check / radius (R)** — spa-corner measuring cases (p540).
+- **Cover taper / perimeter flap / tie-down strap** — cover edge geometry (p541).
+
+## 11-7 Diving Equipment & Slides
+- **Manufactured diving equipment** — boards/platforms (not decorative rock/bond beams) (p541).
+- **Type O pool** — non-diving pool (no diving equipment allowed) (p541).
+- **Minimum water envelope/dimensions** — the depth/length/width a board requires (p541).
+- **Slip-resisting tread** — required non-slip board/step surface (p542).
+- **Permanent diving label** — maker, date, envelope, max user weight (p542).
+- **16 CFR Part 1207** — CPSC pool-slide safety standard (p542).
+
+## 11-8 Special Equipment
+- **Automatic water leveler** — auto make-up-water device holding exact level (p543).
+- **Equalizer pipe / communicating vessels** — links tank and pool to share one level (p543).
+- **Ballcock valve** — float valve admitting fill water (p543).
+- **Backflow-prevention device** — stops pool water siphoning into the potable supply (p543).
+- **Transfer tier / access lift / access ramp** — ADA access equipment (p543).
+
+## 11-9 Poolside Environment
+- **Fogging system / evaporative cooling** — high-pressure misting for cooling + visual fog (−20–30 °F) (p544).
+- **Nozzle-per-linear-foot rule / bottom-grouping** — waterfall fog layout guides (p544).
+- **¼-in refrigeration copper tubing / feed-tee split** — per-nozzle feed; ≤7 nozzles per feed (p545).
+- **Stubout / nozzle adapter / Stay-Brite #8 solder** — fog copper install details (p546).
+- **Pump module (1000 psi)** — fog high-pressure pump (p546, p549).
+- **Stainless nozzle tubing / nozzle riser** — factory ¼-in SS tubing with welded risers (p547).
+- **Instrumentation compression fitting (6000 psi)** — buriable high-pressure coupling (p547).
+- **⅓–½ perimeter rule** — safety cap on how much perimeter to fog (p547).
+- **High-pressure flexible hose (Synflex) / vibration coil** — ¼-in feed hose + 15-ft damping loop (p548).
+- **Reusable fitting / ferrule (left-hand thread) / compression seal** — high-pressure hose end (no Teflon) (p548).
+- **Pressure regulator (fog)** — brass hex adjusting system pressure (CW up / CCW down) (p549).
+- **Fire element** — decorative gas/solid-fuel fire feature (not for cooking) (p549).
+- **Insulator base / approved shutoff valve** — required fire-element base / gas cutoff within reach (p550).
+- **Screened-enclosure venting** — combustion + exhaust venting required for fire in a screen room (p550).
+- **Gas cock / odorant (rotten-egg)** — element's manual gas valve / leak-detection additive (p551).
+- **Propane low-pooling / cross-ventilation** — heavy vapor collecting low / airflow to let it escape (p551).
+- **Drain line (fire element)** — sheds water, admits air, reduces heat, drains propane (p552).
+- **Fire-element clearances** — 5 ft horizontal / 10 ft vertical minimum at max burn (p553).
+- **Electronic ignition (electricity + gas)** — automated lighting needing both inputs (p553).
+- **Flame monitoring** — auto gas shutoff on flame loss (rectification/thermocouple/hot-surface/UV) (p554).
+- **Packaged burner** — factory-assembled, rated (CSA/AGA/UL) burner unit (p554).
+- **Spark arrestor** — mesh containing sparks on wood elements (p554).
+- **Fill materials** — heat-tempered glass, lava rock, sand, heat-resistant stone, ceramic logs (p554).
+- **Prefabricated fire kit** — outdoor-rated, deck-set packaged fire unit (p555).
+- **Mosquito misting system** — timed insecticide-nozzle network for pest control (p555).
+- **Pyrethrum (pyrethrins)** — water-based, chrysanthemum-derived insecticide (p555).
+- **Dusk/dawn dosing** — spray timing at peak mosquito activity / low occupancy (p556).
+- **FIFRA / minimum-risk pesticide** — pesticide law / EPA low-risk actives (rosemary/peppermint oil) (p557).
+- **Beneficial insects / PPE** — mantids/pollinators to protect / gloves + eye protection (p558).

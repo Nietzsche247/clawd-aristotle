@@ -1,0 +1,29 @@
+services:
+  browser:
+    build:
+      context: ./browser
+      dockerfile: Dockerfile
+    container_name: stigmergy-browser
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    shm_size: "2g"
+    environment:
+      - BROWSER_API_TOKEN=${BROWSER_API_TOKEN}
+      - CAPTCHA_SOLVER_KEY=${CAPTCHA_SOLVER_KEY:-}
+      - NODE_ENV=production
+    volumes:
+      - ./data/browser-profile:/data/browser-profile
+      - ./data/audit:/data/audit
+      - ./data/downloads:/data/downloads
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:3000/health", "-H", "Authorization: Bearer ${BROWSER_API_TOKEN}"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "3"

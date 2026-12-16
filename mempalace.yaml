@@ -1,0 +1,10 @@
+wing: aristotle
+rooms:
+  - name: memory
+    description: Daily logs and decision records
+  - name: state
+    description: Current operational state and task tracking
+  - name: projects
+    description: Project specs, plans, and briefs
+  - name: general
+    description: Identity, tools, configuration files

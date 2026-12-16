@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Deterministic E211 calculation and system-routing fixtures. These are regression anchors, not a project design.",
+  "fixtures": [
+    {
+      "id": "e211-pipe-42gpm",
+      "function": "pipe",
+      "inputs": {"schedule": "40", "size": "2", "flow_gpm": 42.0},
+      "expected": {"inside_diameter_in": 2.047, "velocity_fps": 4.094545164692262, "friction_head_ft_per_100ft": 3.055498539865561}
+    },
+    {
+      "id": "e211-turnover-20000-42",
+      "function": "turnover",
+      "inputs": {"volume_gallons": 20000.0, "flow_gpm": 42.0},
+      "expected": {"turnover_hours": 7.936507936507937, "theoretical_turnovers_per_day": 3.024}
+    },
+    {
+      "id": "e211-turnover-flow-25432-6",
+      "function": "turnover",
+      "inputs": {"volume_gallons": 25432.0, "turnover_hours": 6.0},
+      "expected": {"required_flow_gpm": 70.64444444444445}
+    },
+    {
+      "id": "e211-filter-sand-150",
+      "function": "filter_size",
+      "inputs": {"flow_gpm": 150.0, "media": "high_rate_sand"},
+      "expected": {"minimum_filter_area_sqft": 7.5}
+    },
+    {
+      "id": "e211-filter-cartridge-150",
+      "function": "filter_size",
+      "inputs": {"flow_gpm": 150.0, "media": "cartridge"},
+      "expected": {"minimum_filter_area_sqft": 400.0}
+    },
+    {
+      "id": "e211-filter-de-150",
+      "function": "filter_size",
+      "inputs": {"flow_gpm": 150.0, "media": "diatomaceous_earth"},
+      "expected": {"minimum_filter_area_sqft": 75.0}
+    },
+    {
+      "id": "e211-affinity-3hp",
+      "function": "affinity",
+      "inputs": {"original_rpm": 3450.0, "new_rpm": 2450.0, "power_hp": 3.0},
+      "expected": {"speed_ratio": 0.7101449275362319, "new_power_hp": 1.074390655963764}
+    },
+    {
+      "id": "e211-minor-k",
+      "function": "minor_loss",
+      "inputs": {"flow_gpm": 42.0, "inside_diameter_in": 2.047, "k": 2.0},
+      "expected": {"velocity_fps": 4.094545164692262, "head_loss_ft": 0.5210822436036794}
+    },
+    {
+      "id": "e211-npsha",
+      "function": "npsh",
+      "inputs": {"atmospheric_head_ft": 33.9, "static_suction_head_ft": -3.0, "suction_friction_loss_ft": 2.0, "vapor_pressure_head_ft": 0.8, "npshr_ft": 12.0, "required_margin_ft": 3.0},
+      "expected": {"npsha_ft": 28.1, "margin_ft": 16.1, "status": "PASS"}
+    },
+    {
+      "id": "e211-surge-drawdown",
+      "function": "surge_drawdown",
+      "inputs": {"surface_area_sqft": 75.0, "drawdown_ft": 2.8813333333333335},
+      "expected": {"usable_volume_gallons": 1616.5403720000002}
+    }
+  ],
+  "system_cases": [
+    {
+      "id": "e211-system-filter-envelope",
+      "question": "Can a pump be selected from the clean-filter TDH point alone?",
+      "required_concepts": ["clean and dirty filter envelope", "pump/system curve intersection", "all operating modes", "manufacturer limits"]
+    },
+    {
+      "id": "e211-system-chemical-order",
+      "question": "Where should monitoring and chemical feed connect relative to filter and heater?",
+      "required_concepts": ["monitoring takeoff after filtration", "monitoring before heater", "chemical feed after heater", "chemical feed last", "manufacturer instructions"]
+    },
+    {
+      "id": "e211-system-suction",
+      "question": "Does an example suction layout prove current compliance?",
+      "required_concepts": ["no", "current adopted suction-entrapment authority", "operating modes", "multi-pump interactions", "AHJ"]
+    }
+  ]
+}

@@ -1,0 +1,823 @@
+# PHTA Builder's Manual — Appendix 2 GLOSSARY (aggregated, zero assumed knowledge)
+
+Every term from the printed Glossary (p.594–636 / PDF 596–638), transcribed faithfully and aggregated A–Z. Source: PHTA Builder's Manual, 5th Ed © 2025. Chemical formulas, synonyms ("Also …"), and cross-references ("See …") are preserved as printed. Per-page transcriptions with pool-builder notes and conversion checks live in `p595_*.md … p636_*.md`; misprints are logged in [[ERRATA]].
+
+> **Purpose (from p.594):** standardize the terms and definitions used in the Builder's Manual; adapted from the PHTA Service Tech Manual, Pool & Spa Operator (CPO) Handbook, PHTA ANSI-accredited Standards, and the PHTA Glossary.
+
+---
+
+## A
+- **ANSI, American National Standards Institute:** An organization that promotes and facilitates voluntary U.S. consensus standards and ensures their integrity (www.ansi.org).
+- **antivortex drain cover (antivortex plate or cover):** A plate or cover affixed to the main outlet of a pool or spa that prevents a vortex from forming as water passes through to the main outlet.
+- **APSP (The Association of Pool & Spa Professionals):** Formerly NSPI; the world's largest international trade association representing the swimming pool, spa, hot tub and recreational water industries (www.APSP.org).
+- **aquatic recreation facility:** A facility designed for free-form aquatic play and recreation (wave/surf pools, leisure rivers, sand bottom pools, vortex pools, activity pools, tube/body slides, interactive play attractions, etc.).
+- **ASME (The American Society of Mechanical Engineers):** A professional organization for the engineering/technology community; develops internationally recognized industrial and manufacturing codes/standards that enhance public safety.
+- **available chlorine:** A rating of a chemical's total chlorine content based on a comparison to elemental (gaseous) chlorine having 100% available chlorine.
+
+## B
+- **backboard:** Device for immobilizing a person with a suspected spinal-column injury.
+- **back pressure:** Resistance to flow, normally expressed in psi or kg/cm².
+- **backwash:** Cleansing the filter medium/elements by the reverse flow of water through the filter.
+- **backwash cycle:** The time required to backwash the filter medium/elements and remove debris in the filter vessel.
+- **backwash rate:** Rate of water flow through the filter medium per unit area during backwash. 1 gpm/ft² = 40.75 Lpm/m².
+- **bacteria:** Single-celled microorganisms, some of which cause infection or disease. See Recreational Water Illness.
+- **bactericide, biocide, germicide:** A chemical or material that kills bacteria.
+- **balance:** Pool/spa water that is neither scale-forming nor corrosive. See Saturation Index.
+- **ball valve:** A device that partially or totally obstructs flow using a ball-shaped diverter.
+- **barrier:** A means to limit, delay, or restrict access to a pool, spa or hot tub (ref. ANSI/APSP/ICC-8).
+- **base:** A chemical used to raise pH and/or total alkalinity.
+- **base demand:** Amount of alkaline material required to raise pH to a predetermined level (measured by a base-demand test).
+- **basic:** Having a pH above 7.0. Opposite of Acidic.
+- **bather:** Any person using a pool, spa or hot tub and adjoining deck for water sports, recreation, therapy or related activities. Also USER.
+- **bather load:** The number of persons in a pool or spa at any moment or during a stated period. Also SWIMMER LOAD.
+- **batter board:** One of two horizontal boards nailed to a post near a proposed excavation corner; cord attached to locate the exact corner.
+- **BCDMH (bromo chloro-dimethyl hydantoin):** Sanitizer products that generate available bromine; contain available bromine and available chlorine.
+- **beach entry:** Sloping entry from above the waterline at deck level to below the waterline (not sand-only). Also ZERO ENTRY.
+- **beginner's area:** Pool areas 3 ft (0.91 m) or less in water depth.
+- **bench (underwater):** See Seat.
+- **bentonite:** Highly absorptive/compressible clay, tamped to restrict seepage or slurried to keep earth from falling into an excavation.
+- **biguanide:** See Polyhexamethylene Biguanide.
+- **biofilm:** A community of microorganisms in a gelatinous matrix attached to surfaces; resists sanitizers/algicides. Also SLIME.
+- **bleach (NaOCl):** Sodium hypochlorite; a chlorine source of ~5–16% available chlorine. Also LIQUID CHLORINE.
+- **bleeder valve:** A device that vents air from a system.
+- **blister:** A raised surface area detached from a material's structural matrix.
+- **Bluestone (CuSO₄):** A blue inorganic salt, sometimes an algicide. Also COPPER SULFATE.
+- **body coat:** A layer of DE or similar on a filter element that acts as filtering media.
+- **body feed:** DE or similar continuously added during a filter run to maintain filter porosity.
+- **bond beam:** Extra structural strength/rigidity along the top edge of a pool wall.
+- **bond failure:** Failure of plaster/other surfaces to adhere to the subsurface; delamination.
+- **bonding, electrical:** Joining all metallic parts into an electrically conductive path so all metal has equal potential at all times.
+- **bonding lug:** An electrical connector for bond-wire connection.
+- **booster pump system:** A pump independent of the filtration/heating system; supports hydrotherapy jets, cleaners, gas chlorinators, or water features. See Jet Pump.
+- **bottom rail:** Lower portion of an aboveground pool frame; structural retainer for the wall.
+- **break in grade, break point:** Point where the pool-floor slope changes. See also Transition.
+- **breakpoint chlorination:** Adding enough chlorine to destroy combined inorganic chlorine (usually ≥10× the combined chlorine concentration).
+- **bridge rectifier:** A semiconductor device that converts AC to DC.
+- **bridging:** Body-coat build-up on DE elements until adjacent elements' coats touch.
+- **broadcast:** Applying chemicals by spreading them uniformly over the water surface.
+- **bromamines:** Bromine-ammonia compounds with sanitizing properties similar to hypobromous acid.
+- **bromide:** A salt containing a bromide (Br⁻) ion; becomes hypobromous acid when it reacts with oxidizers.
+- **brominator:** A device to add/deliver bromine disinfectant at a controlled rate.
+- **bromine (Br₂):** The element yielding hypobromous acid when added to water; a halogen.
+- **bromine feeder:** A device to add/deliver bromine sanitizer at a controlled rate.
+- **bromine generator:** See Electrolytic Chlorine/Bromine Generator.
+- **BTU (British thermal unit):** Unit defining heater capability. 1 BTU raises 1 lb of water 1 °F (⚠️ the printed "1 kg water by 1.22 °C" is a misprint; correct ≈ 0.252 °C — see [[ERRATA]]). See also Therm.
+- **buffer:** A chemical that resists pH change when dissolved in water; also a solution to calibrate a pH instrument.
+- **bullnose:** 1. A convex rounding of an object. 2. A brick/stone/coping with a rounded edge.
+- **burner:** The heater component where fossil-fuel combustion takes place.
+- **bypass valve:** A valve limiting/adjusting water through a device in a bypass loop, diverting flow to an alternate path.
+
+## C
+- **calcification:** Formation of calcium carbonate deposits on walls, pipes, filters, or heaters due to low solubility of calcium salts.
+- **calcium carbonate (CaCO₃):** Insoluble calcium compound; the major component of scale. Also SCALE.
+- **calcium chloride (CaCl₂):** A soluble white salt used to raise calcium hardness.
+- **calcium hardness:** Amount of calcium dissolved in water, expressed as calcium carbonate in ppm or mg/L.
+- **calcium hardness factor, CF, F(CH):** A number based on calcium hardness, used to calculate the Saturation Index.
+- **calcium hypochlorite, Ca(OCl)₂:** Solid white chlorine in granular/tablet form (65–75% available chlorine). Also CAL HYPO.
+- **cantilever:** A projecting beam supported only at one end.
+- **capacitor:** A device that stores charge or delays voltage phase to produce torque (pump motors: delays the AC sine wave; PCB filter caps: remove voltage ripple).
+- **capacity:** Maximum fluid a container can hold, usually in gallons/liters. 1 U.S. gallon = 3.79 L. See also Gallonage.
+- **carbon dioxide (CO₂):** Common air gas; can be used to lower pH.
+- **carcinogen:** A cancer-causing agent.
+- **cardiopulmonary resuscitation (CPR):** Lifesaving technique of chest compressions plus rescue breathing.
+- **cartridge:** A replaceable porous filter element that retains suspended particles.
+- **cartridge filter:** A filtering system using a replaceable porous element.
+- **catch pool:** A pool/section used as a terminus for waterslide flumes. See Splash Pool.
+- **caustic:** 1. Sodium hydroxide/lye; an extremely high-pH alkalizer. 2. Generally, high pH.
+- **caustic soda (NaOH):** A highly alkaline substance. Also CAUSTIC SODIUM HYDROXIDE, LYE.
+- **Caution:** See Signal Word.
+- **cavitation:** Formation of partial vacuums when pump capacity exceeds water-replacement supply.
+- **cellulose fiber:** An organic dry-powder filter aid for cartridge and sand filters.
+- **Celsius:** International temperature scale based on water's freezing/boiling points (0–100 °C). Also CENTIGRADE.
+- **cement:** A powdered substance of lime and clay, mixed with water and aggregate to make concrete.
+- **centrifugal force:** The outward force exhibited by circular motion.
+- **centrifugal pump:** A pump that circulates water via a shaft-mounted impeller powered by a motor/engine; centrifugal force of the spinning impeller creates flow.
+- **CF:** See Calcium Hardness Factor.
+- **CFM, cubic feet per minute (of air):** 1 ft³/min ≈ 0.03 m³/min.
+- **CFU (colony forming units):** Concentration of microorganisms per unit volume, often CFU per mL.
+- **channelization:** Filter sand permeated by tubes/channels of calcified/oily material, letting water pass without filtration.
+- **check valve:** A valve allowing flow in one direction and obstructing the opposite.
+- **chelating agent, sequestering agent:** A chemical that combines with metals to keep them in solution and prevent staining.
+- **chemical feeder:** A floating or mechanical device for adding a chemical to the water.
+- **chemical feeder output rate:** Chemical/active ingredient delivered per unit time (e.g., lb chlorine/hr). 1 lb/hr ≈ 0.45 kg/hr.
+- **children's pool/ride:** A pool/ride/slide at a theme park for small children.
+- **chine:** The stave portion of a hot tub below the bottom of the croze.
+- **chine joist:** A brace supporting a hot tub floor.
+- **chloramines:** Compounds formed when free chlorine combines with nitrogen-containing compounds; cause irritation/odor and have low sanitizing capability. Also COMBINED CHLORINE.
+- **chlorinated Isocyanurates (ISOs):** Sanitizers that self-stabilize by releasing free available chlorine and cyanuric acid as they dissolve.
+- **chlorinator:** A device to add/deliver chlorine sanitizer at a controllable rate.
+- **chlorine (Cl₂):** A halogen. See Cal Hypo, Sodium Dichlor, Isocyanurates, Sodium Hypochlorite, Trichlor.
+- **chlorine demand:** Chlorine consumed by readily oxidizable impurities in the water.
+- **chlorine gas (Cl₂):** Gaseous chlorine (100% available chlorine) used to sanitize.
+- **chlorine generator:** See Electrolytic Chlorine/Bromine Generator.
+- **chlorine neutralizer:** A chemical (e.g., sodium thiosulfate) to reduce chlorine residuals.
+- **chlorine residual:** See Residual.
+- **circuit:** The complete path of an electric current.
+- **circuit board, printed circuit board, PCB:** A platform for mounting components that make/break/redirect current or voltage.
+- **circuit breaker:** A safety device protecting from excess current; a latching differential switch that trips on over-temperature and must be manually reset.
+- **circuit protection device:** Protects people/circuits/devices from overload or current leakage to ground (breakers, fuses, GFCIs).
+- **circulation equipment:** The components of a circulation system.
+- **circulation pump:** A small fractional-hp, low-wattage pump that runs all day for filtration and heating. Also CIRC PUMP.
+- **circulation system:** Coordinated system for water temperature, clarity, and chemical balance — pumps, strainers, filters, valves, gauges, meters, heaters, skimmers, inlet/outlet fittings, chemical feeders.
+- **clarifier:** A chemical that combines fine suspended solids into filterable clusters. See Flocculant.
+- **clarity:** Degree of water transparency.
+- **cleat:** See Kicker.
+- **closed circuit:** An electrical circuit where all switches are closed so current can flow and return to the source. Also CONTINUOUS CIRCUIT.
+- **coil voltage:** Voltage required to activate a relay/contactor/solenoid; may be AC or DC.
+- **coliform bacteria:** Bacteria from the intestines/feces of warm-blooded animals; indicate possible disease-causing bacteria.
+- **collector, solar:** An assembly to collect solar energy for heating (rooftop, floating, etc.).
+- **combination circuit:** A circuit with series and parallel components.
+- **combination switching device:** A device activated by a small load device (magnetic coil or motor).
+- **combined chlorine (CC):** See Chloramines. Also COMBINED AVAILABLE CHLORINE.
+- **commercial/public pool:** Any non-residential pool for swimming/bathing operated by an owner/lessee/etc., fee or not (ref. ANSI/APSP/ICC-1). Classified:
+  - **Class A, competition pool:** For accredited competitive aquatic events (FINA, USA Swimming/Diving, NCAA, NFSHSA); not limited to competition.
+  - **Class B, public pool:** For public recreational use.
+  - **Class C, semi-public pool:** For lodgings (hotels, motels, apartments, condos).
+  - **Class D, other pools:** Medical/therapy/exercise/lap/recreational and special purposes (wave, activity, splasher, kiddie, play).
+  - **Class D-1, wave action pool** · **D-2, activity pool** · **D-3, catch pool** · **D-4, leisure river** · **D-5, vortex pool** · **D-6, sand bottom pool** · **D-7, interactive play attractions** · **D-8, amusement park attractions** · **D-9, natural bodies of water** (design/construction outside ANSI/APSP scope).
+  - **Class E:** Instruction/play/therapy pools above 86 °F/30 °C.
+  - **Types VI–IX:** Public pools suitable for diving equipment by type. **Type N:** Non-diving public pool.
+- **competitive diving equipment:** Diving boards and adjustable fulcrum-setting stands for competitive diving.
+- **composite thermoplastic:** A multi-layered polymer molded by heat.
+- **conditioner, stabilizer:** A chemical (cyanuric acid) that helps prevent chlorine loss from UV. See Cyanuric Acid.
+- **conductor:** A low-resistance material that readily allows electron flow (copper, aluminum, brass, gold; water is a good conductor).
+- **conductive pathway:** A complete electrical circuit from source to load and back.
+- **conduit:** Channel or pipe protecting electric cables/conductors.
+- **contact rating:** Current/voltage a switch can safely make or break (e.g., 30 A at 277 VAC).
+- **contactor:** A magnetically activated switching device to open/close a circuit frequently.
+- **continuity:** The unbroken path of a circuit.
+- **continuity test:** Test to determine whether a circuit is open or closed.
+- **control:** The assembly for sequence of operation, timing, and monitoring of pool/spa equipment.
+- **coping:** The cap on the wall providing a finishing edge; formed, cast, precast, brick, stone, or prefab metal/plastic; may secure a vinyl liner.
+- **copper sulfate (CuSO₄):** A blue inorganic salt, sometimes an algicide. Also BLUESTONE.
+- **corona discharge:** Producing ozone using high-voltage electrical current.
+- **corrosive:** Wearing away gradually, usually by chemical action.
+- **cove:** The radius joining the floor and wall of a pool/spa.
+- **cover:** Something that covers/protects/shelters a pool, spa, or hot tub. Types:
+  - **safety cover:** A barrier (ASTM F1346) that reduces drowning risk of children under five by inhibiting access and removing hazardous surface water (power or manual).
+  - **solar cover:** Increases water temperature by solar activity and reduces evaporation/heat loss.
+  - **thermal cover:** An insulating cover to prevent evaporation/heat loss.
+  - **winter cover:** A perimeter-secured debris barrier for a closed pool/spa.
+- **craze:** See Surface Checks.
+- **cross connection:** An unprotected connection between domestic water and pool/non-potable water that could contaminate the domestic system.
+- **cross-over deterrent:** A feature deterring crossing over a barrier (e.g., pointed picket fence).
+- **croze:** Joint where bottom planks fit into the staves of a wood hot tub.
+- **CSA:** The Canadian Standards Association; develops safety/health/environmental/trade standards (www.csa.ca).
+- **cuddle cove:** See Swimout.
+- **current:** The flow of electrons in an electric circuit.
+- **cut-off head:** See Shut-off Head.
+- **cyanuric acid (CYA):** A chemical that helps prevent chlorine loss from UV. Also CONDITIONER, ISOCYANURIC ACID, STABILIZER, TRIAZINETRIONE.
+- **cycle (electrical):** A single complete AC flow, source→load→back, measured in hertz.
+- **cycle (timer):** A set time period for filtration, heating, ozonation, or purge cleaning.
+
+## D
+- **Danger:** See Signal Word.
+- **DC:** See Direct Current.
+- **dead load:** Weight of all permanent structural/nonstructural building components.
+- **deck:** Area adjacent/attached to a pool or spa for sitting/standing/walking (concrete, wood, masonry). See Perimeter Deck.
+- **deck dive:** A dive from the deck into 5 ft (1.52 m) or more of water.
+- **dedicated circuit:** An AC circuit wired directly to the service with no other appliance; NEC limits draw to ≤80% of rated current, so a pool/spa/hot tub cannot share service.
+- **deep area:** Water depth exceeding 5 ft (1.52 m).
+- **defoamer:** A silicone-based substance that dissipates surface foam.
+- **degreaser:** A chemical to remove grease/oil/organics from filter vessels/media.
+- **design rate of flow:** The engineer-specified flow rate of a circulation system or component.
+- **diaphragm pump, mud sucker:** A flexible-diaphragm pump to remove water/silt/mud/small stones from an excavation.
+- **diatomaceous earth (DE):** White powder filter medium of microscopic diatom skeletons.
+- **diatomaceous earth filter:** A filter using a DE coating over a porous fabric.
+- **diatomite filter element:** A grid/element coated with fabric that traps diatomite on its surface.
+- **dichlor:** See Sodium Dichlor.
+- **diethylphenylene diamine (DPD):** A testing reagent measuring bromine or free/total chlorine (pale pink → dark red).
+- **diffuser:** A pump component that reduces velocity and increases static pressure.
+- **digital display:** LED/LCD display of pool/spa condition or control operation.
+- **digital multimeter:** An electrical test meter with LED/LCD display.
+- **diode:** A semiconductor allowing current one way above a voltage level and the other way below.
+- **direct current (DC):** Voltage with distinct + and − poles; electrons flow one direction (− to +).
+- **discharge head:** Resistance (friction and/or elevation) on the discharge side of the pump back to the pool/spa.
+- **disinfectant:** Agent reducing pathogenic bacteria by 99.999% in 5–10 s; not all viruses/spores; stronger than a sanitizer.
+- **dive:** A free-fall entry from a planned acrobatic maneuver into a designated diving area.
+- **diverter valve:** Valve redirecting water/air to different inlets. See Valve.
+- **diving area:** Pool area designed for diving.
+- **diving board:** A flexible board secured at one end for diving.
+- **diving platform:** A stationary platform for diving.
+- **diving stand:** A support for a springboard/diving board.
+- **door interlock:** A magnetic interlock cutting power if the equipment-bay door opens (reed switch/microswitch).
+- **double pole:** A device with two inputs; a switch type.
+- **double throw:** A device with two possible outputs per input; a switch type.
+- **draft hood:** Heater venting part that prevents downdraft.
+- **drain:** A means to remove water from a pool/spa.
+- **dry acid (NaHSO₄):** See Sodium Bisulfate.
+- **dry niche light:** See Underwater Light.
+- **dual voltage:** Operable on either of two source voltages (e.g., 120 V/240 V) when properly wired.
+- **dynamic head:** Sum of total resistance (friction + elevation) through the entire circulation system that the pump must overcome.
+
+## E
+- **edge guard:** Shield covering sharp edges in aboveground pools.
+- **effective filter area:** Total surface area through which the designed flow rate is maintained during filtration.
+  - **cartridge type:** Cartridge fabric area exposed to direct flow (excludes ends, seals, supports).
+  - **DE type:** Effective porous-septum area less any septum support >¼ in (6.35 mm) contacting it.
+  - **permanent medium type:** Filter surface perpendicular to flow.
+  - **sand filtration type:** Top surface area of the medium. 1 in² = 6.45 cm²; 1 ft² = 0.09 m².
+- **effluent:** Outflow of water from a filter, pump, or pool.
+- **egress:** Means of exit.
+- **electric immersion heater:** A heater immersed in the water stream, heating via a resistive element.
+- **electrical induction:** Producing electrical/magnetic properties in a nearby object without contact.
+- **electrolysis:** Current flow through a material causing chemical change (e.g., corroding metal).
+- **electrolytic chlorinator:** See Electrolytic Chlorine/Bromine Generator.
+- **electrolytic chlorine/bromine generator:** An electrolytic device generating free chlorine or total bromine from chloride/bromide salts.
+- **electromagnetism:** Interactions of electrical charges/currents with magnetic fields.
+- **electromechanical (EM) control:** Control performing switch functions via a separately wired, manually/pneumatically controlled device.
+- **electromotive force (EMF):** The force moving electrons in a circuit. Also VOLTAGE.
+- **electron:** A minute, negatively charged particle in an atom.
+- **electronic (EE) control:** Control performing functions via PCB switching devices; input via a topside control.
+- **entry pool:** Pool at a theme-park slide/tube-ride entrance.
+- **enzyme:** A nontoxic, biodegradable protein that digests body oils/organics, reducing sanitizer demand and scum line.
+- **EPA (U.S. Environmental Protection Agency):** Federal agency protecting human health and the environment.
+- **EPA-registered product:** A product meeting EPA efficacy/safety/labeling standards; required for anything claiming to kill/control bacteria, algae, etc.
+- **equalizer line:** 1. A line below the surface to the skimmer body preventing air draw into the pump. 2. A pipe equalizing water levels between two pools/spas.
+- **equipment area:** Area housing recirculation/disinfecting equipment.
+- **equivalent pipe length:** Friction loss of fittings/valves expressed as the length of pipe causing the same loss.
+- **erosion:** 1. Destroying/dissolving by slow disintegration. 2. In an erosion feeder, how water dissolves the fed chemical.
+- **erosion feeder:** Dispenses sanitizer by flowing water past tablets/briquettes/pellets. See also Floating Dispenser.
+- **error codes:** Digital indications of a failure and likely source (lights/icons/alphanumerics), manufacturer-specific.
+- **etching:** Surface corrosion; pitting/eating away (e.g., of plaster).
+- **ETL (Intertek ETL Semko):** Company testing/inspecting/certifying products.
+- **evaporation:** Conversion of liquid molecules into vapor.
+- **exercise bar:** A wall-mounted handhold rail for exercising.
+- **expansive soil:** Clay soil that absorbs moisture and swells, risking structural damage.
+- **external bond:** Wiring connecting all equipment to a common electrical point tied to a common ground.
+
+## F
+- **faceplate:** Front-end section of a pump's wet end.
+- **fault current:** Current flow to ground, or a short circuit; may be large and hazardous.
+- **fecal streptococci:** Microorganisms (e.g., *S. faecalis*, *S. faecium*) indicating contamination; ingestion can cause illness.
+- **feet of head:** Resistance expressed as the height of a water column causing the same resistance (100 ft head = 43 psi). TDH is the sum of all resistances. 1 lb/in² = 6.89 kPa = 70.3 g/cm²; 100 ft head = 296.47 kPa = 3.02 kg/cm².
+- **ferric iron (Fe⁺³, Iron III):** Generally insoluble; precipitates as rust.
+- **ferrous iron (Fe⁺², Iron II):** Soluble groundwater mineral, imparts green color; oxidizes to Iron III.
+- **fiberglass:** Fine-spun glass filaments (rope/mat) with polyester resins to form pools, spas, equipment.
+- **fiber-optic:** Thin glass/plastic fibers transmitting light by internal reflection.
+- **filter:** A vessel removing undissolved particles by circulating water through a porous medium/element; suction type (skim filter) or pressure type.
+  - **cartridge filter** · **diatomaceous earth filter** · **permanent medium filter (sand)** (see individual entries).
+- **filter agitation:** Movement to dislodge filter aid and dirt from the element.
+- **filter aid:** Powder (DE, volcanic ash, perlite) coating a septum-type or sand filter.
+- **filter cartridge:** A fibrous filtering element.
+- **filter cycle:** 1. A programmed filtration period. 2. Operating time between cleaning/backwash.
+- **filter element:** Device entrapping solids and conducting water to a manifold/header; a septum + support, or a cartridge.
+- **filter medium:** Finely graded material (sand, DE, polyester, anthracite) removing solids.
+- **filter sand:** Hard silica-like material, carbonate-free, used as sand-filter medium.
+- **filtration:** Removing undissolved particles by recirculating through a porous medium/element.
+- **filtration flow:** Design flow rate (gpm/gph/Lpm/Lph) through the filter with a clean medium. 1 gpm = 3.79 Lpm; 1 gph = 3.79 Lph.
+- **filtration rate:** Flow through a given filter area over time (gpm/ft² or Lpm/m²). 1 gpm/ft² = 40.75 Lpm/m². Also FILTRATION FLOW RATE.
+- **firebox:** Heater chamber where combustion takes place.
+- **firebrick:** A refractory brick sustaining high temperatures.
+- **fireman's switch:** Time-clock mechanism turning the heater off to cool before the pump shuts off.
+- **float valve:** A valve controlled by fluid level.
+- **floating dispenser:** A free-floating device sanitizing via controlled chlorine/bromine release. FLOATER. See Erosion Feeder.
+- **flocculant, floc:** A chemical combining fine solids into large clusters that settle.
+- **floor:** Interior bottom surface of a pool/spa/hot tub.
+- **flow:** The rate of water movement, in gallons or liters per minute. 1 gpm = 3.79 Lpm.
+- **flow balance valve:** Regulates flow from skimmers/drains/other outlets.
+- **flow meter:** Measures the rate of flow of water/liquid through piping.
+- **flow rate:** Volume flowing past a point per time (gpm/gph or Lpm/Lph). 1 gpm = 3.79 Lpm; 1 gph = 3.79 Lph.
+- **flow rider:** Waterpark pool using wave-sheet technology for body boarding/surfing.
+- **flow switch:** Safety device preventing heater firing without adequate flow.
+- **flume:** A trough/tubular water-slide structure directing path and descent rate.
+- **flume slide:** Deep-channel slides with curves and high flow (family raft, inner-tube, body, speed slides).
+- **fly ash:** 1. Noncombustible furnace refuse in the gas stream. 2. A concrete-mix product. 3. Admixture.
+- **frame:** Structure defining/supporting the outline of an aboveground pool wall.
+- **free available chlorine (FAC):** The portion of total chlorine available as a sanitizer.
+- **freeboard:** (Filter) Clear vertical distance between the top of the medium and the lowest upper-distribution outlet. (Vanishing edge) Vertical distance between the highest water level and the top of the catch-basin walls (prevents overtaxing during use/wind/rain).
+- **freeze sensor:** A control detecting ambient/water temperature and running equipment until freeze threat passes.
+- **freeze-thaw cycle:** Seasonal temperature changes stressing a surface.
+- **friction head:** Head (resistance to flow) specifically from friction/drag.
+- **friction loss:** Resistance to water flow; every component (filter, heater, feeders, valves, pipe, fittings) creates it.
+- **friction water:** Resistance created by liquid passing the inner surface of pipe/fittings.
+- **fuse:** A device protecting circuits from overload. See also Circuit Protection Device.
+- **fusible link (gas heater):** A thermal cut-off that melts if temperature limits are exceeded.
+
+## G
+- **gallonage:** Maximum fluid a container holds, in gallons. 1 U.S. gallon = 3.79 L. See also Capacity.
+- **gallons per minute (gpm):** Flow rate expressed in gallons. See GPM.
+- **galvanic action:** Creation of current by electrochemical action of dissimilar metals in a liquid.
+- **galvanic corrosion:** Metal deterioration from current produced by dissimilar metals.
+- **gate valve:** A valve obstructing flow with an internal "gate" that moves in/out.
+- **gelcoat:** A colored polyester-resin liquid hardening to a smooth durable finish over a mold.
+- **GFCI, ground-fault circuit interrupter:** Safety device de-energizing a circuit instantly if current to ground exceeds 0.005 A (5 mA). Also RESIDUAL CURRENT DEVICE (RCD).
+- **gpd:** Gallons per day. 1 U.S. gal/day = 3.79 L/day. *(Printed "gph" — see [[ERRATA]].)*
+- **gph:** Gallons per hour. 1 gal/hr = 3.79 L/hr.
+- **gpm:** Gallons per minute. 1 U.S. gpm = 3.79 Lpm.
+- **grab bar/rail:** Rail used to enter/leave a pool or spa.
+- **groover:** See Jointer.
+- **ground:** Connection at 0 volts representing earth potential; a safety path for escaped electricity, not meant to carry current.
+- **ground clearance:** Distance between the ground and the bottom of a fence; small enough to prevent entrapment/entry.
+- **ground wire (equipment grounding conductor):** Safety conductor attached to the equipment frame (green insulation) preventing injury from leaked current.
+- **grounded circuit:** When an energized wire touches the grounded metal structure of equipment. Also IMPROPER GROUND CONDITION.
+- **grounding:** Providing a conducting path to earth/ground.
+- **grounding lug:** An electrical connector for grounding/bonding wire.
+- **gunite:** Pneumatically applied (sprayed) concrete — a dry mix of cement/aggregate/sand with water added at the nozzle. See also Shotcrete.
+- **gutter:** Overflow trough in a pool's perimeter wall; part of circulation or flows to waste.
+
+## H
+- **hair and lint strainer:** A device on/before a pump trapping lint/hair/debris that could damage the pump.
+- **hair/lint pot:** A strainer body containing a basket in the circulation system. See Strainer Basket.
+- **halogen:** The element family (fluorine, chlorine, bromine, iodine); chlorine/bromine are common sanitizers/oxidizers.
+- **handhold/handrail:** A gripping support for resting/steadying, at exits or steps.
+- **hardness:** Amount of calcium and magnesium dissolved in water, expressed as ppm of equivalent calcium carbonate.
+- **Hartford loop:** A plumbing configuration preventing water siphoning toward electrical equipment, blowers, or ozonators.
+- **hazard:** A condition with potential to cause injury or death.
+- **head:** Amount of pressure/resistance in a hydraulic system, in feet. 100 ft head = 296.47 kPa = 3.02 kg/cm².
+- **head loss (resistance head):** 1. Total pressure loss across the whole circulation system. 2. The reduction in flow as head increases.
+- **header:** A heater manifold directing water into/out of the heat exchanger.
+- **heater:** Fossil-fueled, electric, or solar device heating pool/spa water.
+  - **direct electric** · **fossil-fueled** · **heat pump** · **solar**; also categorized as **direct** (heats water tubes) vs **indirect** (steam/hot water through an exchanger).
+- **heat exchanger:** Coils/tubes/plates transferring heat between fluids without intermixing.
+- **heat loss:** Natural water-temperature drop as heat transfers to surrounding air.
+- **heat pump:** A reverse-operated refrigeration compressor taking heat from air/water/ground and discharging it to the pool/spa.
+- **heat recovery system:** Transfers pump-motor energy to the water as primary or supplemental heat.
+- **heat sink:** A device that absorbs and dissipates heat.
+- **hertz (Hz):** Frequency of AC. 60 cycles/s = 60 Hz.
+- **High Limit sensor:** Electronic-control device sensing high water/heater temperature, triggering error displays/shutdown.
+- **High Limit switch:** EM temperature switch shutting off a heater above a preset limit; some manually reset.
+- **high permeability element:** Interlocked non-woven filter material removing suspended solids.
+- **hoop:** 1. A circular constraint bonding hot-tub staves. 2. A device securing filter sections.
+- **hoop connector:** A tightening/connection device.
+- **horsepower (hp):** Motor performance rating from supplied voltage and developed current. 1 hp = 33,000 ft-lb/min = 42.41 BTU/min = 745.7 W.
+- **hose bib:** A valve with a threaded hose connection.
+- **hot:** The supply side of voltage applied to a load. Also L1, L2, line.
+- **hot side (load side):** Output side of a circuit where power performs work.
+- **hot tub:** A manufactured/prefab vessel with self-contained equipment circulating, filtering, and heating treated water.
+  - **self-contained hot tub/spa:** A cabinet housing controls, pump, heater, filter (acrylic shell); movable/reinstallable; permanently wired or cord connected. Also PORTABLE HOT TUB/SPA.
+- **hydraulics:** The science of water in motion — its movement through the circulation system, including friction and turbulence.
+- **hydrochloric acid (HCl):** A byproduct of chlorine addition; a strong acid for pH control/cleaning; muriatic acid when diluted.
+- **hydrogen peroxide (H₂O₂):** An oxidizer that neutralizes halogen sanitizer in water.
+- **hydrojet:** A fitting blending air and water into a high-velocity turbulent stream. Also HYDROTHERAPY JET, JET.
+- **hydrostatic pressure:** Pressure from water depth (e.g., groundwater pushing up on a shell).
+- **hydrostatic relief valve:** A bottom fitting relieving upward groundwater pressure by admitting water into the pool/spa.
+- **hypobromous acid (HOBr):** A sanitizing/algicidal compound.
+- **hypochlorinator:** A feeder delivering liquid chlorine chemicals at a controlled rate. See Chlorinator.
+- **hypochlorite:** A family (calcium/lithium/sodium hypochlorite) used as a chlorine carrier.
+- **hypochlorite ion (OCl⁻):** The anion from ionization of hypochlorous acid.
+- **hypochlorous acid (HOCl):** The most powerful chlorine-based sanitizer; formed when any chlorinating product dissolves.
+
+## I
+- **IC:** See Integrated Circuit.
+- **impeller:** The rotating part of a centrifugal pump that creates flow.
+- **induction:** 1. Relationship between a changing magnetic field and the created electric field. 2. Voltage produced across a conductor in a changing magnetic field.
+- **induction motor:** An AC motor producing torque via the reaction between a stator's varying field and current induced in the rotor.
+- **inductive load:** A load based on magnetic fields from coil/winding current (motors, transformers); produces counter voltage opposing current.
+- **inertia:** Matter's tendency to persist in rest/uniform motion until acted upon.
+- **influent:** Water entering a filter or device.
+- **ingress:** Means of entry.
+- **inlet fitting:** A pipe admitting water into a pool/spa/hot tub.
+- **insulator:** A high-resistance non-conductor (rubber, plastic, wood, glass).
+- **integrated circuit, IC, chip:** Several components combined on a single semiconductor.
+- **interlock system:** See Door Interlock.
+- **intermediate pool:** A quiescent section between entry and landing pools in a series-pool attraction.
+- **intermittent ignition device:** An electrical spark igniter for a gas heater.
+- **iodine (I₂):** A biocidal element (grayish-black granule) or part of a compound.
+- **ionization:** 1. Separation of a compound into cations/anions. 2. Copper/silver-ion process inhibiting bacteria/algae.
+- **ionizer:** A device electrochemically generating silver/copper ions from metal anodes.
+- **iron:** See Ferric Iron or Ferrous Iron.
+- **isocyanurates (ISOs):** Self-stabilizing sanitizers releasing free chlorine and cyanuric acid. See Chlorinated Isocyanurates.
+
+## J
+- **jet:** See Hydrojet.
+- **jet flow:** Flow through hydrotherapy jets, in gpm.
+- **jet pump:** A pump supporting hydrotherapy jets or water features.
+- **jointer:** 1. Tool to make/simulate joints in concrete flatwork. 2. Tool to smooth coping/brick joints. Also GROOVER.
+- **joist:** See Chine Joist.
+- **jump board:** A prefab diving board with a coil/leaf spring activated by jumping.
+- **jumping jet:** A fountain device fluctuating a water stream by blowing another stream/air through it.
+
+## K
+- **kicker:** A wood block on formwork taking thrust from other formwork; prevents spreading during concrete placement.
+- **kilohm (kΩ):** 1000 ohms.
+- **kilovolt (kV):** 1000 volts.
+- **kilowatt:** 1000 watts. = 56.89 BTU/min = 1.341 hp.
+- **kilowatt hour:** Energy expended by 1 kW in 1 hour. 1 kWh = 3413 BTU = 3.6 million joules.
+- **Knife edge:** See Lautner Edge.
+
+## L
+- **ladder:** An ingress/egress structure of two side pieces joined by treads (ref. ANSI/APSP/ICC-4a):
+  - **"A-Frame" ladder** · **double access ladder (Type A)** · **limited access ladder (Type B)** · **staircase ladder (Type C)** · **"in-pool" staircase ladder (Type E)** (see per-page entry, p.614).
+- **landing pool:** Waterpark pool at a flume's end to receive the rider.
+- **Langelier Saturation Index:** A calculation indicating corrosive/scale-forming tendency. SI = pH + F(T) + F(TA) + F(CH) − 12.1. See also Saturation Index.
+- **Lap Splice (see also Rebar Splice):** Joining two rebars by overlapping so forces transfer through the concrete bond; splice length depends on bar diameter, stress type, and concrete strength.
+- **latching switch:** An on/off switch whose contacts remain until acted on again.
+- **Lautner Edge:** "Knife edge" — a Zero-Edge variant where the pool wall is hidden, blending with the deck.
+- **LCD (liquid crystal display):** A flat-panel display using liquid crystal between polarizing layers.
+- **LED (light emitting diode):** A low-voltage semiconductor emitting light when current passes; indicators, mood lighting, panels.
+- **leaching:** Extracting a soluble substance (e.g., tannic acid from redwood/cedar; minerals from plaster).
+- **lifeguard:** A qualified person responsible for pool supervision/lifesaving.
+- **lifeline:** An anchored rescue line.
+- **line level:** A small spirit level suspended from a string-line.
+- **line voltage:** Power delivered to homes/businesses via powerlines.
+- **liner:** See Vinyl Liner.
+- **liquid acid (HCl):** Chemical to lower pH/total alkalinity, usually muriatic acid.
+- **liquid chlorine:** See Sodium Hypochlorite.
+- **liquid propane gas:** Liquid propane, a heavy petroleum hydrocarbon.
+- **lithium hypochlorite (LiOCl):** White solid sanitizer/oxidizer, pH ≈ 9, ~35% available chlorine.
+- **load:** The equipment doing work; loads drop voltage and produce current (heat, light, motion).
+- **load side:** Output side of a switching device.
+- **local disconnect:** An accessible device (besides the panel breaker) to shut off power. Also QUICK DISCONNECT.
+- **logic:** Timing of events to operate pool/spa devices. See Sequencing Logic, Switch Logic.
+- **logic voltage, control voltage:** Voltage a control/board uses to activate switching functions; isolated from relay/load voltage.
+- **lower distribution system:** A bottom device in a permanent-medium filter collecting/distributing water. Also UNDERDRAIN.
+
+## M
+- **magnesium hardness:** Magnesium dissolved in water, in ppm/mg/L as calcium carbonate.
+- **main drain:** A bottom outlet conducting water to the recirculating pump. Also SUCTION OUTLET.
+- **make-up water:** Water to fill/refill a pool/spa/hot tub. Also SOURCE WATER.
+- **manifold (heater):** Mounts a heater element fully immersed in flow; may mount safety devices/sensors.
+- **manifold (plumbing):** A pipe with several openings for multiple connections.
+- **manometer:** An instrument measuring vacuum or pressure differential.
+- **manufactured diving equipment:** Diving boards, jump boards, springboards, starting platforms (not decorative rocks/elevated bond beams).
+- **Marcite®:** Registered trademark of Paddock of California, Inc. See Plaster.
+- **maximum user load:** Maximum people allowed in a pool/spa at one time.
+- **mechanical seal:** A device preventing water passage at the centrifugal-pump motor shaft.
+- **medical facility pool:** Special-purpose pool used by a medical institution.
+- **meniscus:** Curve in water level from surface tension; read the lower part for accuracy.
+- **mesh restraining barrier/fence:** A fabric/post/hardware barrier around a pool.
+- **methyl ethyl ketone (MEK):** A solvent for repairing plastic scratches and cleaning PVC before gluing.
+- **micron:** One millionth of a meter; describes filter particle-trapping size.
+- **microorganism:** Microscopic life (bacteria, protozoa, algae).
+- **microprocessor:** A PCB-mounted IC monitoring/controlling pool/spa operations. Also MICROCONTROLLER.
+- **millivolt (mV):** 0.001 volt.
+- **millivolt ignition (flame):** Continuous-pilot heat generating energy to open the main gas valve.
+- **mineral purifier:** Supplies copper/silver/zinc ions as supplemental treatment (copper = algicide; silver/zinc = bactericide).
+- **moisture conditioning:** Adjusting clay-soil moisture to an optimal level to stabilize before construction/compaction.
+- **Moisture Barrier:** A material resisting water passage through construction components.
+- **moment:** 1. A point where load/stress causes bending. 2. Rotation force.
+- **momentary switch:** A switch whose contacts do not latch.
+- **mother board:** See Circuit Board.
+- **mottling:** 1. Cloud-like plaster coloration with no pattern. 2. Variegated blotches/streaks of color.
+- **motor:** Converts electrical to mechanical energy; windings create a field spinning the rotor/shaft to drive an impeller.
+- **mud sucker:** See Diaphragm Pump.
+- **multimeter:** Combines voltmeter, ohmmeter, and ammeter.
+- **multiple function filter:** CONTROL VALVE. See Multiport Valve.
+- **multiport valve:** Multidirectional control of water passage through a system.
+- **muriatic acid (HCl):** 1. Commercial name for hydrochloric acid. 2. HCl diluted to 31.45% acid to water.
+
+## N
+- **natural gas:** Gaseous hydrocarbons (chiefly methane) occurring underground.
+- **NEC (National Electrical Code):** The recognized authority on safe electrical installation (US, Mexico, Puerto Rico); registered trademark of NFPA.
+- **NEMA (National Electrical Manufacturers Association):** U.S. trade association of electrical-equipment manufacturers.
+- **negative edge:** See Vanishing Edge.
+- **neutral side:** The circuit side where current returns from load to source.
+- **nitrogen (N₂):** Present in ammonia/sweat/urine/fertilizers; reacts with chlorine → chloramines, or bromine → bromamines.
+- **Non-contact rebar splice:** Joining two rebars not physically touching; forces transfer through surrounding concrete.
+- **non-swimming area:** A pool portion where depth/ledges/irregularities prevent normal swimming.
+- **nontoxic:** Having no adverse physiological effect on organisms.
+- **normally closed (N.C.):** Terminal connected to common before activation.
+- **normally open (N.O.):** Terminal connected to common after activation.
+- **NSF International (National Sanitation Foundation):** Nonprofit for public-health/environmental standards, research, testing (www.nsf.org).
+- **NSPF (National Swimming Pool Foundation):** Nonprofit for aquatic-safety research/education (www.nspf.org).
+- **NSPI (National Spa & Pool Institute):** See APSP.
+
+## O
+- **OEM:** Original equipment manufacturer, or brand name.
+- **ohm (Ω):** Unit of resistance to electron flow.
+- **Ohm's Law:** Relationship of voltage, current, resistance: current = voltage ÷ resistance (I = E ÷ R); volts = amps × ohms; amps = volts ÷ ohms; ohms = volts ÷ amps.
+- **ohmmeter:** Measures resistance to current. See Multimeter.
+- **open circuit:** A circuit where a switch/load is open or the path is broken; current cannot flow.
+- **open impeller:** An impeller with vanes covered on the back but exposed on the front, allowing adjustment.
+- **organic matter:** Carbon-based substances from living organisms (perspiration, urine, saliva, oil, cosmetics, dead skin).
+- **organisms:** Plant/animal life, usually algae or bacteria-like growth.
+- **orifice:** A calibrated opening through which water/air/gas flows.
+- **orifice plate:** A sharp-edged disk creating a pressure differential to measure flow/operate feeders.
+- **ORP:** See Oxidation-Reduction Potential.
+- **Orthotolidine (OTO):** A colorless reagent turning yellow-orange with chlorine/bromine; a suspected carcinogen.
+- **outdoor stack:** Equipment for outdoor heaters in extreme constant winds.
+- **outlet:** An aperture/fitting through which water flows from a pool/spa/hot tub.
+- **overflow gutter:** Perimeter gutter skimming the surface and carrying off/returning water.
+- **overflow system:** Removal of surface water via overflows and collection systems.
+- **overloading:** Too much current forced through a conductor unable to carry it.
+- **oxidation-reduction potential (ORP):** Millivolt measure of oxidizer effectiveness in water.
+- **oxidizer:** A product destroying organic/inorganic contaminants.
+- **ozonator:** A device using electricity and oxygen to generate ozone.
+- **ozone (O₃):** A three-oxygen molecule for oxidation; regenerates bromine and acts as a supplemental sanitizer with a residual sanitizer.
+- **ozone contact concentration:** Ozone dissolved in the water.
+- **ozone generator:** Produces ozone via corona discharge or UV.
+- **ozone, low output generating equipment (ozonator):** Produces ozone in air <500 ppm; usually a UV generator.
+
+## P
+- **panel (panelboard):** 1. Part of household electrical service (pool is often a branch). 2. Part of a pool/spa control system.
+- **parallel circuit:** Current flows along more than one conductor simultaneously.
+- **parts per million (ppm):** Parts by weight per million parts of water; essentially identical to mg/L.
+- **pass through:** Openings between vertical fence pickets.
+- **PCB, printed circuit board:** See Circuit Board.
+- **Perimeter deck:** Hardscape within 4 ft (1.2 m) of the pool edge.
+- **permanently installed swimming pool:** A pool built in/into ground/building that cannot be readily disassembled.
+- **pH:** Acidity on a logarithmic 0–14 scale (7.0 neutral; <7 acidic, >7 basic). "Potential Hydrogen."
+- **pH meter:** An electronic device measuring pH via an immersed electrode.
+- **phase:** A type of AC current; single-phase = one alternating current; North American three-phase = three currents 120° out of phase on three wires.
+- **Phenol Red:** A reagent measuring pH 6.8–8.4 (yellow → red → purple).
+- **PHMB:** See Polyhexamethylene Biguanide.
+- **pilot duty:** A switch indirectly controlling power via a relay/contactor coil.
+- **pilot flame generator:** Converts pilot heat to electrical energy in a millivolt system. Also THERMAL COUPLING, THERMOCOUPLE.
+- **pilot light:** A small permanent flame igniting gas at the burner.
+- **pinching hazard:** Any configuration/component that may pinch the user.
+- **pitting:** Etching/deterioration of a surface's integrity.
+- **plaster:** Portland cement, water, and sand interior/exterior finish. Also MARCITE®, TOPCOAT, WHITE COAT.
+- **polarity:** The + or − charge of a voltage/material.
+- **poles:** The number of circuits switched in a switch package.
+- **polyhexamethylene biguanide (PHMB):** An EPA-registered organic-polymer bacterial sanitizer.
+- **polyvinyl chloride (PVC):** Thermoplastic resin for pool/spa piping, plumbing, liners.
+- **pool:** A body of water in a reservoir for recreation. See Residential Pool, Commercial/Public Pool.
+- **pool slide:** A slide attraction (CFR Ch. II, Part 1207) from an elevated height to a pool.
+- **pool user:** Any person using a pool and deck for water/related activities. BATHER, SWIMMER.
+- **potable water:** Water safe for drinking.
+- **potential:** Voltage difference between two points. See Voltage.
+- **potentiometer (pot):** 1. Measures EMF/potential difference vs a known voltage. 2. A variable resistor controlling voltage.
+- **potassium monopersulfate (KHSO₅):** A solid oxidizer preventing organic-contaminant buildup. Also POTASSIUM PEROXYMONOSULFATE.
+- **pounds per square inch (psi):** A pressure unit. 1 lb/in² = 70.3 g/cm² = 6.89 kPa.
+- **power:** Time rate of doing work, in watts.
+- **power supply:** 1. PCB transformer + bridge rectifier + filter capacitor. 2. Incoming service on an EM control.
+- **pozzolan:** Siliceous/aluminous cement material improving cementitious value; mixed with Portland cement. See also Admixture, Fly Ash.
+- **ppm:** See Parts Per Million.
+- **precipitate:** 1. A solid separating from a liquid. 2. Result of a change that settles or stays as haze (turbidity).
+- **pre-coat:** Filter-aid coating on a DE septum at the start of each filter cycle.
+- **pre-coat feeder:** A feeder injecting filter agents (DE) to coat the septum at the start of a filter run.
+- **pressure:** Force exerted uniformly in all directions; psi, feet of liquid, or feet of head.
+- **pressure differential:** Pressure difference between two parts of a hydraulic system (e.g., filter inlet vs outlet).
+- **pressure gauge:** Measures pressure within a closed system.
+- **pressure switch (heater):** Prevents heater operation without adequate water pressure. Also WATER PRESSURE SWITCH.
+- **pressure test:** A test for leaks in a closed system.
+- **primary structural member:** Aboveground/onground part carrying static load/stress from water pressure, surge, or use.
+- **priming:** Establishing flow through the pump and removing air from plumbing.
+- **psi:** See Pounds per Square Inch.
+- **public pool:** See Commercial/Public Pool.
+- **pump:** A motor-driven device creating hydraulic flow/pressure for filtration, heating, circulation; typically centrifugal. See Centrifugal/Circulation/Jet Pump.
+- **pump capacity:** Volume a pump can move per time against a given head.
+- **pump curve:** A graph of pump performance vs horsepower, flow, and resistance; used for sizing.
+- **pump strainer:** A suction-side device with a removable basket trapping debris. Also HAIR/LINT POT, TRAP.
+- **puncture hazard:** Any protrusion capable of injuring skin.
+- **push-pull valve:** A dual-directional water-flow control. See Valve.
+
+## Q
+- **quaternary ammonium (quat):** An ammonia compound used as algistat/algicide; a low-level disinfectant (bacteria, not spores/viruses).
+- **quick disconnect:** See Local Disconnect.
+
+## R
+- **radius corner:** A rounded corner.
+- **radius of curvature:** The curved surface from the springline to the pool bottom. Also WALL COVE.
+- **rated pressure:** The pressure rating specified for equipment.
+- **rate of flow:** Water flowing past a point per time (gpm). 1 gpm = 3.79 Lpm.
+- **RCD:** Residual current device. See GFCI.
+- **RC network:** See Snubber.
+- **reagent:** A chemical to test water quality.
+- **rebar:** See Reinforcing Bar.
+- **recessed treads:** Vertically spaced wall cavities forming step-hole tread areas.
+- **recirculation system:** See Circulation System.
+- **recreational water illness (RWI):** An infectious disease from contaminated recreational water; most common is diarrhea (Cryptosporidium, Giardia, Shigella, E. coli O157:H7).
+- **rectify voltage:** Convert AC to DC. See Bridge Rectifier.
+- **regulated voltage:** A specific voltage held to a stated tolerance.
+- **reinforcing bar, rebar:** Deformed steel rod reinforcing concrete; the deformation interlocks with the mix for tensile strength.
+- **Reinforcing Bar Splice (Rebar Splice):** A connection between two rebars transferring load/stress, ensuring continuity where a single length is insufficient.
+- **relay:** Responds to current/voltage change by activating switches.
+- **relay voltage:** Power-supply voltage selecting/deselecting relay coils and lighting circuits on a PCB.
+- **remodel:** Cosmetic changes/add-ons/modernizations to an installation.
+- **remote switch:** Activates/deactivates apparatus from a distance.
+- **removable:** Easily disassembled/removed.
+- **renovate:** Material alteration; restore/rebuild/replace worn/broken components. See Remodel.
+- **residential pool:** A non-commercial pool for ≤3 families and guests, >24 in (60.96 cm) deep, >3250 gal (12.301 kL) (ref. ANSI/APSP/ICC-5).
+  - **residential aboveground swimming pool – Type O:** Min 36 in (0.91 m) / max 48 in (1.22 m) deep at the wall; wall on surrounding ground, disassemblable; no diving/slides (ref. ANSI/APSP/ICC-4a).
+  - **residential onground swimming pool – Type O:** Walls rest on surrounding ground with an excavated area below grade; no diving/slides; slope ≤3:1 (shallow) and ≤1:1 (sidewalls).
+  - **Type I–V:** Residential pool suitable for diving equipment by type. **Type O:** Diving equipment prohibited.
+- **residual:** Measurable sanitizer present in water.
+- **resistance:** Opposition to current, in ohms.
+- **resistance head:** Resistance to flow, rising through turns/bends. Also HEAD LOSS.
+- **resistance test:** Measures resistance in a circuit/component.
+- **resistive load:** A load converting voltage/current to heat (e.g., an electric heater).
+- **resistor capacitor:** Smooths spikes/edges from an electrical signal.
+- **response time:** Time between recognizing user distress and lifeguard rescue.
+- **return inlet:** The fitting through which positive-pressure water returns to a pool/spa.
+- **return piping:** Effluent piping returning water to the pool/spa.
+- **reverse circulation:** Taking water from the surface and returning it through bottom inlets.
+- **rimflow overflow system:** Perimeter overflow with the rim at deck elevation.
+- **ring buoy:** A ring-shaped floating buoy on a throwing line.
+- **risk:** The possibility of harm or loss.
+- **rocker switch:** An on/off/mode switch with a rocking actuator.
+- **rope and float line:** A buoy-supported line ≥¼ in (6.35 mm) separating deep/shallow ends.
+- **rotor:** The rotating winding of a motor turning the drive shaft.
+- **runout:** Waterslide section where riders decelerate/stop; a continuation of the flume surface.
+
+## S
+- **safety switching device:** A switch monitoring circuit performance and deactivating out of tolerance.
+- **salinity:** Salt content of water.
+- **sand filter:** A filter using sand (or sand and gravel) as medium.
+- **sanitizer:** Agent reducing 99.999% of a bacterial population within 30 s; higher concentration may make it a disinfectant.
+- **Saturation Index:** A number indicating scale-forming vs corrosive tendency, from pH, total alkalinity, calcium hardness, temperature, and TDS. See also Langelier Saturation Index.
+- **scale:** Precipitate on surfaces when calcium hardness, pH, alkalinity, or Saturation Index is too high.
+- **screed:** A straightedge striking off/leveling newly placed concrete.
+- **sealant:** A substance preventing moisture entry on/between surfaces.
+- **seal plate:** The motor-side wet-end section holding the shaft seal.
+- **seat (underwater):** An underwater ledge inside the pool's perimeter, usually shallow-end. Also BENCH (UNDERWATER).
+- **secondary structural member:** Aboveground/onground part not subject to water-pressure load.
+- **sediment trap:** A device on gas piping/systems collecting sediment/moisture.
+- **self priming:** A centrifugal pump able to operate above water level once initially filled.
+- **semiconductor:** A medium-conductivity material (silicon, germanium).
+- **sensor:** Measures a parameter (e.g., temperature) and signals a control.
+- **septum:** The cloth/screen/porous part of a diatomite element on which filter aid deposits.
+- **sequencing logic:** Control using one/two inputs to run multiple device functions.
+- **sequencing switch:** A cam-driven switch controlling two+ functions in sequence. Also FOUR-FUNCTION SWITCH, SEQUENCER, STEPPER SWITCH.
+- **sequestering agent:** See Chelating Agent.
+- **series circuit:** A single conductive path; a break stops current.
+- **service factor:** How far a motor can run above rated horsepower without overload failure.
+- **shaft seal assembly:** See Mechanical Seal.
+- **shallow area:** Depth less than 5 ft (1.52 m).
+- **sheath:** The immersed metal portion of an electric heater element (stainless, Incoloy, titanium).
+- **shock treatment, shocking:** Adding significant oxidizer to destroy contaminants. Also OXIDATION.
+- **short circuit, shorted circuit, short:** Electrons take a shortcut to source, avoiding the load; zero-resistance path.
+- **shotcrete:** Sprayed concrete/mortar (wet or dry mix) for pool floors/walls. **Wet:** sand/cement/aggregate/water pumped wet, air added at nozzle. **Dry:** sand/cement blown, water added at nozzle. See also Gunite.
+- **shut-off head, cut-off head:** Resistance (head) at which a pump can no longer circulate water.
+- **sight barrier:** A fence preventing entry but allowing observation. See Barrier.
+- **signal word:** A hazard-alert marking (ANSI Z-535). Hierarchy: **DANGER** (imminent — will cause death/serious injury), **WARNING** (could cause death/serious injury), **CAUTION** (could cause minor/moderate injury or alert unsafe practices).
+- **silica fume:** A fine additive improving concrete strength/abrasion resistance; byproduct of silicon/ferrosilicon production. See also Admixture.
+- **single-phase current:** AC reaching one peak in each direction per cycle.
+- **single pole:** A switch with one input.
+- **single throw:** A switch with one output per switching device.
+- **skim filter:** A waterline suction outlet including a filter cartridge.
+- **skimmer:** A device removing floating debris and surface water to the filter.
+- **skimmer cover:** A removable lid closing the deck opening to the skimmer.
+- **skimmer equalizer pipe:** Connection below the weir sized to satisfy pump demand and prevent air lock/loss of prime.
+- **skimmer equalizer valve:** Draws water from the equalizer line when the skimmer's water level drops below operating level.
+- **skimmer housing:** Structure containing the weir, basket, float valve, and other skimming devices.
+- **skimmer weir:** Auto-adjusting skimmer part ensuring continuous flow to the skimmer.
+- **slip resisting:** A treated/constructed surface reducing slipping, not an abrasion hazard.
+- **slope:** An inclined surface.
+- **slow-blow fuse:** A delayed-trip fuse, useful for inductive devices (motors) with startup current spikes.
+- **slump:** A measure of water in concrete; low slump = stiff.
+- **slurry:** A pumpable suspension of fine solids in liquid.
+- **smooth:** Surface free from irregularities/roughness/projections. EVEN.
+- **snubber:** Smooths electrical spikes/noise. Also RC NETWORK.
+- **soda ash:** See Sodium Carbonate.
+- **sodium bicarbonate (NaHCO₃):** White powder (pH 8.3) raising total alkalinity. Also BAKING SODA, SODIUM HYDROGEN CARBONATE.
+- **sodium bisulfate (NaHSO₄):** Granule lowering pH/total alkalinity. Also DRY ACID.
+- **sodium carbonate (Na₂CO₃):** White powder raising pH. Also SODA ASH.
+- **sodium dichlor (sodium dichloro-isocyanurate) (C₃N₃O₃Cl₂Na):** Self-stabilizing sanitizer (56–64% available chlorine). Also SODIUM DICHLORO-S-TRIAZINETRIONE.
+- **sodium hydroxide (NaOH):** A highly alkaline substance.
+- **sodium hypochlorite (NaOCl):** Clear liquid inorganic chlorine (5–16% available chlorine). Also LIQUID CHLORINE, BLEACH.
+- **sodium thiosulfate (Na₂S₂O₃):** Reduces/neutralizes chlorine or bromine.
+- **soft water:** Low calcium/magnesium content.
+- **solar panel:** An assembly collecting solar energy for heating. Also COLLECTOR.
+- **solvent welding:** Joining plastic pipe/fittings by melting the plastic with a solvent.
+- **soot:** Carbonaceous byproduct of incomplete fossil-fuel combustion.
+- **source voltage:** Voltage from a device producing EMF between poles.
+- **spa:** A permanently installed warm-water reservoir with hydromassage jets, built of concrete (gunite/shotcrete); may attach to a pool.
+  - **permanent residential spa** (equipment not integral; permanent fixture; ref. ANSI/APSP-3) · **public spa** (ref. ANSI/APSP-2) · **hydrotherapy spa** (therapeutic; not drained per user).
+- **spalling (concrete or plaster):** Separation of the top cement-rich layer, exposing aggregate.
+- **spa-side control:** See Topside Control.
+- **spa user:** Any person using a spa and deck for water/related activity.
+- **special purpose pool:** A pool for one specific activity (instruction, diving, competition, medical).
+- **splash pool:** A pool ≤18 in (0.46 m) deep for random small-child play. See Children's Activity Pool, Catch Pool.
+- **splasher (wader) pools:** Max depth 36 in (0.9 m); outside current ANSI/APSP scope.
+- **spray pool:** A basin with spray features; max accumulated depth 6 in (15.24 cm).
+- **springline:** The line where the pool wall breaks from vertical and begins its radius.
+- **stabilizer:** Cyanuric acid (CYA), preventing chlorine breakdown from UV.
+- **stairs:** A series of steps (riser + tread).
+- **static head:** Head resistance from the weight of a standing water column; on both suction and discharge sides.
+- **static suction head:** Vertical distance (feet) between pump centerline and liquid level when the liquid is below the impeller centerline.
+- **static suction lift:** Vertical distance from the pump-impeller centerline to the water level.
+- **stator:** The stationary winding of a motor.
+- **stave:** A slat forming the sides of a wood hot tub.
+- **steps:** See Stairs.
+- **step-down transformer:** Reduces AC voltage level.
+- **step-down voltage:** To reduce a circuit's AC voltage.
+- **story pole:** A marked pole to measure heights/set elevations during construction.
+- **strainer basket:** A removable porous basket in a pump's strainer/hair-lint pot catching large debris.
+- **structural crack:** A break weakening pool/spa structural integrity.
+- **suction head:** Head (feet) a pump provides on the inlet side to raise liquid to the pump.
+- **suction outlet:** A side-wall fitting (not a skimmer) drawing water under vacuum to the pump.
+- **suction piping (influent):** Piping on the pump's suction side.
+- **suction vacuum release system (SVRS):** Shuts off a pump losing flow from a suction blockage.
+- **sump pump:** A portable (often submersible) pump removing water from a pool/spa. Also SUBMERSIBLE PUMP.
+- **superchlorination:** Raising FAC to ≥10× combined chlorine to reduce cloudiness/slime/odor/algae and maintain residuals.
+- **surface checks:** Spider-web surface crack pattern; not through, not open.
+- **surface crack:** A repairable, non-major, non-self-curing surface break. Also CRAZE.
+- **surface skimming system:** A system removing floating debris and surface water to the filter.
+- **surge:** Static/dynamic water displacement in a pool. Also WAVE ACTION.
+- **surge capacity:** Storage volume in a surge chamber, gutter, and plumbing lines. See System Surge Capacity.
+- **surge chamber:** A recirculating-system vessel absorbing bather-displaced water. Also SURGE PIT.
+- **surge suppressor:** Protects equipment from electrical spikes via a grounding wire; not lightning-proof. Also SURGE PROTECTOR.
+- **swimmer load:** See Bather Load.
+- **swimming area:** Pool area >3 ft (0.91 m) deep devoted to swimming.
+- **swimout:** An underwater seat completely outside the pool perimeter; may be a deep-end entry/exit. Also CUDDLE COVE, LOVE SEAT.
+- **switch, switching device:** Opens/closes a circuit or redirects current; contacts + activation. Types: Double Pole, Double Throw, Latching, Momentary, Rocker, Single Pole, Single Throw, Toggle.
+- **switch logic:** One switch per function; the most common pool/spa control system.
+- **system resistance:** The calculated circulation resistance of the plumbing system.
+- **system surge capacity:** Total storage (surge chamber + gutter + piping) absorbing bather-displaced water.
+
+## T
+- **tailpiece:** A fitting attaching PVC/ABS pipe to a metal manifold.
+- **tamperproof:** Requiring tools to alter/remove equipment. Also VANDAL-PROOF.
+- **tangent:** A line/curve contacting an arc at one point only.
+- **target pressure:** Pressure required to deliver a required flow rate.
+- **temperature factor, TF, F(T):** A number used in the Saturation Index.
+- **temperature rise:** Difference between desired and actual water temperature.
+- **temperature sensor:** An electronic-control device determining the need for heat.
+- **10/20 rule:** Lifeguards must identify an incident within 10 s and initiate response within 20 additional s.
+- **terminal strip:** Secure electrical connection between wires/components. Also TERMINAL BLOCK.
+- **test kit:** Equipment to determine chemical residuals and physical water properties.
+- **texture:** The visual/tactile condition of a surface.
+- **therm:** A heat unit equal to 100,000 BTUs. See BTU.
+- **thermal disc:** A type of High Limit switch.
+- **thermal overload protector:** Keeps a pump motor from overheating.
+- **thermostat:** Cycles a heater on/off to maintain temperature.
+- **thermostat bulb:** The sensing element of non-solid-state thermostats (alcohol expands to actuate a microswitch).
+- **thermowell:** A receptacle isolating a sensor probe from the media while transferring heat; allows probe removal without disturbing water.
+- **three-phase current:** Three AC currents 120° out of phase for smoother, more efficient operation.
+- **3-wire service, 4-wire service:** 120 VAC pools/spas need 3-wire (hot/neutral/ground); 240 VAC need 3-wire (L1/L2/ground) or 4-wire (L1/L2/neutral/ground). (Per the 1969 NEC ground-wire requirement.)
+- **throws:** The number of possible outputs per switch in a device.
+- **time clock:** Automatically controls when a pump/filter/heater/blower operates.
+- **timer:** A switching device controlling how long a pool/spa runs on low speed to filter.
+- **titration:** Measuring alkalinity/hardness/chlorine by measured reagent addition to a color endpoint.
+- **toggle switch:** A manual on/off/variable switch snapping into 2+ positions.
+- **top coat:** See Plaster.
+- **top rail:** The frame part on top of/adjacent to an aboveground/onground pool wall.
+- **topside control:** An EM/electronic switching control near the top perimeter (temp, diagnostics, sanitation, jets). Also REMOTE/SPA-SIDE CONTROL, TOUCHPAD.
+- **total alkalinity (TA):** pH buffering capacity, in ppm/mg/L as calcium carbonate.
+- **total alkalinity factor, F(TA):** A number based on TA used in the Saturation Index.
+- **total chlorine (TC):** Sum of free available and combined chlorine.
+- **total dissolved solids (TDS):** All dissolved/suspended material (minerals), in ppm; measured by conductivity meter.
+- **total dynamic head (TDH):** Pressure head or resistance head. For a pump, the pressure producing a given flow; for the system, the total resistance at a given flow. In feet of head; varies with flow. See Feet of Head.
+- **toxic:** A substance with an adverse physiological effect on organisms.
+- **transfer system:** Devices facilitating user access to a pool (platform, steps, structures).
+- **transformer:** Increases/decreases/isolates AC source voltage to downstream circuits.
+- **transformer primary / secondary:** The input side / output side of a transformer.
+- **transistor:** A semiconductor switching device using polarity differences to induce electron flow.
+- **transition:** Any floor point where the angle/slope changes. See also Break Point.
+- **tread contact surface:** Foot-contact surfaces of a ladder/step/stair/ramp.
+- **triac:** An AC electronic switch providing variable voltage for multi-speed blowers/dimmable lights.
+- **Trichlor:** See Trichloro-isocyanurate.
+- **trichloro-isocyanurate (C₃N₃O₃Cl₃):** Self-stabilizing organic chlorine forming 90% available chlorine and cyanuric acid. Also TRICHLORO-S-TRIAZINETRIONE. See Isocyanurates.
+- **tsunami pool:** A wave pool generating a single transitional wave per cycle, with strong cross/counter currents; single waveform at frequencies of seconds to minutes.
+- **tube ride:** A gravity-flow waterpark attraction conveying riders on inner-tube-like devices.
+- **turbidity:** Cloudy water from fine suspended particulates interfering with light.
+- **turnover rate:** Time to circulate a volume of water equal to the pool/spa/hot tub capacity.
+- **two-speed pump:** A centrifugal pump operating at two speeds.
+
+## U
+- **UL (Underwriters Laboratories):** A testing facility writing standards and testing products for minimum safe operation.
+- **ultraviolet light (UV):** A sunlight component (also artificial) making molecules reactive and inactivating microorganisms; UV-A 315–400 nm, UV-B 290–315 nm, UV-C 220–290 nm.
+- **underskirt:** External covering of the lower hot-tub structure (equipment bay).
+- **underwater ledge:** A narrow projecting shelf whose dimensions are standard-defined.
+- **underwater light:** A fixture illuminating from beneath the surface.
+  - **wet niche light:** A watertight, water-cooled unit in a submerged niche, accessed from the interior.
+  - **dry niche light:** A unit behind a watertight window in the wall.
+- **union:** A fitting providing a removable joint in a PVC/ABS run.
+- **upper distribution system:** Distributes water entering a permanent-medium filter to prevent medium migration; collects water during backwash.
+- **upright support:** The frame part adjacent to the aboveground/onground wall supporting the top rail and bracing the wall.
+- **usable perimeter:** Pool perimeter available for ingress/egress (excludes staff/emergency-only areas).
+- **user:** Any person in water/related activities at a pool/spa/hot tub/waterpark including the deck. Also BATHER.
+- **user load:** Total persons permitted in a pool/spa complex at a time. Also BATHER LOAD.
+
+## V
+- **vacuum:** Reduction of atmospheric pressure in a pipe/tank/pump/vessel, measured in inches of mercury. 1 in Hg = 1.13 ft head = 345.3 kg/m².
+- **vacuum filter:** A filter through which water is pulled; mounted on the suction side.
+- **vacuum switch:** Opens/closes at a specified negative pressure. See Suction Vacuum Release System.
+- **valve:** A pipe device obstructing flow (ball/gate/globe/butterfly) or permitting one-way flow (check/foot).
+- **vanishing edge, negative edge:** A feature where water flows over a pool wall into a catch basin.
+- **velocity:** Speed of liquid flow between two points (ft/s or m/s). 1 fps = 0.30 mps.
+- **velocity head:** Resistance/pressure equal to a water column's height. Velocity head = v²/(2g).
+- **venting (heaters):** The system introducing combustion air and dispersing flue products.
+- **venturi:** A device mixing water and air for a bubbling effect via air uptake in a constricted pipe.
+- **venturi jet:** See Hydrojet.
+- **venturi tube:** A flow-restricting tube whose pressure differential measures flow or operates hydraulic feeders.
+- **vertical wall:** A wall sloping outward up to 11° from plumb.
+- **vinyl liner:** Vinyl material containing water with a structural support system.
+- **volt (V):** Unit of potential difference / EMF.
+- **voltage:** Electrical potential / EMF, in volts.
+- **voltage drop:** Reduction of EMF as work is performed in a circuit.
+- **voltage potential:** See Electromotive Force.
+- **voltmeter:** Measures circuit voltage. See Multimeter.
+- **volume:** 1. Space in a container (ft³ or m³). 1 ft³ = 0.03 m³. 2. Container capacity (gallons/liters). 1 U.S. gallon = 3.79 L. See Capacity, Gallonage.
+- **volute:** The pump housing section including the impeller and diffuser.
+
+## W
+- **wading pool:** A shallow pool for wading.
+- **waler:** A horizontal form-construction bracing member. Also RANGER, WHALER.
+- **wall:** The surface of a vertical barrier.
+- **wall closure:** A fastener connecting aboveground pool wall ends.
+- **Warning:** See Signal Word.
+- **waste water disposal system:** An approved disposal system (storm/sanitary sewer, open pit, leach field, irrigation).
+- **Water dampening:** See Moisture Barrier.
+- **water pressure switch:** See Pressure Switch.
+- **water replacement interval (WRI):** A formula for when to drain/replace water, based on bather load and volume.
+- **waterline:** 1. (Skimmer system) At the skimmer operating-range midpoint with no users. 2. (Overflow system) At the top of the overflow rim.
+- **Waterproof:** See Moisture Barrier and Watertight.
+- **Watertight:** A material preventing water passage under normal conditions (no measurable water passes); not the same as waterproof.
+- **watt:** Electrical power to work (volts × amperes). = 1/746 of one horsepower.
+- **watt density:** Watts per square inch in a heating element (lower = lower density). 1 in² = 6.45 cm².
+- **Watt's Law:** Relationship of power, current, voltage: P (watts) = I (amps) × E (volts); I = P ÷ E; E = P ÷ I.
+- **wattmeter:** Measures circuit wattage.
+- **wave pool caisson:** A large chamber housing pulsing water/air surges in wave generation; not for human occupancy.
+- **weir:** See Skimmer Weir.
+- **wet end:** The water-contacting part of a centrifugal pump (everything except the motor).
+- **wet niche light:** See Underwater Light.
+- **white coat:** See Plaster.
+- **winterized liner:** A vinyl liner with sufficient plasticizers to withstand −20 °F/−29 °C (ASTM D-1790-99).
+- **winterizing:** Preparing pools/spas/hot tubs for cold/freezing weather.
+- **wrinkle:** A small ridge/crease in a vinyl liner.
+
+## Z
+- **zero entry:** See Beach Entry.

@@ -1,0 +1,488 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "Business Practices",
+  "book": "PHTA Builder's Manual 5th Ed (c) 2025",
+  "format": "TEACH-FIRST v2",
+  "printed_range": "p64-p130",
+  "pdf_range": "66-132",
+  "pdf_offset": "printed + 2",
+  "page_count": 67,
+  "companion_files": {
+    "index": "INDEX.md",
+    "glossary": "GLOSSARY.md",
+    "errata": "ERRATA.md",
+    "system_model": "../Ch05_Circulation_Hydraulics/SYSTEM_MODEL.md",
+    "physical_plumbing_model": "../Ch05_Circulation_Hydraulics/PHYSICAL_PLUMBING_MODEL.md"
+  },
+  "pages": [
+    {
+      "printed": 64,
+      "pdf": 66,
+      "file": "PAGES.md#p64",
+      "figure": "figures/page_0066.png",
+      "title": "learning objectives"
+    },
+    {
+      "printed": 65,
+      "pdf": 67,
+      "file": "PAGES.md#p65",
+      "figure": "figures/page_0067.png",
+      "title": "chapter intro"
+    },
+    {
+      "printed": 66,
+      "pdf": 68,
+      "file": "PAGES.md#p66",
+      "figure": "figures/page_0068.png",
+      "title": "table of contents"
+    },
+    {
+      "printed": 67,
+      "pdf": 69,
+      "file": "PAGES.md#p67",
+      "figure": "figures/page_0069.png",
+      "title": "business planning and organization"
+    },
+    {
+      "printed": 68,
+      "pdf": 70,
+      "file": "PAGES.md#p68",
+      "figure": "figures/page_0070.png",
+      "title": "government regulations licenses liens"
+    },
+    {
+      "printed": 69,
+      "pdf": 71,
+      "file": "PAGES.md#p69",
+      "figure": "figures/page_0071.png",
+      "title": "liens and labor laws"
+    },
+    {
+      "printed": 70,
+      "pdf": 72,
+      "file": "PAGES.md#p70",
+      "figure": "figures/page_0072.png",
+      "title": "labor laws financial management"
+    },
+    {
+      "printed": 71,
+      "pdf": 73,
+      "file": "PAGES.md#p71",
+      "figure": "figures/page_0073.png",
+      "title": "basic accounting terms"
+    },
+    {
+      "printed": 72,
+      "pdf": 74,
+      "file": "PAGES.md#p72",
+      "figure": "figures/page_0074.png",
+      "title": "accounting terms methods"
+    },
+    {
+      "printed": 73,
+      "pdf": 75,
+      "file": "PAGES.md#p73",
+      "figure": "figures/page_0075.png",
+      "title": "double entry journals"
+    },
+    {
+      "printed": 74,
+      "pdf": 76,
+      "file": "PAGES.md#p74",
+      "figure": "figures/page_0076.png",
+      "title": "journals source docs payroll"
+    },
+    {
+      "printed": 75,
+      "pdf": 77,
+      "file": "PAGES.md#p75",
+      "figure": "figures/page_0077.png",
+      "title": "record retention payroll tax"
+    },
+    {
+      "printed": 76,
+      "pdf": 78,
+      "file": "PAGES.md#p76",
+      "figure": "figures/page_0078.png",
+      "title": "disbursements receipts ledger"
+    },
+    {
+      "printed": 77,
+      "pdf": 79,
+      "file": "PAGES.md#p77",
+      "figure": "figures/page_0079.png",
+      "title": "reconciliations balance sheet"
+    },
+    {
+      "printed": 78,
+      "pdf": 80,
+      "file": "PAGES.md#p78",
+      "figure": "figures/page_0080.png",
+      "title": "income statement cash flow"
+    },
+    {
+      "printed": 79,
+      "pdf": 81,
+      "file": "PAGES.md#p79",
+      "figure": "figures/page_0081.png",
+      "title": "revenue recognition pct completion"
+    },
+    {
+      "printed": 80,
+      "pdf": 82,
+      "file": "PAGES.md#p80",
+      "figure": "figures/page_0082.png",
+      "title": "accrual estimating completion"
+    },
+    {
+      "printed": 81,
+      "pdf": 83,
+      "file": "PAGES.md#p81",
+      "figure": "figures/page_0083.png",
+      "title": "pct completion worked summary"
+    },
+    {
+      "printed": 82,
+      "pdf": 84,
+      "file": "PAGES.md#p82",
+      "figure": "figures/page_0084.png",
+      "title": "completed contract tax expense recognition"
+    },
+    {
+      "printed": 83,
+      "pdf": 85,
+      "file": "PAGES.md#p83",
+      "figure": "figures/page_0085.png",
+      "title": "tax liabilities depreciation policy"
+    },
+    {
+      "printed": 84,
+      "pdf": 86,
+      "file": "PAGES.md#p84",
+      "figure": "figures/page_0086.png",
+      "title": "recording assets straight line"
+    },
+    {
+      "printed": 85,
+      "pdf": 87,
+      "file": "PAGES.md#p85",
+      "figure": "figures/page_0087.png",
+      "title": "declining balance depreciation"
+    },
+    {
+      "printed": 86,
+      "pdf": 88,
+      "file": "PAGES.md#p86",
+      "figure": "figures/page_0088.png",
+      "title": "depreciation records acrs macrs"
+    },
+    {
+      "printed": 87,
+      "pdf": 89,
+      "file": "PAGES.md#p87",
+      "figure": "figures/page_0089.png",
+      "title": "macrs class lives"
+    },
+    {
+      "printed": 88,
+      "pdf": 90,
+      "file": "PAGES.md#p88",
+      "figure": "figures/page_0090.png",
+      "title": "obsolescence cash flow loans"
+    },
+    {
+      "printed": 89,
+      "pdf": 91,
+      "file": "PAGES.md#p89",
+      "figure": "figures/page_0091.png",
+      "title": "loan applications new business"
+    },
+    {
+      "printed": 90,
+      "pdf": 92,
+      "file": "PAGES.md#p90",
+      "figure": "figures/page_0092.png",
+      "title": "small business administration loans"
+    },
+    {
+      "printed": 91,
+      "pdf": 93,
+      "file": "PAGES.md#p91",
+      "figure": "figures/page_0093.png",
+      "title": "sba services managing receivables"
+    },
+    {
+      "printed": 92,
+      "pdf": 94,
+      "file": "PAGES.md#p92",
+      "figure": "figures/page_0094.png",
+      "title": "ar trend analysis"
+    },
+    {
+      "printed": 93,
+      "pdf": 95,
+      "file": "PAGES.md#p93",
+      "figure": "figures/page_0095.png",
+      "title": "ar formulas sales records"
+    },
+    {
+      "printed": 94,
+      "pdf": 96,
+      "file": "PAGES.md#p94",
+      "figure": "figures/page_0096.png",
+      "title": "project management estimating detailed survey"
+    },
+    {
+      "printed": 95,
+      "pdf": 97,
+      "file": "PAGES.md#p95",
+      "figure": "figures/page_0097.png",
+      "title": "estimating example unit price"
+    },
+    {
+      "printed": 96,
+      "pdf": 98,
+      "file": "PAGES.md#p96",
+      "figure": "figures/page_0098.png",
+      "title": "cost extensions checklist"
+    },
+    {
+      "printed": 97,
+      "pdf": 99,
+      "file": "PAGES.md#p97",
+      "figure": "figures/page_0099.png",
+      "title": "contract proposal overhead materials"
+    },
+    {
+      "printed": 98,
+      "pdf": 100,
+      "file": "PAGES.md#p98",
+      "figure": "figures/page_0100.png",
+      "title": "managing materials profit margin"
+    },
+    {
+      "printed": 99,
+      "pdf": 101,
+      "file": "PAGES.md#p99",
+      "figure": "figures/page_0101.png",
+      "title": "gpm multipliers profit loss"
+    },
+    {
+      "printed": 100,
+      "pdf": 102,
+      "file": "PAGES.md#p100",
+      "figure": "figures/page_0102.png",
+      "title": "allocating costs bid documents"
+    },
+    {
+      "printed": 101,
+      "pdf": 103,
+      "file": "PAGES.md#p101",
+      "figure": "figures/page_0103.png",
+      "title": "estimating checklist contractual relationships"
+    },
+    {
+      "printed": 102,
+      "pdf": 104,
+      "file": "PAGES.md#p102",
+      "figure": "figures/page_0104.png",
+      "title": "essential elements of contract"
+    },
+    {
+      "printed": 103,
+      "pdf": 105,
+      "file": "PAGES.md#p103",
+      "figure": "figures/page_0105.png",
+      "title": "written contract conflict rules standard forms"
+    },
+    {
+      "printed": 104,
+      "pdf": 106,
+      "file": "PAGES.md#p104",
+      "figure": "figures/page_0106.png",
+      "title": "contract types"
+    },
+    {
+      "printed": 105,
+      "pdf": 107,
+      "file": "PAGES.md#p105",
+      "figure": "figures/page_0107.png",
+      "title": "contract documents overview"
+    },
+    {
+      "printed": 106,
+      "pdf": 108,
+      "file": "PAGES.md#p106",
+      "figure": "figures/page_0108.png",
+      "title": "addenda modifications insurance intro"
+    },
+    {
+      "printed": 107,
+      "pdf": 109,
+      "file": "PAGES.md#p107",
+      "figure": "figures/page_0109.png",
+      "title": "risk and risk management"
+    },
+    {
+      "printed": 108,
+      "pdf": 110,
+      "file": "PAGES.md#p108",
+      "figure": "figures/page_0110.png",
+      "title": "basic types of insurance"
+    },
+    {
+      "printed": 109,
+      "pdf": 111,
+      "file": "PAGES.md#p109",
+      "figure": "figures/page_0111.png",
+      "title": "insurance types property cgl auto"
+    },
+    {
+      "printed": 110,
+      "pdf": 112,
+      "file": "PAGES.md#p110",
+      "figure": "figures/page_0112.png",
+      "title": "workers comp limits choosing agent"
+    },
+    {
+      "printed": 111,
+      "pdf": 113,
+      "file": "PAGES.md#p111",
+      "figure": "figures/page_0113.png",
+      "title": "choosing carrier general liability"
+    },
+    {
+      "printed": 112,
+      "pdf": 114,
+      "file": "PAGES.md#p112",
+      "figure": "figures/page_0114.png",
+      "title": "umbrella workers compensation"
+    },
+    {
+      "printed": 113,
+      "pdf": 115,
+      "file": "PAGES.md#p113",
+      "figure": "figures/page_0115.png",
+      "title": "life key person health auto fidelity"
+    },
+    {
+      "printed": 114,
+      "pdf": 116,
+      "file": "PAGES.md#p114",
+      "figure": "figures/page_0116.png",
+      "title": "fidelity fire flood product liability"
+    },
+    {
+      "printed": 115,
+      "pdf": 117,
+      "file": "PAGES.md#p115",
+      "figure": "figures/page_0117.png",
+      "title": "wc checklist experience rating"
+    },
+    {
+      "printed": 116,
+      "pdf": 118,
+      "file": "PAGES.md#p116",
+      "figure": "figures/page_0118.png",
+      "title": "cgl checklist limits"
+    },
+    {
+      "printed": 117,
+      "pdf": 119,
+      "file": "PAGES.md#p117",
+      "figure": "figures/page_0119.png",
+      "title": "cgl limits business auto checklist"
+    },
+    {
+      "printed": 118,
+      "pdf": 120,
+      "file": "PAGES.md#p118",
+      "figure": "figures/page_0120.png",
+      "title": "umbrella equipment floater checklist"
+    },
+    {
+      "printed": 119,
+      "pdf": 121,
+      "file": "PAGES.md#p119",
+      "figure": "figures/page_0121.png",
+      "title": "installation floater crime certificates"
+    },
+    {
+      "printed": 120,
+      "pdf": 122,
+      "file": "PAGES.md#p120",
+      "figure": "figures/page_0122.png",
+      "title": "loss control value of safety"
+    },
+    {
+      "printed": 121,
+      "pdf": 123,
+      "file": "PAGES.md#p121",
+      "figure": "figures/page_0123.png",
+      "title": "safety program steps"
+    },
+    {
+      "printed": 122,
+      "pdf": 124,
+      "file": "PAGES.md#p122",
+      "figure": "figures/page_0124.png",
+      "title": "true cost of accidents vehicle loss control"
+    },
+    {
+      "printed": 123,
+      "pdf": 125,
+      "file": "PAGES.md#p123",
+      "figure": "figures/page_0125.png",
+      "title": "vehicle loss control program"
+    },
+    {
+      "printed": 124,
+      "pdf": 126,
+      "file": "PAGES.md#p124",
+      "figure": "figures/page_0126.png",
+      "title": "accident cost sales emr intro"
+    },
+    {
+      "printed": 125,
+      "pdf": 127,
+      "file": "PAGES.md#p125",
+      "figure": "figures/page_0127.png",
+      "title": "experience modification rate"
+    },
+    {
+      "printed": 126,
+      "pdf": 128,
+      "file": "PAGES.md#p126",
+      "figure": "figures/page_0128.png",
+      "title": "controlling emr beyond wc"
+    },
+    {
+      "printed": 127,
+      "pdf": 129,
+      "file": "PAGES.md#p127",
+      "figure": "figures/page_0129.png",
+      "title": "notes page"
+    },
+    {
+      "printed": 128,
+      "pdf": 130,
+      "file": "PAGES.md#p128",
+      "figure": "figures/page_0130.png",
+      "title": "chapter3 opener learning objectives"
+    },
+    {
+      "printed": 129,
+      "pdf": 131,
+      "file": "PAGES.md#p129",
+      "figure": "figures/page_0131.png",
+      "title": "chapter3 preliminary planning intro"
+    },
+    {
+      "printed": 130,
+      "pdf": 132,
+      "file": "PAGES.md#p130",
+      "figure": "figures/page_0132.png",
+      "title": "chapter3 table of contents"
+    }
+  ]
+}

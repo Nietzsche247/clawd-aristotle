@@ -1,0 +1,126 @@
+{
+ "_comment": "FS03: pool-only with A&A-style infloor. 16 standard heads (12 GPM, 3/8 orifice) on ports 1-5 of a 6-port valve (3/3/3/3/4), port 6 = venturi wall-return loop (4 x 5 GPM). Venturi skimmer on its own always-open return line (10 GPM, return-powered, zero suction split per Omni HDS doctrine: main drain 100% of suction). Heads pop at ~10 PSI = 23.1 ft (UNVERIFIED anchor). DRAFT until head/venturi GPM anchors confirmed. Omni standard build geometry v1: eq-to-pool 25 ft, static 0, MD 38 ft (2 sweeps down-and-over + VGB tee), zone feeds 40 ft, wall loop 100 ft with 4 corner sweeps, skimmer line 25 ft. QuikSkim venturi drive corrected to 7 GPM (A&A Heavy Debris doc, sourced): cleaning demand 48 + 7 = 55 GPM. Eco Valve restriction added per prior-resolution sweep: 2 PSI at 85 GPM placeholder, square-law on branch flow (clean 48, wall 20).",
+ "pump": "IntelliFlo VSF 3HP",
+ "static_ft": 0.0,
+ "activation_psi": 0,
+ "rate_kwh": 0.14,
+ "segments": [
+  {
+   "name": "main drain suction",
+   "kind": "suction",
+   "d": 3.068,
+   "len_ft": 38,
+   "fittings": {
+    "sweep_90": 2,
+    "tee_branch": 1
+   },
+   "gpm_clean": 55,
+   "gpm_cruise": 20,
+   "_note": "VGB dual-drain tee; flooded, static cancels in closed loop"
+  },
+  {
+   "name": "equipment pad run",
+   "kind": "return",
+   "d": 2.469,
+   "len_ft": 12,
+   "fittings": {
+    "union": 2,
+    "ball_valve": 4,
+    "three_way_valve": 1,
+    "tee_straight": 3,
+    "check_valve": 1,
+    "sweep_90": 2
+   },
+   "gpm_clean": 55,
+   "gpm_cruise": 20,
+   "_bypass": "heater bypass (3-way + tee + check) and salt 3-valve bypass hardware in flow path"
+  },
+  {
+   "name": "valve leg",
+   "kind": "return",
+   "d": 2.469,
+   "len_ft": 8,
+   "parallel_set": "return_split",
+   "path": "valve",
+   "gpm_clean": 48,
+   "gpm_cruise": 0
+  },
+  {
+   "name": "zone feed (worst: 4-head zone)",
+   "kind": "return",
+   "d": 2.067,
+   "len_ft": 40,
+   "fittings": {
+    "sweep_90": 2
+   },
+   "parallel_set": "return_split",
+   "path": "valve",
+   "gpm_clean": 48,
+   "gpm_cruise": 0
+  },
+  {
+   "name": "venturi skimmer return line",
+   "kind": "return",
+   "d": 1.61,
+   "len_ft": 25,
+   "fittings": {
+    "sweep_90": 2
+   },
+   "parallel_set": "return_split",
+   "path": "skimmer",
+   "gpm_clean": 7,
+   "gpm_cruise": 20
+  }
+ ],
+ "components": [
+  {
+   "type": "filter_cart_dirty"
+  },
+  {
+   "type": "heater_gas"
+  },
+  {
+   "type": "salt_cell"
+  },
+  {
+   "type": "check_valve_flat"
+  },
+  {
+   "type": "infloor_zone",
+   "count": 4,
+   "gpm_total": 48,
+   "modes": [
+    "clean"
+   ],
+   "_what": "worst zone: 4 heads at 12 GPM each"
+  },
+  {
+   "type": "custom",
+   "head_ft": 23.1,
+   "modes": [
+    "clean"
+   ],
+   "_what": "head activation 10 PSI x 2.31 (UNVERIFIED, pending A&A spec)"
+  },
+  {
+   "type": "custom",
+   "head_ft": 1.47,
+   "modes": [
+    "clean"
+   ],
+   "_what": "Eco Valve loss at 48 GPM (2 PSI @ 85 placeholder)"
+  }
+ ],
+ "modes": [
+  {
+   "name": "clean",
+   "gpm": 55,
+   "hours_per_day": 4
+  },
+  {
+   "name": "cruise",
+   "gpm": 20,
+   "hours_per_day": 8
+  }
+ ]
+}

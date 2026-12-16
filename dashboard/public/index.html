@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aristotle Enterprise Dashboard</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+            box-sizing: border-box;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        header {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        h1 {
+            color: #333;
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            color: #666;
+            margin-top: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .connection-status {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+        }
+        .connected {
+            background: #d4edda;
+            color: #155724;
+        }
+        .disconnected {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .agents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .agent-card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+        .agent-card:hover {
+            transform: translateY(-5px);
+        }
+        .agent-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .agent-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+        }
+        .status-indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .status-online {
+            background: #28a745;
+            box-shadow: 0 0 8px #28a745;
+        }
+        .status-busy {
+            background: #ffc107;
+            box-shadow: 0 0 8px #ffc107;
+        }
+        .status-standby {
+            background: #6c757d;
+            box-shadow: 0 0 8px #6c757d;
+        }
+        .status-offline {
+            background: #dc3545;
+            box-shadow: 0 0 8px #dc3545;
+        }
+        .agent-role {
+            color: #667eea;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+        .agent-status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #666;
+            text-transform: capitalize;
+        }
+        .last-update {
+            text-align: center;
+            color: rgba(255,255,255,0.8);
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Aristotle Enterprise Dashboard</h1>
+            <p class="subtitle">Communications Hub</p>
+            <span id="connection-status" class="connection-status disconnected">Connecting...</span>
+        </header>
+        
+        <div id="agents-grid" class="agents-grid">
+            <!-- Agent cards will be populated here -->
+        </div>
+        
+        <p class="last-update">Last update: <span id="last-update">Never</span></p>
+    </div>
+
+    <script>
+        const socket = io();
+        const agentsGrid = document.getElementById('agents-grid');
+        const connectionStatus = document.getElementById('connection-status');
+        const lastUpdateEl = document.getElementById('last-update');
+
+        // Connection status handlers
+        socket.on('connect', () => {
+            connectionStatus.textContent = 'Connected';
+            connectionStatus.className = 'connection-status connected';
+        });
+
+        socket.on('disconnect', () => {
+            connectionStatus.textContent = 'Disconnected';
+            connectionStatus.className = 'connection-status disconnected';
+        });
+
+        // Handle status updates
+        socket.on('status-update', (data) => {
+            renderAgents(data.agents);
+            lastUpdateEl.textContent = new Date().toLocaleTimeString();
+        });
+
+        function renderAgents(agents) {
+            agentsGrid.innerHTML = agents.map(agent => `
+                <div class="agent-card">
+                    <div class="agent-header">
+                        <h2 class="agent-name">${agent.name}</h2>
+                        <span class="status-indicator status-${agent.status}"></span>
+                    </div>
+                    <p class="agent-role">${agent.role}</p>
+                    <div class="agent-status">
+                        <span class="status-indicator status-${agent.status}"></span>
+                        <span>${agent.status}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Fallback: fetch via API if WebSocket fails
+        async function fetchStatus() {
+            try {
+                const response = await fetch('/api/status');
+                const data = await response.json();
+                renderAgents(data.agents);
+                lastUpdateEl.textContent = new Date().toLocaleTimeString();
+            } catch (err) {
+                console.error('Failed to fetch status:', err);
+            }
+        }
+
+        // Initial fetch in case WebSocket is slow
+        fetchStatus();
+    </script>
+</body>
+</html>

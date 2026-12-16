@@ -1,0 +1,446 @@
+{
+ "sheet_id": "Field Sheet 02 \u00b7 rev B",
+ "title": "Suction-Side Vacuum Pool",
+ "subtitle": "U-3 twin-port skimmer, drain diverter closed, vac line. Omni standard build geometry; curves and component references from the calculator workbook.",
+ "verified": "standard",
+ "trunk_gap": 215,
+ "sources": [
+  {
+   "name": "Skimmer",
+   "icon": "skimmer",
+   "note2": "U-3 body \u00b7 2\" ports \u00b7 25 ft \u00b7 2 sweep 90",
+   "edge": {
+    "kind": "suction",
+    "nominal": "2\"",
+    "d": 2.067,
+    "gpm": 30
+   }
+  },
+  {
+   "name": "Main drain",
+   "icon": "drain",
+   "to_source": 0,
+   "valve": true,
+   "closed": true,
+   "valve_note": "diverter valve in skimmer body\nnormally CLOSED \u00b7 0 GPM\nopen MD steals the vac's pull",
+   "valve_note_home": "valve inside the skimmer\nkept CLOSED so the floor\nvacuum keeps its suction",
+   "note": "2\" line to U-3 second port",
+   "edge": {
+    "kind": "suction",
+    "d": 2.067
+   }
+  },
+  {
+   "name": "Vac line",
+   "icon": "vacport",
+   "note2": "40 ft corrugated hose \u00b7 C=120",
+   "edge": {
+    "kind": "vac",
+    "nominal": "2\"",
+    "d": 2.0,
+    "gpm": 20
+   }
+  }
+ ],
+ "trunk": [
+  {
+   "id": "valve3",
+   "kind": "threeport",
+   "name": "3-port valve",
+   "note": "skim + vac (+ MD when opened)",
+   "edge": {
+    "kind": "suction",
+    "nominal": "3\"",
+    "d": 3.0,
+    "gpm": 50,
+    "len_ft": 5,
+    "fit": "2 ball \u00b7 1 check \u00b7 pad at waterline",
+    "meter": true
+   }
+  },
+  {
+   "id": "pump",
+   "kind": "pump",
+   "name": "Pump",
+   "note": "IntelliFlo VSF 3HP",
+   "note2": "program: 50 GPM high \u00b7 20 low (VSF holds flow)",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.5,
+    "gpm": 50,
+    "len_ft": 3,
+    "fit": "1 ball"
+   }
+  },
+  {
+   "id": "filter",
+   "kind": "filter",
+   "name": "Filter",
+   "note": "CCP 420 \u00b7 clean curve",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.5,
+    "gpm": 50,
+    "len_ft": 3,
+    "fit": "1 x 45"
+   }
+  },
+  {
+   "id": "salt",
+   "kind": "saltcell",
+   "name": "Salt cell",
+   "note": "OK: 50 >= 25 GPM min",
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.5,
+    "gpm": 50,
+    "len_ft": 3,
+    "fit": "1 ball"
+   },
+   "bypass": true
+  },
+  {
+   "id": "check",
+   "kind": "checkvalve",
+   "name": "Check valve",
+   "note": "",
+   "gap": 300,
+   "edge": {
+    "kind": "return",
+    "nominal": "2.5\"",
+    "d": 2.5,
+    "gpm": 50,
+    "len_ft": 25,
+    "fit": "25 ft to pool \u00b7 4 corner sweeps \u00b7 2 tee branch",
+    "meter": true
+   }
+  },
+  {
+   "id": "tee",
+   "kind": "valve",
+   "name": "Return tee",
+   "note": "100% to wall returns"
+  }
+ ],
+ "fan": {
+  "name": "Wall returns",
+  "note": "2.5\" trunk 38 ft \u00b7 7 sweep 90 \u00b7 2 x 45 \u00b7 2 tee branch \u00b7 1.5\" branches",
+  "ports": [
+   {
+    "name": "Eyeball return 1",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   },
+   {
+    "name": "Eyeball return 2",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   },
+   {
+    "name": "Eyeball return 3",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   },
+   {
+    "name": "Eyeball return 4",
+    "icon": "eyeball",
+    "note": "",
+    "edge": {
+     "kind": "return",
+     "nominal": "1.5\"",
+     "d": 1.61,
+     "gpm": 12.5
+    }
+   }
+  ]
+ },
+ "whats_open": {
+  "rows": [
+   [
+    "Skimmer demand",
+    "30 GPM"
+   ],
+   [
+    "Vac cleaner demand",
+    "20 GPM"
+   ],
+   [
+    "Main drain (diverter closed)",
+    "0 GPM"
+   ],
+   [
+    "Wall returns 4 x 12.5",
+    "50 GPM"
+   ]
+  ],
+  "total_label": "Pump delivers",
+  "total": "50 GPM high speed"
+ },
+ "callout": {
+  "lines": [
+   "High: 50 GPM setpoint \u00b7 TDH 10.1 ft \u00b7 solves 1,504 RPM \u00b7 412 W",
+   "Low (circ, vac off): 20 GPM \u00b7 2.3 ft \u00b7 703 RPM \u00b7 84 W",
+   "Salt cell window 25-80 GPM: chlorine on high only",
+   "FloVis after check valve: reads 50 high \u00b7 20 low"
+  ]
+ },
+ "elevations": "Omni standard build geometry v1: equipment 25 ft from the pool, no elevation difference anywhere (static 0), pool depth 5 ft, dedicated pool MD run 38 ft (25 + 5 down + 8 over, 2 sweeps), 4 pool corners = 4 sweeps on the wall loop, 2+ sweeps at the equipment. Suction: skimmer leg 0.52 ft vs vac hose 0.52 ft (parallel, MAX governs) + trunk 0.13 ft.",
+ "legend": [
+  [
+   "pump",
+   "Pump"
+  ],
+  [
+   "drain",
+   "Main drain"
+  ],
+  [
+   "skimmer",
+   "Skimmer"
+  ],
+  [
+   "vacport",
+   "Vac port"
+  ],
+  [
+   "threeport",
+   "3-port valve"
+  ],
+  [
+   "valve",
+   "Diverter valve"
+  ],
+  [
+   "filter",
+   "Filter"
+  ],
+  [
+   "saltcell",
+   "Salt cell"
+  ],
+  [
+   "checkvalve",
+   "Check valve"
+  ],
+  [
+   "eyeball",
+   "Eyeball return"
+  ]
+ ],
+ "math_h": 500,
+ "math_h_homeowner": 440,
+ "math": [
+  {
+   "title": "NEED, in GPM",
+   "lines": [
+    [
+     "p",
+     "Both cleaning paths pull at once. The main\ndrain stays CLOSED: suction lines compete,\nand an open drain steals the vac's pull."
+    ],
+    [
+     "eq",
+     "skimmer demand",
+     "30"
+    ],
+    [
+     "eq",
+     "vac cleaner demand",
+     "+ 20"
+    ],
+    [
+     "eq",
+     "main drain, diverter closed",
+     "0"
+    ],
+    [
+     "hero",
+     "Pump must send",
+     "50 GPM"
+    ],
+    [
+     "eq",
+     "returns: 4 eyeballs x 12.5",
+     "50 GPM"
+    ]
+   ]
+  },
+  {
+   "title": "SETPOINT, then SPEED",
+   "lines": [
+    [
+     "p",
+     "VSF pumps are programmed in GPM; the drive\nfinds the speed. Solved on the digitized\ncurve at the computed TDH."
+    ],
+    [
+     "eq",
+     "program high: 50 GPM @ 10.1 ft",
+     "1,504 RPM"
+    ],
+    [
+     "eq",
+     "program low: 20 GPM @ 2.3 ft",
+     "703 RPM"
+    ],
+    [
+     "hero",
+     "Both inside limits",
+     "600-3,450"
+    ],
+    [
+     "eq",
+     "salt cell makes chlorine on high only",
+     "4 hr/day"
+    ]
+   ]
+  },
+  {
+   "title": "POWER and COST",
+   "lines": [
+    [
+     "p",
+     "Watts read off the same digitized curve,\nnot nameplate. Power falls with the\ncube of speed."
+    ],
+    [
+     "eq",
+     "high 412 W x 4 hr/day",
+     "602 kWh/yr"
+    ],
+    [
+     "eq",
+     "low 84 W x 6 hr/day",
+     "183 kWh/yr"
+    ],
+    [
+     "eq",
+     "salt cell 50 W at 50% output",
+     "37 kWh/yr"
+    ],
+    [
+     "hero",
+     "Total at $0.14/kWh",
+     "$115 / yr"
+    ]
+   ]
+  }
+ ],
+ "tdh": {
+  "cols": [
+   [
+    "Suction: MAX path + trunk",
+    "0.66 ft"
+   ],
+   [
+    "Return + wall loop + bypass",
+    "1.80 ft"
+   ],
+   [
+    "Filter + salt + eyeballs",
+    "7.6 ft"
+   ],
+   [
+    "Static (no elevation, standard)",
+    "0.0 ft"
+   ],
+   [
+    "TDH high / low",
+    "10.1 / 2.3 ft"
+   ]
+  ],
+  "note": "Standard build geometry (25 ft runs, MD 38 ft, 4 corner sweeps, static 0) with the calculator workbook's filter and eyeball reference curves and the U-3 2\" port correction. RPM and watts solved on the digitized IntelliFlo VSF 3HP curve. Salt cell carries a 3-valve service bypass, normally closed. IntelliFlo VSF drives are programmed by GPM setpoint; RPM shown is the solved speed at computed TDH. Bypass hardware is included in the friction totals. Verify at startup: FloVis 50 GPM on high, filter PSI, both speeds inside limits."
+ },
+ "tagline": "Vacuum and skim on high. Circulate on low. The drain valve stays closed so the vac keeps its pull.",
+ "footnote": "Generated from the calculator workbook and solved on its digitized pump curve. Change the workbook, regenerate the sheet: the drawing can never disagree with the math.",
+ "footnote_homeowner": "This sheet was generated from your pool's calculator file. The pump schedule on it is the one your system actually runs.",
+ "math_homeowner": [
+  {
+   "title": "WATER NEEDED",
+   "lines": [
+    [
+     "p",
+     "Cleaning and skimming run together.\nThe floor vac needs all its pull, so the\nmain drain valve stays closed."
+    ],
+    [
+     "eq",
+     "skimmer",
+     "30"
+    ],
+    [
+     "eq",
+     "vacuum cleaner",
+     "+ 20"
+    ],
+    [
+     "hero",
+     "High speed moves",
+     "50 GPM"
+    ]
+   ]
+  },
+  {
+   "title": "TWO SPEEDS",
+   "lines": [
+    [
+     "p",
+     "High cleans and makes chlorine.\nLow circulates the rest of the day."
+    ],
+    [
+     "eq",
+     "high",
+     "4 hr/day"
+    ],
+    [
+     "eq",
+     "low",
+     "6 hr/day"
+    ],
+    [
+     "hero",
+     "Set once",
+     "runs itself"
+    ]
+   ]
+  },
+  {
+   "title": "WHAT IT COSTS",
+   "lines": [
+    [
+     "p",
+     "Slow water is cheap water: half\nspeed uses one eighth the power."
+    ],
+    [
+     "eq",
+     "whole system, pump + salt cell",
+     "822 kWh/yr"
+    ],
+    [
+     "hero",
+     "About",
+     "$115 / yr"
+    ]
+   ]
+  }
+ ],
+ "doc_kind": "One-Line Hydraulic Field Sheet",
+ "qualification": "Computed by the Omni one-line hydraulic engine: Hazen-Williams friction (C=150 rigid PVC, C=120 corrugated hose), fitting equivalent lengths including bypass and valve hardware, component head curves, and operating points solved on the digitized IntelliFlo VSF 3HP manufacturer curve at the computed TDH; wattage read from the curve's digitized power points, never nameplate. IntelliFlo VSF drives are programmed by GPM setpoint at startup; RPM shown is the resulting operating speed, tuned and verified against the FloVis meters. Inputs trace to the calculator workbook and manufacturer specs named in the engineer's note. Qualified under omnipoolsaz.com engineering, Omni Pool Builders & Design."
+}

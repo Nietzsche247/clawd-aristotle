@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hermes Local AI</title>
+<style>
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#0f172a;color:#e5e7eb}header{padding:16px 20px;background:#111827;border-bottom:1px solid #334155}h1{margin:0;font-size:20px}.sub{color:#94a3b8;font-size:13px;margin-top:4px}#chat{max-width:900px;margin:0 auto;padding:20px;padding-bottom:110px}.msg{white-space:pre-wrap;line-height:1.45;padding:12px 14px;border-radius:12px;margin:10px 0}.user{background:#1d4ed8;margin-left:12%}.assistant{background:#1f2937;margin-right:12%;border:1px solid #334155}.sys{color:#fbbf24;font-size:13px;text-align:center}form{position:fixed;left:0;right:0;bottom:0;background:#111827;border-top:1px solid #334155;padding:12px;display:flex;gap:10px}textarea{flex:1;resize:none;min-height:44px;max-height:120px;border-radius:10px;border:1px solid #475569;background:#020617;color:#e5e7eb;padding:10px;font-size:15px}button{border:0;border-radius:10px;background:#22c55e;color:#052e16;font-weight:700;padding:0 18px}button:disabled{opacity:.55}
+</style>
+</head>
+<body>
+<header><h1>Hermes Local AI</h1><div class="sub">Offline-first. Uses the local laptop brain only. No internet required.</div></header>
+<div id="chat"><div class="sys">Ready. Ask a question.</div></div>
+<form id="form"><textarea id="input" placeholder="Type here..." autofocus></textarea><button id="send">Send</button></form>
+<script>
+const chat=document.getElementById('chat'),form=document.getElementById('form'),input=document.getElementById('input'),send=document.getElementById('send');let messages=[];
+function add(role,text){const d=document.createElement('div');d.className='msg '+(role==='user'?'user':'assistant');d.textContent=text;chat.appendChild(d);window.scrollTo(0,document.body.scrollHeight);return d}
+form.addEventListener('submit',async e=>{e.preventDefault();const text=input.value.trim();if(!text)return;input.value='';send.disabled=true;add('user',text);messages.push({role:'user',content:text});const pending=add('assistant','Thinking...');try{const r=await fetch('/chat',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({messages})});const j=await r.json();const out=j.choices?.[0]?.message?.content||j.error||JSON.stringify(j);pending.textContent=out;messages.push({role:'assistant',content:out})}catch(err){pending.textContent='Error: '+err}send.disabled=false;input.focus()});
+input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();form.requestSubmit()}});
+</script>
+</body>
+</html>

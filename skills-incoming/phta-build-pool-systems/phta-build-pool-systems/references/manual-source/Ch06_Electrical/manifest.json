@@ -1,0 +1,572 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "Electrical Requirements",
+  "book": "PHTA Builder's Manual 5th Ed (c) 2025",
+  "format": "TEACH-FIRST v2",
+  "printed_range": "p245-p305",
+  "pdf_range": "247-307",
+  "pdf_offset": "printed + 2",
+  "page_count": 61,
+  "sections": [
+    "6 Electrical Requirements (NEC / NFPA 70, Article 680): bonding, grounding, GFCI, equipotential bonding grid, motor & light circuits, heaters/underground equipment"
+  ],
+  "companion_files": {
+    "index": "INDEX.md",
+    "glossary": "GLOSSARY.md",
+    "errata": "ERRATA.md",
+    "system_model": "../Ch05_Circulation_Hydraulics/SYSTEM_MODEL.md",
+    "physical_plumbing_model": "../Ch05_Circulation_Hydraulics/PHYSICAL_PLUMBING_MODEL.md"
+  },
+  "note": "p304-p305 are Chapter 7 (Basic Structures) opener/Learning-Objectives front matter that fell inside this extraction range; Ch.7 proper is in ../Ch07_Basic_Structures/.",
+  "pages": [
+    {
+      "printed": 245,
+      "pdf": 247,
+      "file": "PAGES.md#p245",
+      "figure": "figures/page_0247.png",
+      "title": "Chapter 5→6 Transition — NOTES page (p.245)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 246,
+      "pdf": 248,
+      "file": "PAGES.md#p246",
+      "figure": "figures/page_0248.png",
+      "title": "Chapter 6 — Electrical Requirements: Opener & Learning Objectives (p.246)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 247,
+      "pdf": 249,
+      "file": "PAGES.md#p247",
+      "figure": "figures/page_0249.png",
+      "title": "Chapter 6 — Introduction: Why a Pool Pro Needs Electrical Knowledge (p.247)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 248,
+      "pdf": 250,
+      "file": "PAGES.md#p248",
+      "figure": "figures/page_0250.png",
+      "title": "Chapter 6 — Introduction (cont.): Four Justifications & NEC 680 (p.248)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 249,
+      "pdf": 251,
+      "file": "PAGES.md#p249",
+      "figure": "figures/page_0251.png",
+      "title": "Chapter 6 — Table of Contents (p.249)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 250,
+      "pdf": 252,
+      "file": "PAGES.md#p250",
+      "figure": "figures/page_0252.png",
+      "title": "Chapter 6-1 — Safety and Electrical Systems: Hazards Intro (p.250)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 251,
+      "pdf": 253,
+      "file": "PAGES.md#p251",
+      "figure": "figures/page_0253.png",
+      "title": "Chapter 6-1 — Electrical Shock Physiology, Shock-Victim Care & Fire Hazard (p.251)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 252,
+      "pdf": 254,
+      "file": "PAGES.md#p252",
+      "figure": "figures/page_0254.png",
+      "title": "Chapter 6-1 — Fire Hazard (cont.) & Electrical Safety Rules (p.252)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 253,
+      "pdf": 255,
+      "file": "PAGES.md#p253",
+      "figure": "figures/page_0255.png",
+      "title": "Chapter 6-1/6-2 — Final Safety Rules & Basic Electricity: The Atom and Electric Current (p.253)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 254,
+      "pdf": 256,
+      "file": "PAGES.md#p254",
+      "figure": "figures/page_0256.png",
+      "title": "Chapter 6-2 — Electric Potential (Volts) & the Pressure Analogy (p.254)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 255,
+      "pdf": 257,
+      "file": "PAGES.md#p255",
+      "figure": "figures/page_0257.png",
+      "title": "Chapter 6-2 — Voltage Drop, Electric Current (Amps), DC & AC (p.255)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 256,
+      "pdf": 258,
+      "file": "PAGES.md#p256",
+      "figure": "figures/page_0258.png",
+      "title": "Chapter 6-2 — Rate of Flow, Resistance (Ohms), Conductors & Wire Gauge (p.256)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 257,
+      "pdf": 259,
+      "file": "PAGES.md#p257",
+      "figure": "figures/page_0259.png",
+      "title": "Chapter 6-2 — Wire-Gauge Requirements Table (Fig 6-3) & the Four Resistance Factors (p.257)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 258,
+      "pdf": 260,
+      "file": "PAGES.md#p258",
+      "figure": "figures/page_0260.png",
+      "title": "Chapter 6-2 — Insulators, Wire Color Code & Conduit (p.258)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 259,
+      "pdf": 261,
+      "file": "PAGES.md#p259",
+      "figure": "figures/page_0261.png",
+      "title": "Chapter 6-3 — Basic Electric Circuit: Source, Load, Path (p.259)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 260,
+      "pdf": 262,
+      "file": "PAGES.md#p260",
+      "figure": "figures/page_0262.png",
+      "title": "Chapter 6-3 — The Source; Single-Phase vs Three-Phase AC (p.260)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 261,
+      "pdf": 263,
+      "file": "PAGES.md#p261",
+      "figure": "figures/page_0263.png",
+      "title": "Chapter 6-3 — Three-Phase (cont.); The Load; The Conductive Pathway (p.261)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 262,
+      "pdf": 264,
+      "file": "PAGES.md#p262",
+      "figure": "figures/page_0264.png",
+      "title": "Chapter 6-3 — 240 VAC; Continuity; Series, Parallel & Combination Circuits (p.262)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 263,
+      "pdf": 265,
+      "file": "PAGES.md#p263",
+      "figure": "figures/page_0265.png",
+      "title": "Chapter 6-3 — Three Common Circuit Problems: Open, Short, Grounded (p.263)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 264,
+      "pdf": 266,
+      "file": "PAGES.md#p264",
+      "figure": "figures/page_0266.png",
+      "title": "Chapter 6-3/6-4 — Grounded Circuit, the Ground Wire & Ohm's Law E = IR (p.264)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 265,
+      "pdf": 267,
+      "file": "PAGES.md#p265",
+      "figure": "figures/page_0267.png",
+      "title": "Chapter 6-4 — Applying Ohm's Law; The Power Equation P = IE (Intro) (p.265)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 266,
+      "pdf": 268,
+      "file": "PAGES.md#p266",
+      "figure": "figures/page_0268.png",
+      "title": "Chapter 6-4 — Applying the Power Equation; Energy Cost; Horsepower ↔ Watts (p.266)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 267,
+      "pdf": 269,
+      "file": "PAGES.md#p267",
+      "figure": "figures/page_0269.png",
+      "title": "Chapter 6-4 — Ohm's Law + Power Equation Combined: The 12-Form Wheel (p.267)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 268,
+      "pdf": 270,
+      "file": "PAGES.md#p268",
+      "figure": "figures/page_0270.png",
+      "title": "Chapter 6-4 — Basic Terms/Components: Electricity vs Electronics; Panelboards (p.268)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 269,
+      "pdf": 271,
+      "file": "PAGES.md#p269",
+      "figure": "figures/page_0271.png",
+      "title": "Chapter 6-4 — The Four Panels; Circuit Protection: Breakers & Fuses (p.269)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 270,
+      "pdf": 272,
+      "file": "PAGES.md#p270",
+      "figure": "figures/page_0272.png",
+      "title": "Chapter 6-4 — Fuses, GFCIs, the Ground Wire & Bonding (p.270)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 271,
+      "pdf": 273,
+      "file": "PAGES.md#p271",
+      "figure": "figures/page_0273.png",
+      "title": "Chapter 6-4 — Receptacles & Polarity; The Transformer (p.271)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 272,
+      "pdf": 274,
+      "file": "PAGES.md#p272",
+      "figure": "figures/page_0274.png",
+      "title": "Chapter 6-4 — The Switch and the Relay (p.272)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 273,
+      "pdf": 275,
+      "file": "PAGES.md#p273",
+      "figure": "figures/page_0275.png",
+      "title": "Chapter 6-4 — Capacitor and Thermocouple (p.273)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 274,
+      "pdf": 276,
+      "file": "PAGES.md#p274",
+      "figure": "figures/page_0276.png",
+      "title": "Chapter 6-5 — Electrical Testing: Types of Test Meters (p.274)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 275,
+      "pdf": 277,
+      "file": "PAGES.md#p275",
+      "figure": "figures/page_0277.png",
+      "title": "Chapter 6-5 — Meter Readings (Voltmeter Connections) & Voltmeter Tests (p.275)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 276,
+      "pdf": 278,
+      "file": "PAGES.md#p276",
+      "figure": "figures/page_0278.png",
+      "title": "Chapter 6-5 — Five Voltmeter Tests; Ammeter (Amp-Clamp) Tests (p.276)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 277,
+      "pdf": 279,
+      "file": "PAGES.md#p277",
+      "figure": "figures/page_0279.png",
+      "title": "Chapter 6-5 — Ammeter (cont.), Milliamp Leakage & the Ohmmeter/Continuity Tester (p.277)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 278,
+      "pdf": 280,
+      "file": "PAGES.md#p278",
+      "figure": "figures/page_0280.png",
+      "title": "Chapter 6-5 — Ohmmeter Tests: Resistance, Continuity & Improper Ground (p.278)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 279,
+      "pdf": 281,
+      "file": "PAGES.md#p279",
+      "figure": "figures/page_0281.png",
+      "title": "Chapter 6-5 — Two-Part Ground Test; Wattmeter; Meter-Testing Review (Fig 6-21) (p.279)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 280,
+      "pdf": 282,
+      "file": "PAGES.md#p280",
+      "figure": "figures/page_0282.png",
+      "title": "Chapter 6-5 — Analog vs Digital Multimeters (p.280)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 281,
+      "pdf": 283,
+      "file": "PAGES.md#p281",
+      "figure": "figures/page_0283.png",
+      "title": "Chapter 6-6 — Electrical Code Requirements: Knowing Local Codes & NEC Article 680 (p.281)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 282,
+      "pdf": 284,
+      "file": "PAGES.md#p282",
+      "figure": "figures/page_0284.png",
+      "title": "Chapter 6-6 — Code: Transformers (680.23) & GFCIs (680.5 / 210.8) (p.282)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 283,
+      "pdf": 285,
+      "file": "PAGES.md#p283",
+      "figure": "figures/page_0285.png",
+      "title": "Chapter 6-6 — Code: Receptacles — NEC 680.22 (p.283)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 284,
+      "pdf": 286,
+      "file": "PAGES.md#p284",
+      "figure": "figures/page_0286.png",
+      "title": "Chapter 6-6 — Code: Cord-and-Plug Equipment (680.8) & Overhead Conductor Clearances (680.9) (p.284)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 285,
+      "pdf": 287,
+      "file": "PAGES.md#p285",
+      "figure": "figures/page_0287.png",
+      "title": "Chapter 6-6 — Code: Overhead (cont.), Electric Water Heaters (680.10), Underground Wiring (680.11), Equipment Rooms/Pits (680.12) (p.285)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 286,
+      "pdf": 288,
+      "file": "PAGES.md#p286",
+      "figure": "figures/page_0288.png",
+      "title": "Chapter 6-6 — Overhead Clearance Table (Fig 6-27); Maintenance Disconnect (680.13); Underwater Lighting (680.23) (p.286)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 287,
+      "pdf": 289,
+      "file": "PAGES.md#p287",
+      "figure": "figures/page_0289.png",
+      "title": "Chapter 6-6 — Code: Conduit Sizing & Junction Boxes/Enclosures (NEC 680.24) (p.287)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 288,
+      "pdf": 290,
+      "file": "PAGES.md#p288",
+      "figure": "figures/page_0290.png",
+      "title": "Chapter 6-6 — Bonding: The Equipotential Grid (NEC 680.26) (p.288)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 289,
+      "pdf": 291,
+      "file": "PAGES.md#p289",
+      "figure": "figures/page_0291.png",
+      "title": "Chapter 6-6 — Stray Currents & Bonding Methods by Pool Type (NEC 680.26) (p.289)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 290,
+      "pdf": 292,
+      "file": "PAGES.md#p290",
+      "figure": "figures/page_0292.png",
+      "title": "Chapter 6-6 — Bonding Vinyl-Liner Pools (cont.); Underwater Audio Equipment (680.27) (p.290)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 291,
+      "pdf": 293,
+      "file": "PAGES.md#p291",
+      "figure": "figures/page_0293.png",
+      "title": "Chapter 6-6 — Audio Wiring; Grounding (680.7); Electrically Operated Pool Covers (680.27(B)) (p.291)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 292,
+      "pdf": 294,
+      "file": "PAGES.md#p292",
+      "figure": "figures/page_0294.png",
+      "title": "Chapter 6-6 — Deck Heating (680.27(C)); Double-Insulated Pumps (680.21(B)); Storable Pools (680.31/680.32) (p.292)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 293,
+      "pdf": 295,
+      "file": "PAGES.md#p293",
+      "figure": "figures/page_0295.png",
+      "title": "Chapter 6-6 — Code: Storable-Pool Lighting Fixtures (NEC 680.33) (p.293)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 294,
+      "pdf": 296,
+      "file": "PAGES.md#p294",
+      "figure": "figures/page_0296.png",
+      "title": "Chapter 6-6 — Code: Spas & Hot Tubs — Outdoor & Indoor (NEC 680.43) (p.294)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 295,
+      "pdf": 297,
+      "file": "PAGES.md#p295",
+      "figure": "figures/page_0297.png",
+      "title": "Chapter 6-6 — Code: Spa/Hot Tub Bonding, Grounding & Electric Water Heaters (p.295)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 296,
+      "pdf": 298,
+      "file": "PAGES.md#p296",
+      "figure": "figures/page_0298.png",
+      "title": "Chapter 6-6/6-7 — Spa Protection (680.44) & Pool/Spa Lighting History (p.296)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 297,
+      "pdf": 299,
+      "file": "PAGES.md#p297",
+      "figure": "figures/page_0299.png",
+      "title": "Chapter 6-7 — Electric Pool Lights: Assemblies, Niche Orientation & the J-Box (p.297)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 298,
+      "pdf": 300,
+      "file": "PAGES.md#p298",
+      "figure": "figures/page_0300.png",
+      "title": "Chapter 6-7 — Pool Light Installation: 12 V Voltage Drop; Fiber-Optic & LED (p.298)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 299,
+      "pdf": 301,
+      "file": "PAGES.md#p299",
+      "figure": "figures/page_0301.png",
+      "title": "Chapter 6-8 — Components of a Pool/Spa Electrical Installation: The Client's Service Panel (p.299)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 300,
+      "pdf": 302,
+      "file": "PAGES.md#p300",
+      "figure": "figures/page_0302.png",
+      "title": "Chapter 6-8 — Conduit Runs; Hard-Wired vs Wireless Controls; Light J-Boxes/Transformers (p.300)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 301,
+      "pdf": 303,
+      "file": "PAGES.md#p301",
+      "figure": "figures/page_0303.png",
+      "title": "Chapter 6-9 — Pool & Spa Automation: Pump Timers, Powerline Carrier & Air Buttons (p.301)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 302,
+      "pdf": 304,
+      "file": "PAGES.md#p302",
+      "figure": "figures/page_0304.png",
+      "title": "Chapter 6-9 — Air Switch Functions; Electronic & Modern Controllers (p.302)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 303,
+      "pdf": 305,
+      "file": "PAGES.md#p303",
+      "figure": "figures/page_0305.png",
+      "title": "Chapter 6 — Close: NOTES page (p.303)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 304,
+      "pdf": 306,
+      "file": "PAGES.md#p304",
+      "figure": "figures/page_0306.png",
+      "title": "Chapter 7 — Basic Structures: Opener & Learning Objectives (p.304)",
+      "section": "6",
+      "depth": "full"
+    },
+    {
+      "printed": 305,
+      "pdf": 307,
+      "file": "PAGES.md#p305",
+      "figure": "figures/page_0307.png",
+      "title": "Chapter 7 — Basic Structures: Introduction & Governing Standards (p.305)",
+      "section": "6",
+      "depth": "full"
+    }
+  ]
+}

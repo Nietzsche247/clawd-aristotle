@@ -1,0 +1,26 @@
+{
+  "pack": "PHTA Builder's Manual 5th Ed (c) 2025",
+  "source_pdf": "Builders_Manual_Complete (1).pdf",
+  "unit": "self-contained chapter (zippable, train-standalone)",
+  "usage": "Entry point INDEX.md. Route a question to a page via 'topics', open that file, use its json block for exact formulas. Cite by printed 'page'. Trust inline recompute over any flagged book typo.",
+  "internal_use_only": true,
+  "chapter": {"number": "3-6", "title": "Mathematical Calculations for Pools and Spas", "printed_pages": "149-155", "status": "complete"},
+  "reading_order": ["p149", "p150", "p151", "p152", "p153", "p154", "p155"],
+  "figures_dir": "figures/ch3",
+  "pages": [
+    {"page": 149, "file": "PAGES.md#p149", "section": "Chapter 3-6 intro + Calculating Surface Area",
+     "figures": ["3-13"], "topics": ["surface area", "calculation symbols", "area abbreviations", "why estimate"]},
+    {"page": 150, "file": "PAGES.md#p150", "section": "Calculating Deck Area + Figure 3-14",
+     "figures": ["3-14"], "topics": ["deck area", "area formulas", "rectangle", "right triangle", "circle", "kidney", "oblong oval", "ellipse", "trapezoid", "octagon", "rounded rectangle"]},
+    {"page": 151, "file": "PAGES.md#p151", "section": "Figures 3-15/3-16/3-17 + Volume intro",
+     "figures": ["3-15", "3-16", "3-17"], "topics": ["freeform area", "grid counting", "deck area subtraction", "octagon diagonal", "pythagorean", "volume intro", "7.48 gallons per cubic foot", "average depth"]},
+    {"page": 152, "file": "PAGES.md#p152", "section": "Figure 3-18 Estimating Volume and Capacity",
+     "figures": ["3-18"], "topics": ["pool volume", "capacity", "gallons", "rectangle volume", "circle volume", "ellipse volume", "oblong oval volume", "kidney volume", "circular spa volume"]},
+    {"page": 153, "file": "PAGES.md#p153", "section": "Figure 3-19 + Notes on Rounding",
+     "figures": ["3-19"], "topics": ["weight of water", "rounding rules", "significant digits"]},
+    {"page": 154, "file": "PAGES.md#p154", "section": "Velocity Calculation",
+     "figures": [], "topics": ["velocity", "flow rate", "GPM", "pipe diameter", "pipe sizing", "V=(GPM*.4085)/D^2"]},
+    {"page": 155, "file": "PAGES.md#p155", "section": "Figure 3-20 Velocity/GPM Table",
+     "figures": ["3-20"], "topics": ["velocity table", "GPM lookup", "pipe velocity", "13 pipe sizes"]}
+  ]
+}

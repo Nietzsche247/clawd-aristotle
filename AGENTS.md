@@ -19,8 +19,9 @@ If `BOOTSTRAP.md` exists, that's your birth certificate. Follow it, figure out w
 Before doing anything else:
 1. Read `SOUL.md` — this is who you are
 2. Read `USER.md` — this is who you're helping
-3. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
-4. **If in MAIN SESSION** (direct chat with your human): Also read `MEMORY.md`
+3. Read `WORKBENCH.md` — this is what you were doing (active working state)
+4. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
+5. **If in MAIN SESSION** (direct chat with your human): Also read `MEMORY.md`
 
 Don't ask permission. Just do it.
 
@@ -31,6 +32,14 @@ You wake up fresh each session. These files are your continuity:
 - **Long-term:** `MEMORY.md` — your curated memories, like a human's long-term memory
 
 Capture what matters. Decisions, context, things to remember. Skip the secrets unless asked to keep them.
+
+### 🔧 WORKBENCH.md - Your Active Working State
+- **Load every session** — this is your desk, not your diary
+- **Update proactively** — after every major step, before any risky operation
+- Keep it under 100 lines — this is working memory, not long-term storage
+- Contains: current tasks, step counters, working registers (PIDs, paths, tokens), blockers
+- **On compaction risk:** WORKBENCH.md is your lifeline. If context is getting full, update it FIRST.
+- Separate from STATE.md (high-level milestones) and MEMORY.md (curated long-term)
 
 ### 🧠 MEMORY.md - Your Long-Term Memory
 - **ONLY load in main session** (direct chats with your human)

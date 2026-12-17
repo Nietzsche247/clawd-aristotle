@@ -1,33 +1,17 @@
 # WORKBENCH — Active Working State
-**Updated:** 2026-12-16 16:55 MST
-**Session:** Main (agent:main:main)
+**Auto-generated from task-thread.jsonl:** 12/16/2026, 21:16:03
 
-## 1. Focus & Goal
-Building the persistent cognitive workspace (this file + task-thread.js). Then restart 1TB family drive fill.
+## Active Tasks (1)
 
-## 2. Active Tasks
+### 1TB Family Drive Fill
+- **Goal:** Fill E:\FamilyDrive to 900+ GB with survival-ranked content
+- **Status:** in_progress (2 checkpoints, 0m since last)
+- **Last step:** ATAK tiles added (2.8 GB). Items 8-16 still pending.
 
-### A. 1TB Family Drive Fill (E:\FamilyDrive)
-- **Status:** Items 1-7 DONE (~500 GB). Items 8-16 PENDING restart.
-- **Next:** Run remaining items: Vault PDFs, StackOverflow, security toolkit, software tools, maps
-- **Decision:** Keep only 2 models (Qwen3.5-9B + Qwen4-MoE), drop extras, fill with SW maps
-- **Post-fill:** Remove extra models, add ATAK tiles + state OSM extracts, run fill-remaining.ps1
-- **Script:** C:\temp\fill-family-drive.ps1 (items 8+)
+## Recently Completed
 
-### B. ATAK Tile Exports
-- **Status:** Browser agent working on maps.trex-arms.com exports
-- **Waiting for:** 10 .mbtiles files + ATAK APK + Meshtastic APK in C:\Users\aaron\Downloads\ATAK_TILES\
-- **When ready:** Move to E:\FamilyDrive\MAPS\ATAK_TILES\ and E:\FamilyDrive\MOBILE_APPS\
-
-### C. Triage Index Jobs (tonight)
-- **JOB 2:** 6:45 PM — fetch http://100.73.106.82:8781/start, post to BUS (cron: ti-job2-jason-fetch)
-- **JOB 3:** 8 PM-8 AM — watch for READY.txt on NIETZSCHE2025, execute RUN-09 (cron: ti-job3-ready-watcher)
-
-### D. OAS Handoff
-- **Status:** COMPLETE. Files on Drive, bus rows posted. Waiting for oas-claude "FOR: aristotle" rows.
-
-### E. Hetzner Staging
-- **Status:** COMPLETE. agent@5.222.140.42 works. Coordinator owns config.
+- ✅ ATAK Ecosystem: 10 MBTiles (2.8 GB) + ATAK-CIV APK (356+107 MB) on E:\FamilyDrive
+- ✅ Task Thread v1: Built and tested. Append-only JSONL with start/check/done/fail/status/resume/render commands.
 
 ## 3. Working Registers
 - **E: drive free:** ~430 GB (after items 1-7)

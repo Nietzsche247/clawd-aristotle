@@ -50,6 +50,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\aaron\clawd-aristot
 
 **Background:** On 2026-12-08/09, a corrupted tool call ID (`toolu_01AZjtkkey1yoyPVoRhSshAB`) got baked into the session transcript. Every turn sent the corrupt transcript to Anthropic → 400 → gateway restart → reload same corrupt session → repeat. Gateway was "alive" (HTTP 200) but completely non-functional for ~12 hours. Session reset by Aaron/Plato was the only fix.
 
+## Task thread check
+
+On every heartbeat, run:
+```
+node C:\Users\aaron\clawd-aristotle\scripts\task-thread.js status --workspace C:\Users\aaron\clawd-aristotle
+```
+If any active task has had no activity for >4 hours during daytime (8 AM-10 PM), forward a staleness warning to the main session.
+
 ## Daily tools check (kernel v1)
 
 On every heartbeat, in this order, and nothing more:
